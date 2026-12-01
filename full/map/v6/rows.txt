@@ -1,0 +1,2830 @@
+M|John Cornyn|R|S-TX|jd|at|nv|l.88p.jy.y7.au.4q9.3cb.p.i.f0.w.g.ic.0.1.0.7.0.3.2.1
+M|J. French Hill|R|H-AR-2|gt|9a|nn|k.8n8.ix.q8.8n.1et.1l8.7.c.bx.k.c.cs.r.1e.c.2.1.11.0.2
+M|Ted Cruz|R|S-TX|fx|91|mw|h.7zd.hd.1nt.ap.6my.24d.l.7.if.1c.e.v2.0.1.3.4.0.0.0.3
+M|Dan Sullivan|R|S-AK|dm|dr|mh|9.5w2.mt.5xc.8i.83m.u9l.8.7.41.p.d.gq.0.r.1n.4.0.0.0.4
+M|Susan M. Collins|R|S-ME|hl|95|mb|c.7kx.q7.2g7.b9.4aw.sxc.p.k.4j.k.c.7o.0.3.2.3.1.2.0.5
+M|Andy Barr|R|H-KY-6|g3|d7|ma|v.6gm.mh.sm.94.cbh.6f2.4.2.5j.r.9.9g.t.3.0.3.2.f.1.6
+M|Ken Calvert|R|H-CA-41|dz|83|lw|6.c2v.qe.8l.ch.j1.6hn.5.4.v5.m.7.pp.d.0.0.1.3.i.0.7
+M|Robert J. Wittman|R|H-VA-1|j5|d5|lv|1f.4sw.g0.gz.7a.wv.8pq.7.4.3n.u.6.gc.h.1a.r.3.4.16.0.8
+M|Brian K. Fitzpatrick|R|H-PA-1|9s|c6|lu|1r.3ci.p7.lj.60.1e0.7bz.6.7.6l.e.b.ay.e.0.0.2.4.w.2.9
+M|Tom Cole|R|H-OK-4|ib|9d|ls|a.alp.xv.0.ar.ds.0.8.2.193.o.6.1ah.e.6.0.1.2.m.0.a
+M|Jacky Rosen|D|S-NV|a2|a2|lg|n.6vr.ko.1zx.bx.72b.kh2.7.1.6d.p.e.vz.0.0.0.4.3.2.1.b
+M|Roger F. Wicker|R|S-MS|lb|ae|l1|p.80v.ns.1z.b1.b7.m.j.k.x4.v.g.kb.0.0.0.6.0.1.0.c
+M|Tammy Baldwin|D|S-WI|4w|dz|ky|1h.501.i5.68.a7.5ox.lhp.9.7.km.a.8.ew.0.0.0.3.2.0.0.d
+M|Deb Fischer|R|S-NE|ly|57|kx|15.52t.m3.jr.8g.ld.5vs.e.a.61.g.a.d0.0.1.0.8.0.5.0.e
+M|John R. Curtis|R|S-UT|kn|8c|kw|18.5fl.m2.p.8x.1v1.27.3.1.8g.p.c.42.o.1h.2k.4.4.k.0.f
+M|Shelley Moore Capito|R|S-WV|lj|8e|ku|1q.3yc.ox.1j.8c.hz.0.d.5.mq.d.6.9v.0.1d.3u.4.1.4.0.g
+M|Bill Hagerty|R|S-TN|co|6m|kr|r.6pv.mj.13h.7x.1be.0.4.3.7q.x.f.2i.0.1.0.5.0.4.2.h
+M|Bill Cassidy|R|S-LA|8d|bn|kh|t.6l9.jt.wp.a8.a.f3.m.e.h0.i.9.a6.0.0.0.4.0.5.0.i
+M|John Barrasso|R|S-WY|iu|8s|kh|j.8pi.qc.l5.9y.ra.0.7.e.9p.j.b.lw.0.0.0.3.0.1.0.j
+M|Marsha Blackburn|R|S-TN|lr|bm|kg|12.5qz.jv.89.8r.av.0.g.4.bf.g.8.7b.0.1.0.5.0.0.1.k
+M|Jim Banks|R|S-IN|f0|c9|kf|11.6ac.im.94.8m.34a.0.5.8.5h.j.8.fn.5.3.4.4.1.4.0.l
+M|Jason Smith|R|H-MO-8|hs|aj|kc|1.f4q.176.0.ck.47.0.6.5.k4.j.0.os.17.0.0.2.2.q.0.m
+M|Tim Scott|R|S-SC|ho|5d|kc|21.3y1.54.6q.5z.2s.0.h.9.ds.r.0.6m.0.b.0.4.1.0.1.n
+M|Mark R. Warner|D|S-VA|8o|9d|k8|5.9xi.po.2p2.ey.57.0.e.7.85.s.c.1cw.0.1.1.5.0.8.0.o
+M|David G. Valadao|R|H-CA-22|a5|by|k0|20.3ld.ln.42.60.2yb.fzt.6.6.4n.b.2.9a.13.0.0.3.3.8.0.p
+M|Christopher A. Coons|D|S-DE|gp|b9|jw|1b.4rk.mq.n1.7t.6r.0.7.a.dn.17.q.ok.0.1.0.5.1.b.0.q
+M|Roger Marshall|R|S-KS|ix|ev|ju|1s.3so.kq.9j.5u.25c.10j9.6.6.fe.8.6.1o.0.0.0.4.0.1.0.r
+M|Ruben Gallego|D|S-AZ|8i|d3|js|s.739.e3.lv.e1.j8z.fmf.3.6.4h.h.9.nu.4.0.0.5.3.0.0.s
+M|Kevin Hern|R|H-OK-1|j6|8v|js|1a.5cq.mm.2h.6y.21d.0.2.4.50.c.4.cr.13.2g.6s.1.3.j.0.t
+M|Earl L. "Buddy" Carter|R|H-GA-1|bw|a6|jm|2m.30u.jo.2x.5x.0.dl.5.9.cn.e.0.5t.w.2.0.2.5.k.0.u
+M|Steve Scalise|R|H-LA-1|h6|ag|jl|3.drv.lw.6s.7f.0.0.f.f.9o.f.9.1af.31.0.0.0.2.1a.0.v
+M|Michael Lawler|R|H-NY-17|ft|ci|jk|2j.2ux.k1.b2.5w.4l1.9sg.0.2.ak.v.a.d0.t.0.0.2.3.p.1.w
+M|Tom Cotton|R|S-AR|hv|ea|jg|1v.3dl.d3.tn.5k.gf.0.9.3.a1.q.c.gu.0.0.0.4.1.0.0.x
+M|Edward J. Markey|D|S-MA|8l|b7|j9|2l.2dl.5w.14i.4o.17.2m7.7.6.dp.d.8.4g.0.0.0.4.0.0.0.y
+M|Mariannette Miller-Meeks|R|H-IA-1|k7|et|j3|2a.30t.wl.3z.5v.2d7.9d0.2.4.jc.4.4.7u.18.0.0.2.3.16.1.z
+M|Thom Tillis|R|S-NC|ii|9i|j2|m.8ue.it.5b.9z.y.0.c.c.ay.p.8.cs.0.0.0.5.0.7.0.10
+M|Tim Kaine|D|S-VA|9z|7f|iz|i.7af.j1.293.ck.1f.0.4.f.9b.v.r.1e5.0.0.0.4.0.2.0.11
+M|Martin Heinrich|D|S-NM|ch|aa|iw|d.a3g.nt.0.db.g.4j.6.8.df.b.7.100.0.1.0.4.0.1.0.12
+M|Brett Guthrie|R|H-KY-2|i1|ch|iw|4.clm.1i7.g7.e6.28.0.5.5.97.b.6.kk.23.0.0.1.3.15.0.13
+M|Steve Womack|R|H-AR-3|jj|b5|iw|24.3vm.e0.1.6i.4g.4.9.7.l5.e.8.ay.7.0.0.1.2.n.0.14
+M|Bill Huizenga|R|H-MI-4|d1|gt|iw|4m.21w.gf.17.3o.1vx.8xc.3.8.5d.l.a.3y.j.0.0.2.2.1q.0.15
+M|Steven Horsford|D|H-NV-4|69|dn|iu|1p.41v.mi.17.8q.3hp.2g.9.2.24.c.a.kv.k.0.0.1.5.6.0.16
+M|Tom Emmer|R|H-MN-6|kp|bk|iu|8.az1.xb.lf.9h.7j.0.6.7.1k.k.9.k8.2j.0.0.1.4.1c.1.17
+M|Richard Hudson|R|H-NC-9|79|eu|it|16.5d6.tx.8.74.1.a6.3.9.6u.c.5.c8.m.0.0.1.1.a.0.18
+M|Todd Young|R|S-IN|ei|d9|is|29.3g9.bg.eg.5x.4i.0.f.3.86.v.f.8e.0.0.0.4.0.0.0.19
+M|Bryan Steil|R|H-WI-1|7p|7w|is|2u.2th.ko.52.56.3rh.4q2.1.4.58.f.6.3e.w.2.0.4.4.1.0.1a
+M|David McCormick|R|S-PA|fy|e6|iq|17.4w4.h5.sa.7z.bwe.1o72.4.0.3r.d.9.5m.0.2.2.5.0.4.0.1b
+M|Juan Ciscomani|R|H-AZ-6|fn|e7|ip|3z.23f.jp.73.4c.4y3.cp6.2.3.gu.a.2.7j.p.0.0.2.5.0.1.1c
+M|Haley M. Stevens|D|H-MI-11|6y|4w|io|1u.46c.c3.24.9n.q69.uc.2.5.3r.f.7.ac.b.0.0.3.2.6.0.1d
+M|Young Kim|R|H-CA-40|e2|bt|io|2o.30e.hu.4x.4x.3e7.5op.2.0.4y.11.9.ei.w.0.0.3.3.i.0.1e
+M|Jimmy Panetta|D|H-CA-19|dn|82|in|3c.2l0.hu.0.62.l7.0.3.6.5q.l.e.6g.y.1.0.2.5.o.0.1f
+M|Mike Johnson|R|H-LA-4|g7|as|in|2.chl.xf.1zk.82.0.kv.7.8.19.i.0.wb.3q.0.0.0.3.1.0.1g
+M|Adrian Smith|R|H-NE-3|jq|cj|im|2k.394.gq.0.54.8a.0.6.4.97.i.0.87.o.0.0.2.2.1k.0.1h
+M|Mike Rounds|R|S-SD|hk|fs|il|30.2w1.h2.w.4t.mp.wz.7.6.4q.t.e.2n.0.0.0.6.0.1.0.1i
+M|John R. Carter|R|H-TX-31|ml|f1|ii|31.2xx.7a.7x.3x.2b.0.b.6.ke.j.0.6w.4.0.0.1.3.1.1.1j
+M|Jerry Moran|R|S-KS|hf|dr|ie|2w.39s.8b.c.4s.0.0.9.b.hj.i.8.2g.0.b.k.6.0.6.1.1k
+M|Elissa Slotkin|D|S-MI|8t|87|ib|1m.4j1.4l.bz.9z.j21.gpk.2.4.2o.o.c.dt.1.1.0.4.2.0.0.1l
+M|Frank Pallone, Jr.|D|H-NJ-6|9v|9x|i9|b.a4m.vz.0.9j.0.0.9.2.4n.b.5.br.1s.7.0.1.3.r.0.1m
+M|August Pfluger|R|H-TX-11|oh|a9|i8|23.39m.c2.o3.5m.47.0.2.2.6i.k.7.6m.1e.3.3.2.2.8.1.1n
+M|John Thune|R|S-SD|io|c2|i8|g.9qm.bs.5p.9t.0.0.f.b.7p.p.c.eh.0.0.0.4.0.2.0.1o
+M|John Boozman|R|S-AR|f4|6d|i7|2f.3gv.6i.7v.4o.0.0.h.7.8l.g.e.73.0.1n.4e.6.0.5.0.1p
+M|Rick Scott|R|S-FL|d0|42|i6|3j.1ti.9j.wg.37.13c.fg.4.2.7s.z.0.em.0.0.0.5.0.0.1.1q
+M|Doris O. Matsui|D|H-CA-7|9b|dk|i3|2q.33t.hp.b.4v.3o.gm.8.9.4x.8.3.98.10.0.0.1.3.0.0.1r
+M|Blake D. Moore|R|H-UT-1|gm|ab|i3|2p.36f.fd.6.51.ec.dj.2.2.5n.f.0.6o.y.a.p.2.3.6.0.1s
+M|Josh Gottheimer|D|H-NJ-5|cp|b1|hx|5d.1rv.dl.p.3m.kz.0.b.7.5g.b.6.8s.4.3m.m4.2.6.0.0.1t
+M|Jodey C. Arrington|R|H-TX-19|hi|bk|hw|2t.31n.ck.70.5e.g.0.7.a.251.b.6.52.l.0.0.3.2.7.0.1u
+M|Terri A. Sewell|D|H-AL-7|3m|cf|hw|3p.2a9.mf.0.5k.5y.0.5.5.5g.c.b.6a.u.3.0.3.3.1o.0.1v
+M|David P. Joyce|R|H-OH-14|j9|6c|hv|2y.2yq.gv.1.5n.26.0.1.8.jm.f.0.7u.j.h.2.2.5.z.0.1w
+M|Chris Pappas|D|H-NH-1|9t|dc|ht|22.3uj.ac.4y.7z.2aw.fgk.3.1.34.c.6.eq.c.1.0.2.0.0.0.1x
+M|Gus M. Bilirakis|R|H-FL-12|qc|4m|hs|43.2b8.fu.9.4g.kj.0.5.6.bn.f.6.6u.8.0.0.2.4.7.0.1y
+M|Gary C. Peters|D|S-MI|i5|6t|hp|36.2z2.6j.17.52.0.0.e.7.ap.l.9.h8.0.f.d.4.0.b.0.1z
+M|Robert E. Latta|R|H-OH-5|lh|fv|hp|40.2b9.hl.6.4q.1r.0.b.6.4s.d.5.3r.x.4.0.1.2.1a.0.20
+M|Dan Newhouse|R|H-WA-4|l0|64|ho|3q.2kr.b5.a.4j.fu.5d.3.7.3i.b.2.3w.10.15.2l.3.4.j.0.21
+M|Julia Letlow|R|H-LA-5|hb|4s|hn|1e.55w.fs.b6.7s.aqi.jj.1.2.1o.a.4.b6.y.o.15.2.3.g.0.22
+M|Maria Cantwell|D|S-WA|b4|8v|hm|o.8v3.n.8d.dn.4.0.c.c.id.9.6.xw.0.0.0.6.0.8.0.23
+M|Pete Ricketts|R|S-NE|ku|c4|hk|25.3e4.k7.ac.60.13h.ifh.1.0.3c.m.i.d8.0.a.a.4.0.7.0.24
+M|Mike Thompson|D|H-CA-4|jt|e4|hk|2r.33m.hv.9.5c.26s.38e.7.3.4d.8.0.5m.3.0.0.1.2.0.1.25
+M|Ben Ray Luján|D|S-NM|aw|al|hj|10.5s5.gb.wf.90.7m.0.7.4.6i.a.5.fa.0.0.0.6.1.0.0.26
+M|Jack Reed|D|S-RI|gz|5u|hh|28.3vy.bx.1.58.0.0.9.9.s0.m.a.5i.0.0.0.4.0.c.0.27
+M|Raja Krishnamoorthi|D|H-IL-8|83|f3|hh|3l.2rd.7f.0.4l.bg.1jt.8.2.2x.a.7.47.k.1.0.3.2.1.0.28
+M|Don Bacon|R|H-NE-2|jy|co|hf|6u.1a7.c1.1i.3g.26k.5lm.1.6.38.p.9.4b.1e.0.0.2.5.16.2.29
+M|David Schweikert|R|H-AZ-1|im|g1|hf|48.2ak.ck.1i.56.lj.8by.6.8.46.8.2.7d.c.0.0.2.6.0.0.2a
+M|Darin LaHood|R|H-IL-16|h3|9n|he|u.5sr.s5.1eo.73.f.0.1.3.68.l.8.gd.n.8.0.3.1.n.0.2b
+M|Mario Diaz-Balart|R|H-FL-26|ey|51|he|1j.50b.gs.0.5v.0.0.6.2.74.j.c.f9.l.1.0.1.5.d.0.2c
+M|Cindy Hyde-Smith|R|S-MS|dy|gv|hd|2x.2wi.c5.8r.4y.ld.4tw.4.4.ar.7.5.69.0.0.0.5.0.1.0.2d
+M|Ron Wyden|D|S-OR|g2|6c|hc|2s.3es.6k.d.5a.0.0.i.a.bn.a.a.al.0.8.9.5.0.8.0.2e
+M|Adam B. Schiff|D|S-CA|59|bq|hc|2b.3vt.3n.y.85.5c.0.2.9.61.c.9.n7.b.1.1.4.1.1.0.2f
+M|Sam Graves|R|H-MO-6|ji|63|ha|2n.36j.gx.0.6j.0.0.6.8.ss.g.0.58.j.0.0.2.1.j.0.2g
+M|Hakeem S. Jeffries|D|H-NY-8|94|a6|h9|f.8ms.tl.w9.ad.6.es.4.7.3.i.h.2bu.1h.1.0.0.5.k.0.2h
+M|Joni Ernst|R|S-IA|jm|d0|h9|4c.26l.9v.6t.4q.a.f.l.h.6n.o.b.20.0.0.0.4.0.6.1.2i
+M|Michael R. Turner|R|H-OH-10|h7|d2|h3|6q.1g7.6q.1v.23.ig.4ju.9.3.29.p.a.w.m.0.0.2.3.17.0.2j
+M|Thomas H. Kean, Jr.|R|H-NJ-7|lj|cq|h2|4n.1zz.cy.55.3v.fq.3qu.0.1.3m.m.6.9p.q.12.1d.2.2.1b.1.2k
+M|John Joyce|R|H-PA-13|fi|ex|h2|27.3lt.l7.x.5f.6y.0.5.1.bv.a.0.2u.i.0.0.1.0.1t.0.2l
+M|Mike Crapo|R|S-ID|lo|8k|h0|1i.439.am.15w.4m.0.0.g.b.56.d.6.4b.0.0.0.4.0.7.1.2m
+M|Tim Sheehy|R|S-MT|ff|ek|gx|14.5rr.bh.7v.8t.d7b.1dr3.0.1.3r.d.3.he.0.3.0.3.0.0.0.2n
+M|Andrew R. Garbarino|R|H-NY-2|fb|7j|gw|1z.366.lf.n9.6p.99.g.4.2.4i.6.5.92.1r.2.1.3.3.z.0.2o
+M|Robert B. Aderholt|R|H-AL-4|kl|5w|gu|5n.1ta.7f.21.2u.0.0.8.3.j4.f.9.48.j.i.0.1.1.b.0.2p
+M|David Rouzer|R|H-NC-7|io|6h|gt|2e.3h2.et.1.4w.47.3.4.5.2y.f.4.79.c.6.2.3.3.6.0.2q
+M|Beth Van Duyne|R|H-TX-24|mc|60|gr|3b.2ld.e8.3m.4m.16.21.1.3.5o.d.6.46.o.1.0.2.3.n.3.2r
+M|Charles J. "Chuck" Fleischmann|R|H-TN-3|mi|dj|gp|2c.3no.ao.0.5t.0.0.7.2.f4.h.3.a0.b.0.0.2.4.c.0.2s
+M|Gregory F. Murphy|R|H-NC-3|7c|4m|go|4r.23q.c4.c.46.pk.9d.5.0.9p.c.4.2k.e.0.0.4.2.j.0.2t
+M|James E. Risch|R|S-ID|oa|aq|go|4j.26g.dk.2.40.9.25.7.7.3w.13.k.fb.0.1.0.6.0.0.1.2u
+M|Thomas R. Suozzi|D|H-NY-3|9e|be|gn|44.2ff.bn.1.72.3nk.67k.1.7.1h.f.6.81.9.e.2.2.2.1e.0.2v
+M|Virginia Foxx|R|H-NC-5|jf|5g|gi|6l.1fk.9s.0.3g.0.9g.6.7.6p.8.4.av.w.8.d.3.2.3.0.2w
+M|Ritchie Torres|D|H-NY-15|7z|7a|gg|5g.1rp.6v.6w.34.379.0.2.5.3n.e.0.2w.e.d.i.2.6.7.0.2x
+M|Angie Craig|D|H-MN-2|cd|bm|gf|1t.43y.hr.9.9u.8qr.1sb.1.4.1q.8.4.b0.e.0.0.1.2.0.1.2y
+M|Bradley Scott Schneider|D|H-IL-10|2q|75|gd|4y.1uj.ib.0.4o.b.r.3.6.6n.p.8.4s.10.1.0.2.3.0.0.2z
+M|Brian Schatz|D|S-HI|6i|9v|gc|4e.2f7.7p.0.43.0.0.a.6.iy.o.i.db.0.0.0.5.1.0.0.30
+M|Carol D. Miller|R|H-WV-1|ds|7d|gb|2v.32f.g3.0.67.c.1.3.6.5d.c.0.2n.g.y.c.1.1.k.0.31
+M|Lisa Blunt Rochester|D|S-DE|90|9b|gb|z.6un.ko.2a.b9.e.0.4.7.4q.c.5.te.7.0.0.4.3.0.0.32
+M|John W. Hickenlooper|D|S-CO|93|an|gb|1x.3sj.9x.ec.5o.e8.0.1.2.6q.a.6.go.0.a.g.4.0.0.0.33
+M|Ann Wagner|R|H-MO-2|r7|29|gb|58.1rl.eo.1o.38.15.4b.6.3.4g.p.4.4e.8.0.0.2.2.1g.1.34
+M|Joseph D. Morelle|D|H-NY-25|6s|5y|g8|3k.27d.a6.hb.59.re.0.2.3.1q.e.5.7d.g.1.0.4.3.2.2.35
+M|Bernie Moreno|R|S-OH|fr|d8|g8|1w.3oh.7w.nt.6r.19ck.1txq.0.2.2u.c.3.a1.0.0.0.5.0.4.1.36
+M|Ted Budd|R|S-NC|m6|cm|g8|26.3tm.6a.81.68.0.0.7.6.62.i.g.51.0.0.0.5.2.6.0.37
+M|Mike Lee|R|S-UT|fq|7l|g7|5p.1y9.3g.0.3q.2s.0.6.e.bn.i.b.8z.0.0.0.4.0.1.0.38
+M|Jeanne Shaheen|D|S-NH|lg|77|g6|50.294.3n.0.4x.0.0.b.8.gw.r.q.al.0.0.0.6.1.6.0.39
+M|Susie Lee|D|H-NV-3|5u|ge|g4|5w.1q4.9k.1.58.1jl.af.3.5.4t.a.0.2m.f.a.b.2.3.5.0.3a
+M|Mike Carey|R|H-OH-15|dd|e9|g4|19.4yh.ni.g5.8f.1dr.31y.0.3.4n.6.3.d9.e.0.0.4.1.7.0.3b
+M|Scott H. Peters|D|H-CA-50|dj|3x|g3|41.27e.k2.1j.4n.2n.0.6.6.5o.9.1.50.g.3.2.2.4.n.0.3c
+M|Steve Daines|R|S-MT|m1|6l|g3|1k.51y.dc.4.6f.0.0.3.4.9i.k.g.b0.0.1.0.4.0.0.0.3d
+M|Lisa Murkowski|R|S-AK|5a|f5|g1|4p.2bb.51.2.50.d.0.j.c.ei.d.4.6q.0.0.0.4.1.1.0.3e
+M|Robert Menendez|D|H-NJ-8|f3|bv|g1|1y.46t.87.0.90.1cn.cq.5.4.17.b.6.5k.6.1.0.1.3.l.0.3f
+M|Maria Elvira Salazar|R|H-FL-27|c1|4v|fz|8n.ym.6t.2a.1x.3z.1tm.1.5.5f.j.g.9j.x.b.j.2.3.7.0.3g
+M|Patty Murray|D|S-WA|8x|4o|fz|3u.2ov.6l.j.4x.0.0.k.i.cj.b.9.ai.0.0.0.4.0.2.0.3h
+M|Zoe Lofgren|D|H-CA-18|70|8d|fz|6k.1jt.5t.g.2q.8j.0.7.3.31.a.4.1q.14.1n.1r.2.3.0.0.3i
+M|Lisa C. McClain|R|H-MI-9|hq|bx|fz|4s.21b.cx.1q.3t.48.0.2.1.3w.j.9.4e.19.1c.46.2.2.4.0.3j
+M|Kathy Castor|D|H-FL-14|9l|fj|fx|4z.21g.b9.2.4a.35y.abf.2.8.37.9.5.3s.6.0.0.2.1.e.0.3k
+M|Linda T. Sánchez|D|H-CA-38|aw|ca|fw|34.2yu.a2.0.3i.8c.0.7.5.22.a.6.1y.h.0.0.1.5.j.0.3l
+M|Kirsten E. Gillibrand|D|S-NY|6e|5x|fw|4q.1t8.64.gw.2m.t.0.f.e.72.b.b.8m.0.0.0.4.1.2.0.3m
+M|H. Morgan Griffith|R|H-VA-9|mo|h2|fw|2z.2zy.ea.0.4p.3.4.6.4.5w.8.3.3k.m.0.0.4.1.2.1.3n
+M|Ashley Hinson|R|H-IA-2|ky|e1|ft|13.5ie.gg.hj.84.92.t.3.1.3w.8.4.f7.d.0.0.3.1.0.0.3o
+M|Mike Rogers|R|H-AL-3|j1|5b|fs|q.89f.dc.0.ba.0.0.0.3.16t.r.0.ja.7.0.0.1.2.g.0.3p
+M|Zachary Nunn|R|H-IA-3|ex|dh|fp|3v.27o.hi.66.4a.2ib.83w.2.1.5k.0.c.0.g.0.0.3.1.0.0.3q
+M|Mike Bost|R|H-IL-12|c1|3r|fo|5o.1m5.g8.1.3o.32.k.2.4.4m.b.2.3c.p.3.0.3.4.1p.3.3r
+M|Mark Kelly|D|S-AZ|9x|ao|fo|32.38t.o.1g.3j.1r.0.3.3.74.p.a.eq.0.0.0.5.0.1.0.3s
+M|Elise M. Stefanik|R|H-NY-21|j4|4p|fn|5z.1ig.82.85.2s.0.0.5.4.6t.o.9.1j.1b.0.0.3.4.a.1.3t
+M|Pete Aguilar|D|H-CA-33|bo|9q|fm|x.69h.wr.ed.bg.e8.0.3.3.e.g.6.wu.y.0.0.1.4.0.0.3u
+M|Gregory W. Meeks|D|H-NY-5|89|8d|fl|4o.1se.dg.an.37.1a.0.5.9.1v.19.q.lz.y.0.0.2.6.1w.0.3v
+M|Christopher Murphy|D|S-CT|hy|g5|fl|5a.274.-2.m.51.0.0.8.a.7l.t.h.aw.0.1.0.3.0.2.0.3w
+M|Laurel M. Lee|R|H-FL-15|hw|69|fl|38.2jr.b5.9w.5q.6z.0.1.4.3o.6.0.by.u.f.0.3.2.1.1.3x
+M|Eric Schmitt|R|S-MO|lx|cy|fj|1d.5gl.5v.bp.7f.32.0.5.0.3p.d.9.ca.0.0.0.4.0.3.0.3y
+M|Sheldon Whitehouse|D|S-RI|i9|c9|fh|4v.1w8.5e.cn.45.0.5.9.8.76.7.6.61.0.z.2o.6.0.1.0.3z
+M|Brian J. Mast|R|H-FL-21|i7|4t|fh|8i.13y.4u.k.2j.ee.2d.6.2.3v.18.g.7g.o.1.2.2.4.l.0.40
+M|Claudia Tenney|R|H-NY-24|fu|fy|fh|2d.3i4.ef.15.5h.0.0.3.4.6n.d.7.7s.j.0.0.3.1.19.0.41
+M|Bruce Westerman|R|H-AR-4|k8|75|fg|3x.28e.is.3h.5k.0.0.5.4.cq.4.4.9u.1d.8.h.2.4.s.0.42
+M|Mitch McConnell|R|S-KY|6z|7c|fg|60.1w6.28.0.2z.0.0.v.j.fg.d.c.7j.0.1.f.5.0.6.0.43
+M|Cynthia M. Lummis|R|S-WY|nf|du|fe|45.2dd.6o.6m.43.3l.0.7.4.6e.9.2.5u.0.0.0.3.1.0.1.44
+M|Margaret Wood Hassan|D|S-NH|bt|da|fd|1l.4qu.b7.0.77.1a.0.4.2.a4.7.7.cy.0.0.0.5.0.b.0.45
+M|Andy Kim|D|S-NJ|4q|b6|fd|3a.2zx.2i.s.5w.5o.91.1.6.2r.s.5.ek.2.0.0.5.2.0.0.46
+M|Rosa L. DeLauro|D|H-CT-3|ca|3y|fd|3n.2oi.7u.l.5e.0.0.9.4.3w.d.4.9q.f.1.0.1.2.i.0.47
+M|Debbie Wasserman Schultz|D|H-FL-25|4p|bp|fc|4k.2c2.7u.0.42.8i.2v.8.6.2o.6.4.eo.9.0.0.2.1.1.1.48
+M|John James|R|H-MI-10|md|6s|fa|9z.kp.80.62.2d.ks.5i1.0.4.6p.j.i.hy.f.n.16.1.2.7.0.49
+M|Harold Rogers|R|H-KY-5|jn|3v|fa|4h.2f2.65.0.3w.0.0.7.5.gd.h.0.74.4.0.0.1.0.7.0.4a
+M|Henry Cuellar|D|H-TX-28|eq|fr|fa|42.2hc.aj.3.3w.7d.5l.8.7.d.b.8.9c.3.0.0.1.2.q.b.4b
+M|Jeff Merkley|D|S-OR|7n|8z|f9|67.1rg.57.1.2p.0.0.a.7.l9.l.c.i.0.0.0.6.0.2.0.4c
+M|Darrell Issa|R|H-CA-48|o0|e3|f8|4t.283.79.5.39.4.0.6.1.75.r.e.92.8.0.0.3.4.o.0.4d
+M|Michael K. Simpson|R|H-ID-2|mg|b8|f7|2h.3ik.9s.3.62.0.0.1.3.gg.d.2.6q.a.5.5.1.3.0.0.4e
+M|Diana DeGette|D|H-CO-1|hh|6w|f6|5e.1tm.c5.0.3z.199.5x.6.e.1x.8.4.2e.a.0.0.1.2.l.0.4f
+M|David Kustoff|R|H-TN-8|jw|2s|f4|56.1wd.c1.0.3q.0.0.4.3.42.d.5.8r.7.c.0.1.1.16.3.4g
+M|Suzan K. DelBene|D|H-WA-1|7x|66|f3|35.2m5.j8.2j.5b.36.0.4.5.26.9.7.5c.p.1.4.1.4.0.0.4h
+M|Katherine M. Clark|D|H-MA-5|ao|9m|f2|7.94o.sz.2wp.be.0.0.5.5.f.8.c.1f9.k.d.1.0.2.c.0.4i
+M|Jay Obernolte|R|H-CA-23|o7|bx|f1|3m.2h3.fy.0.5h.b4.j.1.1.53.d.3.41.l.0.0.3.4.g.0.4j
+M|Richard E. Neal|D|H-MA-1|dq|94|f1|y.623.nj.uw.6q.1p.0.5.4.y.8.e.ki.j.0.0.2.2.0.0.4k
+M|Max L. Miller|R|H-OH-7|gq|fm|ez|3g.2d1.8t.ex.51.n1.7zj.1.0.2p.a.0.f6.7.1.0.2.2.f.1.4l
+M|Robin L. Kelly|D|H-IL-2|26|3w|ey|6v.1dm.a0.0.3o.zk.0.6.5.2z.a.0.c6.z.0.0.1.3.c.0.4m
+M|Jennifer A. Kiggans|R|H-VA-2|f2|eh|ey|3o.2d7.g3.3i.4f.1qz.8rq.0.0.3l.1.j.6w.t.0.0.3.1.3.0.4n
+M|Guy Reschenthaler|R|H-PA-14|oa|7q|ex|1n.48k.i2.31.5e.9r.0.2.1.15.k.5.19.m.0.0.1.1.1j.0.4o
+M|Tammy Duckworth|D|S-IL|5i|71|ew|73.127.49.fj.20.1e.0.8.3.8y.q.j.32.0.0.0.4.1.0.0.4p
+M|Yvette D. Clarke|D|H-NY-9|ef|gl|eu|6j.1gv.9a.0.3s.82.0.5.3.3y.f.6.dk.h.0.0.1.4.6.0.4q
+M|Katie Boyd Britt|R|S-AL|n6|bg|er|w.7f1.9x.2.ay.0.0.2.0.3x.h.9.g4.0.a.k.5.0.b.0.4r
+M|Andy Harris|R|H-MD-1|f6|fs|eq|90.z5.5s.0.25.f.1o.4.6.cp.f.3.8a.y.2.0.1.0.9.0.4s
+M|Ryan K. Zinke|R|H-MT-1|no|8t|ep|59.22b.3i.23.4d.4f.38a.3.4.1h.j.5.5h.8.0.0.2.2.0.0.4t
+M|Jimmy Gomez|D|H-CA-34|8q|4z|el|6e.1my.5d.0.3n.20n.nn.3.6.2d.a.7.8s.8.1.0.2.5.9.0.4u
+M|Jon Husted|R|S-OH|eh|eg|ej|1c.4jw.ok.qt.96.1gaq.2s2w.0.0.3y.2.1.cn.0.0.0.5.0.4.0.4v
+M|Nancy Mace|R|H-SC-1|75|cw|ej|ba.km.2x.22.1p.rh.2re.6.4.5a.j.d.42.4.0.0.3.3.h.1.4w
+M|Jack Bergman|R|H-MI-1|qn|eo|ed|3h.21k.93.ps.3e.6h.a3.2.1.2f.h.6.54.4.0.0.3.4.0.0.4x
+M|James Lankford|R|S-OK|mj|9m|ec|5m.1x2.5z.2.3l.0.0.7.7.7e.e.a.76.0.0.0.4.0.0.0.4y
+M|Chrissy Houlahan|D|H-PA-6|2l|6q|ec|7b.1a1.8w.b.3n.64.0.1.5.2l.b.d.7t.s.1.0.2.2.s.2.4z
+M|Vern Buchanan|R|H-FL-16|hn|f7|eb|6a.1kl.8w.9.2v.0.0.9.6.6y.e.6.8u.8.0.0.2.1.v.0.50
+M|Nicole Malliotakis|R|H-NY-11|au|5d|eb|5r.1oc.b9.1n.3p.0.0.3.5.4n.d.5.3m.n.b.0.2.5.k.0.51
+M|Frank D. Lucas|R|H-OK-3|h4|i9|eb|7v.14j.9t.0.2f.45.0.5.8.68.a.3.5p.r.0.0.2.3.0.0.52
+M|Amy Klobuchar|D|S-MN|dt|7r|e8|a5.tc.4f.5.1n.1h.0.f.c.f9.8.a.2v.0.0.0.6.0.8.2.53
+M|Angela D. Alsobrooks|D|S-MD|8p|9z|e7|e.7sn.9a.2k4.ft.2p9.3z7.1.0.1a.5.3.13p.0.0.0.4.1.0.1.54
+M|Donald G. Davis|D|H-NC-1|7w|d4|e7|4u.1yp.g2.0.6g.773.6sv.0.1.28.i.0.3y.a.0.0.2.1.0.0.55
+M|John Kennedy|R|S-LA|mk|aj|e6|62.1vj.2o.0.3d.0.0.a.6.bh.a.6.5v.0.1.0.4.0.5.0.56
+M|Adam Smith|D|H-WA-9|9n|6g|e5|4b.2ck.ba.0.47.1.0.8.4.13.q.0.bc.7.e.2.1.4.m.0.57
+M|Jon Ossoff|D|S-GA|5g|gq|e5|ac.od.69.1t.2r.396.3gm.7.4.3s.f.a.z.0.0.0.3.0.5.0.58
+M|Alex Padilla|D|S-CA|3x|8p|e4|3r.2p6.3s.36.4m.0.0.4.6.9c.8.9.8w.0.0.0.7.2.0.0.59
+M|Ashley Moody|R|S-FL|m9|eb|e2|1g.4ol.iq.hm.80.ph.6af.0.0.2e.4.2.xt.0.3.5.6.0.0.0.5a
+M|Ronny Jackson|R|H-TX-13|n3|eg|e1|3i.21k.38.vj.2t.2.0.3.3.1t.q.0.5c.c.7.0.4.1.p.0.5b
+M|Kevin Cramer|R|S-ND|ny|6d|e1|5x.1k4.ci.2i.3x.1.0.4.3.50.e.d.64.0.0.0.4.0.0.3.5c
+M|Darren Soto|D|H-FL-9|3d|bd|e0|65.1h1.g0.1.3s.g8.je.3.6.1l.c.7.9a.e.0.0.2.4.0.0.5d
+M|Lloyd Smucker|R|H-PA-11|7q|fd|e0|54.1ww.ch.0.30.0.0.5.3.70.6.8.26.n.1.0.3.3.i.0.5e
+M|Richard J. Durbin|D|S-IL|72|92|dz|8z.ps.1q.di.1b.0.0.g.c.fy.n.g.5z.0.0.0.3.0.2.0.5f
+M|Tim Walberg|R|H-MI-5|fl|46|dz|70.1bo.ah.0.2w.2.0.5.5.8l.c.1.4q.s.1.1.2.3.s.0.5g
+M|Rick Larsen|D|H-WA-2|dd|6n|dz|3t.2dq.ib.0.5a.1.0.5.1.1m.b.4.9p.w.13.14.1.3.n.0.5h
+M|Mike Kelly|R|H-PA-16|ea|6g|dz|5h.1uy.a6.0.3v.0.0.3.4.9y.d.0.55.7.8.5.1.2.1h.0.5i
+M|Catherine Cortez Masto|D|S-NV|b8|b4|dx|33.322.3m.4h.2y.r.0.3.2.a9.6.5.6k.0.1.0.4.2.8.0.5j
+M|Joe Neguse|D|H-CO-2|6p|el|dv|4w.241.94.0.46.0.0.3.5.7u.c.4.6w.d.0.0.3.4.0.0.5k
+M|Lori Trahan|D|H-MA-3|4g|dy|dv|39.2vw.8d.0.5h.0.0.4.2.3s.d.5.32.d.0.0.1.5.1b.0.5l
+M|Marcy Kaptur|D|H-OH-9|6t|fg|du|6i.1fr.an.0.3v.31m.3z2.6.7.i.c.3.6s.3.1.1.2.2.4.0.5m
+M|Donald S. Beyer, Jr.|D|H-VA-8|5h|az|ds|5b.20t.6s.0.3s.0.0.2.5.4h.l.7.f6.i.1.0.2.5.2.0.5n
+M|Mike Levin|D|H-CA-49|7r|gm|dr|6f.1mh.4r.f.3h.5r.3y.0.8.2k.c.3.6o.7.0.0.1.6.0.2.5o
+M|Brad Finstad|R|H-MN-1|k4|fj|dr|8k.vg.bm.w.24.97.420.1.3.3y.i.3.13.c.0.0.3.2.0.0.5p
+M|Randy Feenstra|R|H-IA-4|lw|dt|dq|4a.27n.gb.0.42.25.0.2.2.62.8.6.9e.e.0.0.2.1.e.0.5q
+M|Debbie Dingell|D|H-MI-6|8v|7j|dq|7f.17l.9d.1i.2h.3.0.5.9.5z.8.5.2s.6.x.8.2.4.0.0.5r
+M|Richard Blumenthal|D|S-CT|ar|d1|do|7t.1cc.2d.0.22.0.0.d.a.bi.a.e.7y.0.0.0.5.0.5.0.5s
+M|Dina Titus|D|H-NV-1|d2|ci|dn|b9.l5.4t.0.2z.ih.1.6.8.4t.p.e.1x.4.0.0.2.3.s.0.5t
+M|Neal P. Dunn|R|H-FL-2|gu|at|dm|53.1zq.9v.k.4t.0.0.3.5.6h.8.3.41.g.3.2.2.2.2i.0.5u
+M|Greg Stanton|D|H-AZ-4|7d|a9|dm|8m.11o.63.0.2w.ms.23.3.2.1r.e.a.3v.d.1z.3x.3.1.0.0.5v
+M|Kat Cammack|R|H-FL-3|r5|m|dj|5s.1no.90.4k.3k.46.0.3.2.4b.b.3.19.i.0.0.2.2.1.0.5w
+M|Dan Crenshaw|R|H-TX-2|ms|4y|dg|99.un.8o.m.2f.tl.bd.1.0.95.d.3.2p.i.4.3.2.2.e.0.5x
+M|Daniel Meuser|R|H-PA-9|ls|ai|df|6s.1ey.95.0.2o.0.0.4.5.1w.a.5.4o.a.v.b.2.1.5.7.5y
+M|Glenn Thompson|R|H-PA-15|l7|ck|df|51.1wc.fj.3.3s.43.2.1.2.fw.4.0.6e.1c.0.0.2.6.0.0.5z
+M|Angus S. King, Jr.|I|S-ME|dz|66|df|76.1ak.a5.4.3a.g.0.4.5.33.h.d.9r.0.m.v.4.1.0.0.60
+M|Josh Hawley|R|S-MO|np|4n|df|9r.pq.2g.7w.1m.v6.aj.4.3.94.b.5.3k.0.1.0.4.0.0.0.61
+M|Jim Jordan|R|H-OH-4|mp|dy|de|1o.40u.az.ff.4w.4.4.2.6.2.b.3.6k.20.0.0.2.0.0.1.62
+M|Seth Moulton|D|H-MA-6|9g|59|dc|9y.w9.2w.1.1u.1rb.1pq.1.7.17.m.9.1e.b.4.8.3.5.1j.1.63
+M|Chris Van Hollen|D|S-MD|8j|ds|dc|96.v6.19.81.1t.0.0.8.b.8t.n.q.2s.0.0.0.4.1.2.0.64
+M|Greg Landsman|D|H-OH-1|93|bo|dc|61.1qp.7l.0.6j.1fk.vf.0.2.2e.6.3.70.j.t.j.1.1.s.0.65
+M|Michael T. McCaul|R|H-TX-10|bu|6f|db|a7.sm.50.0.2c.t.0.3.9.4u.11.k.94.r.0.0.2.2.2o.0.66
+M|Donald Norcross|D|H-NJ-1|c9|6u|da|91.ws.7r.9.1v.2.0.8.9.3y.e.9.76.d.2.0.2.2.20.0.67
+M|Raphael G. Warnock|D|S-GA|57|6o|d9|5v.1tb.o.63.2x.bq.0.2.5.37.a.a.pd.0.0.0.4.1.0.0.68
+M|Troy Balderson|R|H-OH-12|l9|en|d8|3e.2nq.ea.0.4x.2.0.3.0.3q.b.1.36.v.0.0.1.4.a.0.69
+M|Chuck Grassley|R|S-IA|6n|8w|d7|9b.109.1p.1t.1y.j.0.c.f.b6.9.a.4t.0.0.0.6.0.0.0.6a
+M|W. Gregory Steube|R|H-FL-17|dx|27|d6|7d.1bi.6o.c.40.0.0.3.3.53.f.8.1u.s.0.0.2.3.0.1.6b
+M|William R. Timmons IV|R|H-SC-4|f7|gs|d5|6o.1gd.84.f.2w.1ve.0.4.4.1l.8.4.3z.9.1.2.2.1.2.0.6c
+M|Jared Moskowitz|D|H-FL-23|ff|ac|d3|97.yr.4l.13.37.1vm.adn.1.1.14.f.h.8q.c.1u.3q.3.1.j.0.6d
+M|Rick W. Allen|R|H-GA-12|ej|78|d3|8y.yf.6m.0.1q.0.0.6.4.5j.b.2.2k.i.10.2n.2.3.0.0.6e
+M|Mazie K. Hirono|D|S-HI|5e|9w|cz|6b.1ll.83.0.3n.2.0.7.5.3m.f.9.1t.0.0.0.5.1.0.0.6f
+M|Trent Kelly|R|H-MS-1|oc|9h|cw|4x.263.6t.0.2z.0.0.4.8.2d.m.0.3u.2.0.0.3.1.3.0.6g
+M|Tommy Tuberville|R|S-AL|lg|4c|cw|82.19s.2c.m.2e.3i.5.4.1.3k.b.c.2x.0.21.df.5.0.0.0.6h
+M|Mark E. Amodei|R|H-NV-2|dv|54|cv|8e.153.4t.3.1s.0.g.3.7.c2.a.3.1w.9.1.0.2.6.0.0.6i
+M|Rand Paul|R|S-KY|d4|5a|cv|9x.v7.2i.1j.1j.2n.0.9.c.47.f.c.32.0.0.0.4.0.0.0.6j
+M|Gabe Amo|D|H-RI-1|4q|9b|cu|2i.3k6.87.0.8z.22.0.2.3.10.h.5.b1.6.0.0.3.2.0.0.6k
+M|Brad Sherman|D|H-CA-32|4j|ea|cu|a2.ru.67.0.17.r2.0.c.4.1e.p.a.2n.0.0.0.2.5.0.0.6l
+M|John H. Rutherford|R|H-FL-5|pg|79|cu|5f.1ye.73.0.35.2j.0.3.2.1r.d.2.5f.h.2.0.1.2.i.0.6m
+M|John R. Moolenaar|R|H-MI-2|k2|it|ct|55.1x2.bf.4.3b.2.0.2.3.4o.9.7.59.n.0.0.2.2.6.0.6n
+M|Ted Lieu|D|H-CA-36|k|a0|cs|7o.12r.6w.6u.2h.2y.0.3.3.2c.l.b.9b.o.0.0.2.4.7.0.6o
+M|Austin Scott|R|H-GA-8|kw|f5|cs|8d.14w.59.0.1u.47.2.4.9.n.k.0.34.l.7.2.4.3.8.0.6p
+M|Charles E. Schumer|D|S-NY|b1|8h|cs|8f.16k.37.0.1i.0.0.x.n.48.d.d.5q.0.0.0.2.0.f.0.6q
+M|Ben Cline|R|H-VA-6|pe|ga|cr|6g.1io.87.0.32.4g.0.0.4.2s.e.2.19.j.0.0.4.2.v.1.6r
+M|Nick LaLota|R|H-NY-1|r6|s|cr|5c.1s4.82.69.3h.3k.146.0.2.2u.9.5.37.a.0.0.2.4.s.0.6s
+M|Cory A. Booker|D|S-NJ|6a|cf|cq|cg.9m.51.2z.1m.3.0.a.8.9v.w.k.p.0.5.4.4.3.2.0.6t
+M|James E. Clyburn|D|H-SC-6|8b|6i|cp|4d.29c.du.0.3p.2.0.6.8.n.e.5.9d.6.2.0.1.2.0.0.6u
+M|Pete Stauber|R|H-MN-8|nj|ba|cp|6n.1bj.by.1l.3c.d.go.0.3.4f.7.3.29.n.1.1.3.5.9.0.6v
+M|Stephanie I. Bice|R|H-OK-5|p4|5l|cp|47.2cy.b5.u.4f.2l.0.3.0.27.7.3.34.i.0.0.2.1.h.1.6w
+M|Jim Costa|D|H-CA-21|80|6p|cp|8l.xy.9s.4.2b.0.0.7.7.2d.p.6.2a.h.1.0.2.4.g.0.6x
+M|Eric Sorensen|D|H-IL-17|5f|5v|cl|5t.1t3.7j.5.4s.qc.2f.0.3.1z.9.3.2w.7.1.0.2.0.0.1.6y
+M|Kim Schrier|D|H-WA-8|n|n|ci|63.1nx.a0.0.5p.8r.0.1.4.2x.9.0.3k.n.0.0.1.2.4.0.6z
+M|Mike Flood|R|H-NE-1|cm|gz|ch|74.19m.bd.w.2z.5e.243.1.1.38.7.1.2n.m.1.0.1.2.0.0.70
+M|Vince Fong|R|H-CA-20|ih|79|cg|52.20h.b7.0.4y.fm.0.2.1.1q.2.2.56.g.c.0.3.1.7.0.71
+M|Harriet M. Hageman|R|H-WY-0|gh|3s|cf|7w.13y.6n.3q.2f.uk.0.0.3.3e.5.4.2n.f.1e.0.3.3.b.0.72
+M|Pete Sessions|R|H-TX-17|m4|93|ce|ao.or.59.0.1x.1.0.b.6.1v.l.6.3y.f.14.1b.2.3.0.0.73
+M|Gabe Evans|R|H-CO-8|54|ek|cd|6t.17w.b9.4o.3k.2wu.h4w.0.1.41.4.0.2c.d.0.0.2.1.0.0.74
+M|Scott Fitzgerald|R|H-WI-5|r6|n|cd|46.2hk.8o.0.3u.5a.0.1.2.3l.5.3.3c.e.0.0.2.2.1j.0.75
+M|James Comer|R|H-KY-1|bs|5c|c9|5i.1tv.ah.6.39.0.0.2.4.3g.7.2.4g.1f.4.6.2.3.0.0.76
+M|Nikki Budzinski|D|H-IL-13|5l|58|c8|3y.2hx.bz.g.6k.jz.0.0.2.1o.8.3.55.i.0.0.2.1.0.0.77
+M|Patrick Ryan|D|H-NY-18|4d|df|c7|77.1ev.45.1f.3q.1uu.1z.0.1.1a.g.n.bv.6.a.0.2.1.0.0.78
+M|Vicente Gonzalez|D|H-TX-34|7m|bs|c6|7i.142.dc.c.2y.2hs.666.0.7.p.9.b.6e.8.0.0.1.3.1.0.79
+M|Adriano Espaillat|D|H-NY-13|6l|89|c5|8r.12s.3t.0.2i.3us.t0.1.4.2e.a.8.eo.4.0.0.1.4.0.0.7a
+M|John Hoeven|R|S-ND|pa|84|c5|9h.y8.2t.18.1o.0.0.9.6.78.d.8.3f.0.0.0.4.0.5.0.7b
+M|Russell Fry|R|H-SC-7|oo|cr|c4|57.20e.7e.6.4h.vy.0.0.3.2h.7.3.6e.7.0.0.2.2.c.0.7c
+M|Ralph Norman|R|H-SC-5|ab|3t|c1|e1.6i.w.0.i.ed.3w8.5.4.1m.g.3.k.j.e.0.3.3.0.0.7d
+M|Celeste Maloy|R|H-UT-2|nb|4a|c0|3d.2sn.9u.2.3s.13q.93.0.1.1q.6.2.14.a.0.0.2.1.4.0.7e
+M|Byron Donalds|R|H-FL-19|m7|8m|bz|94.yp.3v.23.22.0.e.3.5.4w.8.4.d9.b.f.9.2.4.0.0.7f
+M|Brendan F. Boyle|D|H-PA-2|ax|bt|bz|68.1m7.a3.0.3v.4c.0.0.5.1m.e.a.6c.d.1.0.2.5.2b.0.7g
+M|Raul Ruiz|D|H-CA-25|8g|f9|bz|7q.16w.9h.0.2w.0.0.6.4.6f.7.4.5m.e.0.0.1.2.9.0.7h
+M|Nathaniel Moran|R|H-TX-1|o8|m|by|7c.1as.7k.p.3g.5n.0.0.1.3l.d.a.49.f.0.0.3.1.19.1.7i
+M|Erin Houchin|R|H-IN-9|k5|54|bu|4i.23g.bc.62.43.0.1d.2.1.3k.6.1.1m.i.0.0.3.2.n.0.7j
+M|Dusty Johnson|R|H-SD-0|n6|gg|bs|7u.13h.ak.m.2y.3h.0.1.2.6k.a.0.1t.m.0.0.3.4.1.0.7k
+M|Marie Gluesenkamp Perez|D|H-WA-3|80|fn|bs|6d.1go.6l.5a.52.1o4.9oy.0.0.3j.3.3.o.8.0.0.1.3.0.0.7l
+M|Diana Harshbarger|R|H-TN-1|22|fo|bq|5l.1sl.af.5.3f.e.0.2.2.5i.7.2.p.a.0.0.1.3.e.0.7m
+M|Emanuel Cleaver|D|H-MO-5|53|b7|bp|9k.ve.6a.0.1n.6j.0.7.6.1s.7.6.5k.d.1.0.1.3.0.0.7n
+M|Troy A. Carter|D|H-LA-2|8d|96|bp|49.2az.br.1o.4i.0.0.0.4.1u.c.0.7d.q.0.0.2.4.c.1.7o
+M|Marilyn Strickland|D|H-WA-10|4v|59|bp|5y.1rc.7h.0.4a.aw.0.0.4.15.8.d.5x.j.0.0.2.3.1g.0.7p
+M|Rudy Yakym III|R|H-IN-2|91|hq|bn|4l.203.d2.6o.4r.5c.0.1.0.2t.8.3.u.b.0.0.1.1.a.0.7q
+M|James R. Baird|R|H-IN-4|r8|4x|bm|d7.a5.2z.0.u.es.5k.2.4.3x.p.5.14.t.0.0.3.2.3.0.7r
+M|Steny H. Hoyer|D|H-MD-5|7h|cr|bk|6m.1e6.64.4w.1w.2.0.e.a.b.b.2.64.j.1.0.1.0.y.0.7s
+M|Robert C. "Bobby" Scott|D|H-VA-3|ee|55|bh|bg.m7.2s.0.1w.0.0.4.8.4t.a.0.3z.r.4.0.2.4.0.1.7y
+M|Joyce Beatty|D|H-OH-3|lu|b1|be|7e.184.af.0.2k.1.0.5.6.x.c.5.9o.6.5.0.1.3.6.1.82
+M|Bill Foster|D|H-IL-11|43|2r|b4|a9.o6.8s.0.1t.2v.s.8.a.1p.9.1.0.9.0.0.2.2.0.1.8f
+M|Mark Alford|R|H-MO-4|o2|8x|b3|6h.1jz.6k.0.3k.0.0.2.1.1u.c.2.2s.f.3.1.2.2.l.1.8j
+M|Steve Cohen|D|H-TN-9|j7|3h|az|c7.ez.3v.0.1i.0.0.5.4.3c.e.a.55.8.k.2.2.4.1s.1.8l
+M|Mike Collins|R|H-GA-10|k2|g1|a2|c3.df.4q.18.14.1tz.b4o.0.1.4p.7.1.u.6.0.0.3.2.0.1.9f
+M|Lloyd Doggett|D|H-TX-37|f8|dl|9y|db.bm.x.0.q.0.0.6.8.3n.b.5.1m.3.7.23.3.2.m.1.9m
+M|Cliff Bentz|R|H-OR-2|kf|41|9p|6p.1hf.7f.0.3v.0.0.0.3.28.5.2.23.8.c.1.2.3.0.1.9v
+M|Monica De La Cruz|R|H-TX-15|az|fh|9o|a6.ni.84.25.1a.1ev.8ro.2.2.19.3.1.0.3.0.0.2.2.0.1.9w
+M|Janelle S. Bynum|D|H-OR-5|b5|g6|9j|6w.1fx.75.1.5h.3tr.1uw.0.1.j.4.1.w.5.0.0.1.1.0.1.9z
+M|Roger Williams|R|H-TX-25|ig|4e|9f|bt.hd.47.d.1c.d.0.2.1.76.5.0.1j.9.c.4.2.1.0.1.a3
+M|Carlos A. Gimenez|R|H-FL-28|hq|38|9c|b3.mi.3i.1i.18.0.0.3.4.16.j.9.30.c.2.0.3.4.1c.1.a5
+M|Glenn Ivey|D|H-MD-4|n7|44|8w|7j.1f6.2b.0.2s.5.0.1.0.10.8.4.62.d.5.0.2.2.5.1.ag
+M|Adam Gray|D|H-CA-13|51|cq|8p|8c.113.8m.j.3n.1by.352.0.0.u.3.1.p.3.1.0.2.0.6.1.am
+M|Abraham J. Hamadeh|R|H-AZ-8|qj|fl|8m|dz.5b.22.9.p.fy.gs.2.3.1p.2.c.0.6.0.0.2.0.0.3.aq
+M|Andy Biggs|R|H-AZ-5|nw|fl|8m|em.2i.3.0.b.0.0.2.4.6k.a.1.f.j.2.0.2.3.0.1.as
+M|Sanford D. Bishop, Jr.|D|H-GA-2|m|26|7x|8v.w4.9n.1.1g.5.0.2.3.c.a.1.bz.a.0.0.1.4.0.1.bg
+M|Jimmy Patronis|R|H-FL-1|ko|4a|7f|al.ry.2d.d.1x.1y8.1a.0.0.d.4.0.97.3.b.0.2.0.4.1.by
+M|Russ Fulcher|R|H-ID-1|6t|19|7e|cc.ew.3f.0.17.0.0.2.5.29.a.3.5.4.0.0.2.2.b.1.c0
+M|Danny K. Davis|D|H-IL-7|2a|3p|6x|dr.7f.1i.0.l.1d.0.4.1.1z.a.0.0.2.0.0.1.4.0.1.cd
+M|Nikema Williams|D|H-GA-5|o|55|6a|c9.es.3x.0.15.6.0.1.3.21.6.0.1t.8.0.0.1.3.0.1.cy
+M|Marlin A. Stutzman|R|H-IN-3|oz|h7|5x|ct.ew.a.h.1q.ax.0.1.1.g.4.1.5.f.0.0.2.0.0.1.da
+M|David J. Taylor|R|H-OH-2|el|4c|5u|dj.8b.2q.0.y.1l.2.0.1.1s.7.2.10.5.8.1o.2.0.0.1.df
+M|Mike Kennedy|R|H-UT-3|oc|4h|5l|8q.137.3x.3.2i.6.0.0.1.13.4.0.f.1.0.0.3.1.8.1.do
+M|Frederica S. Wilson|D|H-FL-24|2g|do|59|e3.5s.18.0.j.0.0.2.2.1q.6.0.32.5.0.0.2.5.0.2.dz
+M|Gilbert Ray Cisneros, Jr.|D|H-CA-31|de|dx|4g|cl.fw.13.0.1c.7.1.0.0.7.0.d.k.4.6r.5e.2.4.0.1.ec
+M|Alan Armstrong|R|S-OK|o5|5b|33|ep.1m.0.0.8.0.0.0.0.k.0.0.0.0.2z.36.2.0.0.2.eo
+M|Kelly Morrison|D|H-MN-3|na|4k|2s|ei.20.1m.0.7.1.0.0.0.v.3.1.0.2.d.q.2.1.7.1.eq
+L|John Breaux|D|Crossroads Strategies, LLC|ci|aq|mc|1.nd.l5.nx.4.35u.1f.3s.t.7u.h.1ec.z.0.0.2.k.0.5.0.0.2
+L|John Gonzalez|D|Tiber Creek Group|ba|7x|m6|2.ob.5k.ow.0.55f.1c.2s.5.1ji.1t.1wy.8s.1.1.0.6h.1.2.0.1
+L|Jose Borjon|D|Akin Gump Strauss Hauer & Feld|dp|da|lw|3.pj.7.q6.0.8cg.2v.2u.11.171.1r.6z.22.1.3.0.1w.1
+L|Jeffrey Miller|R|Miller Strategies, LLC|k0|br|lt|4.ox.1d.p1.0.110i.6h.1f.1v.4ir.2v.7np.1wl.0.0.2.50.1
+L|Nadeam Elshami|D|Brownstein Hyatt Farber Schrec|af|8y|ln|5.pl.6.q0.0.693.3y.31.1h.fu.17.js.5e.0.4.0.1j.1
+L|Landon Stropko|R|Invariant LLC|l3|ar|ll|6.p1.13.px.0.4lo.1b.24.m.qq.15.ko.3w.3.d.0.0.0.0.4
+L|Israel Klein|D|Klein/johnson Group|9p|7q|ld|7.p0.16.pu.0.2yo.1g.29.x.1f5.25.nh.6m.2.0.0.29.1
+L|Heather McHugh|D|Resolution Public Affairs, LLC|9g|96|lc|8.p8.k.pq.0.3li.13.1t.5.la.o.j6.4g.3.2.0.1u
+L|Ryan Berger|R|Navigators Global LLC (Formerl|ht|d3|l7|9.oa.5y.p8.0.3eb.18.2q.t.7l.j.5z.17.4.0.0.0.2
+L|Andrew Usyk|D|Brownstein Hyatt Farber Schrec|aa|83|l2|a.pg.c.pu.0.4xq.33.2y.1b.h0.14.e9.54.3.0.0.5.1.0.0.0.4
+L|Virgil Miller|D|Akin Gump Strauss Hauer & Feld|7r|aw|l2|b.o6.7j.og.0.57e.28.29.h.9n.w.4a.2m.3.0.0.a.0.0.0.1.0.0.0.1
+L|Karissa Willhite|D|OGR|ak|8c|l0|c.o5.86.or.0.3yu.1q.4x.p.15w.1r.cy.3m.2.0.0.a.0.1
+L|Anne Macmillan|D|Invariant LLC|av|ct|kx|d.p6.r.q3.0.5mr.17.1g.i.xx.22.2pp.3n.2.1.0.a.0.0.1.0.3
+L|Michael Robinson|R|Mehlman Consulting, Inc.|gs|6f|kw|e.nj.hx.oc.0.3b8.4c.dh.14.o4.n.3c.17.0.3.0.0.0.5
+L|Kevin Casey|D|S-3 Group|ch|86|kv|f.ox.1e.pt.0.382.1e.u.4.u7.16.co.3h.5.0.0.1o
+L|Marne Marotta|R|Arnold & Porter Kaye Scholer L|jh|9f|kv|g.p1.14.pa.0.1z0.1b.12.1f.1j5.4c.bi.42.3.0.0.z.1
+L|Lauren Aronson|D|Mehlman Consulting, Inc.|9j|77|kv|h.nw.ca.oi.0.39l.3y.d8.13.q3.1j.c6.24.0.2.0.5.0.0.3.0.4.0.0.1
+L|Sandra Alcala|D|Avoq, LLC|a1|cm|kt|i.of.43.p6.0.2aq.s.14.c.f5.q.ds.2i.3.o.0.23
+L|Zachary Pfister|D|Brownstein Hyatt Farber Schrec|bl|b7|ks|j.ov.1p.of.0.5z3.3b.2i.1c.7w.z.am.3t.3.0.0.2.1
+L|ANN Jablon|D|Capitol Counsel LLC|bd|99|ks|k.p0.18.py.0.5g2.24.3p.g.mi.18.8m.31.1.0.0.a.2
+L|Stuart Chapman|D|Thorn RUN Partners|ad|9c|ks|l.oe.4j.oo.0.4dy.x.1g.7.r0.16.bg.4e.4.0.0.c
+L|Todd Wooten|M|Holland & Knight LLP|es|7s|kr|m.ow.1g.op.0.43h.1q.20.q.p3.27.78.1i.2.0.0.0.1.1.0.0.1
+L|Edward Ayoob|D|Barnes & Thornburg, LLP|bj|by|kp|n.og.3t.og.0.2pj.r.1j.m.1s9.4m.en.4y.1.0.0.2d.2
+L|Matt Bravo|R|S-3 Group|j7|9o|kp|o.p2.12.px.0.5v2.28.u.4.uq.o.fp.4x.3.0.0.0.2
+L|Pamela Smith|D|Tarplin, Downs & Young, LLC|aa|af|ko|p.oi.3e.or.0.4g4.1y.2i.c.1dq.12.mq.9f.1.0.0.37.0.1
+L|Rachel Miller|D|Forbes-Tate|bs|95|ko|q.nt.d7.od.0.3um.1b.2e.i.f4.n.6y.3f.2.0.0.a.1
+L|Thomas Andrews|R|Squire Patton Boggs|gf|bj|kn|r.oe.4i.oi.0.6nu.2f.x.11.d0.o.98.4y.2.0.1.0.2.2
+L|Jerome Murray|D|OGR|87|7g|kl|s.oh.3i.pm.0.32s.1b.4d.m.ke.1e.4s.x.3.1.0.5
+L|Sudafi Henry|D|Thegroup DC, LLC|8f|ar|kl|t.p8.q.q4.0.4ir.r.y.7.1cx.1c.na.at.2.0.0.f.1.0.0.0.4
+L|Joel Bailey|D|BGR Government Affairs|db|b2|kl|u.ob.5i.ok.0.5j3.25.4.r.d5.11.8w.2m.2.4.0.u.2.0.0.0.1
+L|Paul Edattel|R|Todd Strategy Group|fp|cp|kk|v.od.4l.oz.0.6ei.2m.2b.8.31m.2l.xa.b9.1.0.0.1j.0.0.1
+L|Dean Aguillen|D|OGR|9d|7i|kj|w.oj.3a.po.0.379.1a.3w.l.p0.19.3p.15.1.1.0.m
+L|Christopher McCannell|M|Grayrobinson PA|ag|a2|ki|x.oq.2b.p0.0.1qs.11.19.o.w4.2l.xh.1v.5.0.0.a.0.1.0.0.0.0.0.0.8
+L|Lindley Sherer|R|Invariant LLC|kb|5o|ki|y.o2.9b.oo.0.1dz.h.2l.8.3cd.1i.ls.2i.3.0.0.2s
+L|Christopher Davis|D|Capitol Hill Consulting Group|cc|b4|ki|z.n0.r0.n9.0.2nk.r.i.b.4g.8.6e.o.2.1.0.f.0.3.0.0.0.0.1.0.23
+L|William Moschella|R|Brownstein Hyatt Farber Schrec|ie|be|ki|10.om.2t.oq.0.517.22.1x.y.ji.1y.ku.56.1.0.0.a.2
+L|Paul Bock|D|Thorn RUN Partners|a3|ch|kg|11.o7.77.og.0.2yx.t.q.6.yk.1b.br.3r.1.0.0.1e.0.4
+L|Mark Pryor|D|Brownstein Hyatt Farber Schrec|c5|7y|kf|12.na.m8.mz.0.1i9.1j.14.x.7d.r.rd.3d.0.0.2.a.2.0.0.0.1
+L|Kyle Nevins|R|Harbinger Strategies, LLC|lp|8w|kf|13.o9.69.ow.0.6go.23.3x.e.154.1g.c7.6h.2.0.0.0.1
+L|John O'Neill|R|Colton Street Group|ks|6b|ke|14.nr.dz.oo.0.821.1m.1e.a.jm.q.3j.15.1.1.0.0.1.2
+L|Elizabeth Murray|D|Tarplin, Downs & Young, LLC|8e|cg|kd|15.ot.1t.ps.0.4qp.20.2k.b.dm.p.32.r.1.7
+L|Emily Katz|D|VAN Scoyoc Associates|d8|7e|kc|16.os.23.p2.0.1ww.q.1c.8.rk.o.1ma.3p.3.0.0.p
+L|James Ryan|D|Avoq, LLC|cs|7o|kc|17.ne.ke.o2.0.3od.t.19.c.9o.e.q5.q.1.1.0.x.0.1.0.0.0.0.1
+L|Jeffrey Shapiro|R|Tiber Creek Group|ic|9w|kc|18.ok.32.pl.0.3ee.w.4w.s.j4.r.3w.24.2.0.0.0.0.1.0.2.0.0.0.0.2c
+L|John Reising|R|Brownstein Hyatt Farber Schrec|hu|cu|kb|19.ox.1f.pj.0.3cp.3c.1k.1h.94.13.3v.1f.3.0.0.0.1.0.0.0.2
+L|ED Pagano|D|Akin Gump Strauss Hauer & Feld|dx|8u|kb|1a.p8.o.ov.0.6hd.2h.33.r.10m.1d.lw.7e.0.2.0.1o
+L|Brandt Anderson|R|Brownstein Hyatt Farber Schrec|e3|bl|kb|1b.pc.i.ps.0.411.2c.10.17.bu.1a.7z.3g.4.0.0.0.1.0.0.0.3
+L|Zachary Mallove|D|Mehlman Consulting, Inc.|9r|6u|ka|1c.nu.cu.p2.0.3fb.4d.dt.14.4s.l.44.b.1.0.0.2k
+L|Travis Johnson|R|1607 Strategies, LLC|jf|bs|ka|1d.ny.b6.oe.0.2jr.11.16.o.4bj.2f.1em.ik.3.0.0.k
+L|Elizabeth Kelley|D|The Duberstein Group Inc.|9i|ak|ka|1e.nx.bm.oi.0.3jg.14.i.k.r0.v.gx.2h.3.0.0.2i
+L|Jerr Rosenbaum|R|Penn Avenue Partners|gg|9j|ka|1f.ot.1x.pw.0.4s2.14.2b.w.t9.u.37.2o.4
+L|Mary Stanton|D|Invariant LLC|9a|az|k9|1g.oa.62.ou.0.443.r.3d.p.3ct.2n.1dg.dh.0.2.0.aq
+L|Nichole Distefano|D|Mehlman Consulting, Inc.|92|70|k9|1h.no.fh.oe.0.3rz.4k.du.15.cr.14.7s.10.1.0.0.1y
+L|Steve Stombres|R|Harbinger Strategies, LLC|j2|ay|k8|1i.o8.6u.ov.0.6rx.24.3z.e.yq.1e.cd.3l.1.0.0.1e
+L|John Weber|R|Monument Advocacy|m3|f6|k8|1j.lo.1if.op.0.2fv.t.1v.o.4q.f.0.0.3.0.0.0.0.7
+L|Drew Griffin|R|Invariant LLC|iw|e9|k7|1k.ov.1o.pr.0.3mt.1e.3c.m.ms.15.d2.2g.3
+L|Thomas Davis|R|Holland & Knight LLP|me|cw|k7|1l.o0.a8.o2.0.2xk.r.g.g.ba.q.64.2z.0.1.2.0.1.3
+L|Logan Hollers|D|Invariant LLC|6j|bb|k6|1m.oi.3g.pp.0.3nn.10.1o.e.b4.19.6q.l.2.0.0.a.0.0.0.0.6
+L|Chris Miller|R|Crossroads Strategies, LLC|l7|9s|k5|1n.n4.p8.oc.0.47x.2e.6s.13.c6.n.24.7.3.1
+L|Jonathan Hiler|R|Miller Strategies, LLC|g3|bv|k4|1o.p2.z.py.0.901.1k.u.14.im.y.iz.4l.3.0.0.0.1.0.0.0.0.0.0.1
+L|William Miller|R|American Gaming Association|fr|dg|k4|1p.mv.tm.mc.0.1ky.1.s.a.3x.6.dk.3k.0.4.0.1k.0.5.0.0.0.0.0.1.z
+L|Mike McKay|D|Empire Consulting Group|ae|aw|k4|1q.p8.m.q4.0.4on.14.r.n.29s.1v.3ec.ah.1.0.0.uk.1.0.0.0.0.0.0.0.2v
+L|SAM Geduldig|R|Cgcn Group, LLC|jd|bi|k4|1r.o4.89.oo.0.3c5.1t.95.a.2ij.1p.zq.5w.1.0.0.a.1
+L|Ryan Mulvenon|D|Cassidy & Associates, Inc.|7y|9l|k3|1s.ot.1v.pr.0.4e7.10.1s.l.md.n.5w.2r.2.0.0.0.0.0.1
+L|Andrea Larue|D|NVG, LLC|81|9y|k3|1t.nq.em.o6.0.2df.j.1w.6.sw.20.h4.3n.1.1.0.2a
+L|Tucker Shumack|R|OGR|gl|7n|k3|1u.o1.9m.on.0.3th.1h.5f.o.xo.17.gc.2r.2.1
+L|JAN Beukelman|D|Tiber Creek Group|ah|6v|k3|1v.m8.172.mv.0.1qk.p.3a.e.4g.g.4q.d.3.0.0.z.0.0.0.0.9
+L|Naveen Parmar|D|Mehlman Consulting, Inc.|ct|a8|k3|1w.n6.oe.of.0.24p.40.c7.10.3a.j.16.f.3.0.0.5.0.0.0.0.2
+L|Langston Emerson|D|Mindset Advocacy, LLC|6u|9l|k3|1x.nz.ao.oh.0.2uy.1b.m.e.1o8.1h.p7.4h.2.0.0.7w.0.0.0.0.1
+L|Kevin O'Neill|R|Arnold & Porter Kaye Scholer L|cp|d1|k2|1y.of.46.ok.0.2v9.14.3i.x.2tf.3d.jt.47.0.0.0.6r.1.2.0.1
+L|BEN Miller|D|Kadesh & Associates, LLC|6f|dw|k2|1z.my.ry.oq.0.2gg.t.39.h.5z.g.o.2.2.0.0.i
+L|Jane Lucas|R|Alston & Bird LLP|f6|cp|k2|20.pi.9.q0.0.5hk.1u.1c.n.ra.16.bx.3w.1.0.0.5.0.0.2
+L|Marc Lampkin|R|Brownstein Hyatt Farber Schrec|gu|7a|k2|21.oq.2a.ov.0.634.2h.1x.1h.116.1i.s8.8a.0.0.0.2j.1.2.0.0.1.0.0.1
+L|David Bridges|R|Capitol Counsel LLC|jv|93|k1|22.ow.1i.pq.0.351.16.20.a.12k.15.e4.6x.2.0.0.0.1
+L|Zachary Rudisill|R|Akin Gump Strauss Hauer & Feld|ja|82|k1|23.op.2i.ov.0.aqg.20.1m.h.w5.17.ng.6d.3
+L|David Olander|R|Capitol Counsel LLC|jg|9t|k0|24.nx.bk.oj.0.32s.16.2v.a.1ci.1f.55.5x.2.0.0.0.1
+L|Michael Gaffin|D|The Smith-Free Group, LLC|b5|aa|k0|25.lo.1ia.mu.0.1x3.o.3w.b.3c.d.1d.2.5.m.0.i
+L|Sarah (Beatty) Rogers|R|Navigators Global LLC (Formerl|fj|au|k0|26.m9.16m.o6.0.3me.14.2s.r.8m.o.5.2.3.1.0.0.1.0.0.1.0.0.1
+L|John Christie|D|The Smith-Free Group, LLC|1j|ct|k0|27.ni.ip.os.0.26j.t.58.a.5e.v.2x.8.2.0.0.a
+L|Tyler Stephens|R|Fierce Government Relations|gi|8j|k0|28.oc.52.om.0.432.2s.8l.17.w5.t.ho.27.0.2.0.f.0.0.0.0.1
+L|Scott Riplinger|R|Cgcn Group, LLC|hj|8e|jz|29.o0.9z.oj.0.40m.1v.9l.c.jl.w.id.9c.2
+L|Corey Malmgren|D|Tiber Creek Group|bv|am|jz|2a.o2.9c.oq.0.7c6.19.3j.5.lz.y.9v.2i.1.0.0.p.0.0.0.0.1
+L|Emily Kirlin|R|Tiber Creek Group|ki|an|jz|2b.nw.c4.p2.0.3c3.z.3e.e.5p.h.1y.u.3
+L|Salim Alameddin|R|Crossroads Strategies, LLC|jc|cl|jz|2c.no.f6.p4.0.5tq.3c.89.16.3e.i.1x.8.2
+L|Alanna Temme|R|LMH Strategic Solutions|gy|bh|jy|2d.o8.6n.og.0.4zx.1j.2y.5.gc.h.7l.1v.1.0.0.0.0.0.2
+L|Jennifer Latourette|R|VAN Scoyoc Associates|km|7u|jy|2e.n9.mu.nj.0.21i.i.3m.f.9z.l.2v.1m.2.0.0.f.0.0.0.0.3
+L|Elizabeth Stanley|D|Resolution Public Affairs, LLC|99|7z|jy|2f.ou.1s.pn.0.35u.z.1q.5.eb.1a.40.13.3.1
+L|Kevin Yoder|R|Venture Government Strategies|gq|bw|jy|2g.mo.x2.pr.0.5jp.1b.3f.u.ae.1d.d.0.1.0.2.0.0.0.0.0.1
+L|Manny Rossman|R|Harbinger Strategies, LLC|kj|7d|jy|2h.nc.lj.ow.0.6dw.23.3x.e.158.1i.2x.1.2.1
+L|Milan Dalal|D|Tiger Hill Partners LLC|7j|c2|jy|2i.ow.1h.ps.0.4nd.s.3.1.gi.l.9y.41.2.0.0.s.1.1.0.0.1
+L|Mark Rayder|R|Alston & Bird LLP|g5|eq|jy|2j.od.4m.ok.0.2ye.1a.3f.d.213.35.6q.3n.2.1
+L|Sarah Egge|D|Splitoak Strategies LLC|bc|ao|jx|2k.nw.bu.ok.0.3jb.h.20.7.rl.1c.1ft.1e.1.0.0.p.0.0.1.0.1
+L|TOM Tilton|D|Troutman Strategies|5m|7u|jx|2l.nn.g2.ny.0.2tu.1a.1a.r.87.v.35.x.2.0.0.f
+L|Warren Tryon|R|Capitol Counsel LLC|e0|a5|jx|2m.o7.7a.oq.0.3jt.1b.33.h.2fm.29.14a.cf.1.1.0.0.1
+L|Joshua Hurvitz|D|NVG, LLC|71|ai|jx|2n.nw.bs.ok.0.3gy.q.2u.d.qb.1v.7a.23.1.0.0.1y.0.0.0.0.1
+L|VEN Neralla|D|Federal Street Strategies, LLC|9i|cn|jw|2o.ns.dp.p4.0.30k.q.19.6.5s.u.1m.1.4.0.0.5.0.0.0.0.1.0.0.0.w
+L|Shannon Finley|D|Capitol Counsel LLC|b9|8b|jv|2p.o1.9o.op.0.4sp.20.4v.h.yw.u.183.1q.0.0.0.2j.1.0.1.0.1
+L|Emily Murry|R|Tarplin, Downs & Young, LLC|i6|a8|jv|2q.p8.p.pw.0.5u2.27.2a.c.ks.u.7d.25.2
+L|Norm Coleman|R|Hogan Lovells Cadwalader US LL|kg|99|ju|2r.mw.tb.no.c.4f9.1h.o.v.44.9.3m.j.0.0.2
+L|David Thomas|D|Mehlman Consulting, Inc.|8k|7t|ju|2s.p0.15.pw.0.3ny.4i.dt.14.wg.22.op.3h.0.1.0.z.0.1
+L|Matthew Johnson|R|Klein/johnson Group|gd|b2|jt|2t.ov.1n.pn.0.31q.1h.29.x.we.w.1lz.5o.1.0.0.a.1
+L|Elizabeth Maier|R|Brownstein Hyatt Farber Schrec|fz|7p|jt|2u.o0.a9.nz.0.31e.19.28.q.6o.y.9d.3i.1.0.0.0.3
+L|Scott Gelbman|D|K&L Gates, LLP|7o|9u|jt|2v.p0.19.pb.0.2sb.26.2w.12.az.18.8q.30.1.0.0.p.0.0.0.0.2
+L|Andrew McKechnie|R|Tiber Creek Group|k0|ba|js|2w.ne.k6.oa.0.3m3.p.26.7.ec.k.32.w.2.0.0.0.0.1.0.1
+L|Kristina Dunklin|R|Forbes-Tate|e8|bz|js|2x.ns.dx.pc.0.3lj.1u.38.g.80.m.16.a.2.0.0.2
+L|Robert Babcock|R|Axadvocacy Government Relation|ju|9l|jr|2y.nx.bh.oj.0.3xj.1c.3m.f.na.u.91.2o.2
+L|Natalie Farr Harrison|R|Avoq, LLC|kv|b5|jr|2z.o1.9x.ok.0.3bk.1l.1b.l.13a.1e.lk.3p.4
+L|Marc Numedahl|D|Crossroads Strategies, LLC|cj|62|jq|30.nk.hi.p7.0.3kh.1w.5b.12.8m.d.19.5.2
+L|Ashli Scott Palmer|D|Resolution Public Affairs, LLC|8y|8k|jq|31.o4.8t.p0.0.36k.10.1q.5.7q.b.2o.e.1.4.0.0.0.0.0.0.3
+L|Matthew Leffingwell|R|Tiber Creek Group|f1|7c|jq|32.nc.lk.o3.0.38y.10.2p.c.cg.h.37.17.3
+L|Jonathan Kott|D|Capitol Counsel LLC|bf|bj|jq|33.mh.114.nw.0.254.y.g.9.20.a.z.4.5.0.0.k.1
+L|MJ Kenny|D|Kountoupes Denham Carr & Reid|8u|76|jp|34.ny.b3.p9.0.44e.16.1s.o.5f.l.8e.5.1.0.0.14
+L|Michael Long|D|S-3 Group|bm|8g|jp|35.nv.cf.ov.0.2pk.10.m.2.58.l.ae.f.1.1.0.5y.0.0.0.1
+L|SAM Olswanger|R|Akin Gump Strauss Hauer & Feld|kt|8z|jp|36.ps.3.qb.0.7z9.35.5n.15.2d2.1r.ju.an.0.2.0.0.1
+L|Philip English|R|Arentfox Schiff LLP|ir|cv|jp|37.mw.t7.n2.0.167.x.41.x.uo.1w.ae.5u.0.0.2.5.1
+L|Greg D'angelo|R|The Nickles Group, LLC|i8|92|jp|38.ne.kh.nw.0.319.s.35.h.7o.i.8a.22.0.3.0.2.0.0.1
+L|Elizabeth Greer|D|Forbes-Tate|c7|9c|jp|39.o6.7w.oq.0.5g8.29.2x.f.mi.1e.e6.57.1.0.0.5.1.0.0.0.1
+L|Lori Denham|D|Kountoupes Denham Carr & Reid|9s|9n|jp|3a.o7.7b.or.0.3qf.13.12.c.1mx.23.1mp.66.1.0.0.k.0.0.1.1
+L|Daniel Ziegler|R|Williams And Jensen, PLLC|i3|b3|jp|3b.ol.2y.oz.0.27j.1r.14.n.e6.n.7c.27.2.0.0.a
+L|Charlotte Ivancic|R|Tarplin, Downs & Young, LLC|iv|9v|jp|3c.nu.cp.of.0.6uv.2c.2b.c.d4.g.5c.k.2.0.0.0.0.0.0.0.3
+L|Alexander Perkins|D|Mehlman Consulting, Inc.|an|69|jp|3d.ny.b1.pi.0.4ui.4h.dr.15.6q.x.12.g.1.0.0.2.0.1
+L|Oscar Ramirez|D|Fulcrum Public Affairs LLC|6l|b0|jp|3e.os.20.pl.0.2k8.1f.9.h.1m3.1k.en.4r.3.0.0.17
+L|James Moran|D|Moran Global Strategies, Inc.|7f|6k|jp|3f.o1.9k.o2.0.2bk.c.0.1.ow.14.74.1u.0.0.2.3h.2.1.0.0.0.0.0.0.2
+L|Christopher Matthiesen|D|Federal Hall Policy Advisors|50|48|jo|3g.ny.ax.pb.0.4ln.1c.19.g.6t.f.28.f.3.0.0.0.0.0.0.0.1
+L|Brian Greer|D|Empire Consulting Group|at|7s|jo|3h.oi.3h.pq.0.2zi.y.k.m.16o.1l.3w.q.4.0.0.0.0.1
+L|Michael Williams|D|Forbes-Tate|74|bp|jo|3i.no.fe.p7.0.47b.24.2z.i.5z.f.z.c.2
+L|Shimon Stein|R|S-3 Group|kf|af|jo|3j.oe.4k.p6.0.29l.1o.1i.e.kc.x.6i.2s.2.0.0.0.1
+L|Melissa Edwards|R|Missy Edwards Strategies, LLC|g8|al|jo|3k.mu.tu.nx.0.348.e.6h.4.a6.e.8g.2.1.0.0.0.0.3
+L|Helen Tolar|R|Mehlman Consulting, Inc.|ef|5z|jo|3l.nx.bq.p0.0.3hz.4d.df.15.50.f.2x.r.1.1
+L|Jason Gleason|D|Crossroads Strategies, LLC|az|7z|jo|3m.np.f3.oa.0.4wg.2u.7r.y.9v.h.6j.2f.1.1
+L|Russell Sullivan|M|Brownstein Hyatt Farber Schrec|d6|bq|jo|3n.ol.2u.ot.0.7f4.2q.19.x.nc.1j.8h.31.0.1.0.k.1.1.0.0.3
+L|David Schwietert|R|Akin Gump Strauss Hauer & Feld|kd|7y|jn|3o.o1.9w.oi.0.2xv.16.1a.l.2s.c.3q.v.1.0.0.0.0.0.8
+L|Jennifer Olson|R|Tiber Creek Group|jo|8b|jn|3p.n7.nu.o4.0.544.1d.2q.c.6j.f.4q.e.1.0.0.0.1.1
+L|JAY Sulzmann|R|Penn Avenue Partners|k1|a4|jn|3q.nr.e3.oe.0.4by.1a.2q.w.a8.x.8m.1s.2
+L|Caitlin VAN Sant|D|Mehlman Consulting, Inc.|8h|88|jn|3r.mq.vu.nt.0.33z.3w.d6.13.54.n.1x.a.1.0.0.p
+L|Tripp McKemey|R|Brownstein Hyatt Farber Schrec|kz|74|jn|3s.oa.5u.p6.0.2xq.1v.1c.y.66.16.1o.i.3
+L|John Steitz|R|Ridgeline Advocacy Group LLC|l8|8y|jm|3t.op.2j.pk.0.347.1g.1e.x.lv.s.dg.2i.2.1
+L|Benjamin Klein|D|Invariant LLC|9c|c7|jm|3u.ol.30.on.0.3vz.1k.3h.w.sh.1f.p1.3z.1.0.0.a
+L|Olivia Kurtz|R|S-3 Group|ig|8k|jm|3v.o2.9d.p9.0.5tl.1k.z.5.6a.b.1p.15.3
+L|Edward Royce|R|Brownstein Hyatt Farber Schrec|h5|97|jk|3w.of.41.ok.0.2yh.1a.8.13.1xz.2p.7p.3t.0.0.2.0.1.1
+L|Christopher Buki|R|S-3 Group|le|bn|jk|3x.nn.g9.o8.0.2it.23.1w.e.q4.1q.7e.1w.3
+L|Christopher Wilcox|D|Williams And Jensen, PLLC|a4|8h|jk|3y.o4.8d.ob.0.3s6.1q.3t.l.a7.z.1fg.1y.1.1
+L|Dennis Cardoza|M|Foley & Lardner LLP|5v|a5|jk|3z.og.3s.of.4.2m5.1e.4.b.1z4.4j.7n.38.0.0.2.1y
+L|Jeffrey Strunk|R|Forbes-Tate|ga|cl|jk|40.nl.gy.o4.0.3cl.1p.2y.8.b9.i.5k.3d.2
+L|Jeffrey Carroll|D|Capitol Counsel LLC|bx|8u|jj|41.ok.36.py.0.576.21.40.l.lw.1a.1k.14.1.0.0.0.1.0.0.0.1
+L|Margaret Joseph|D|Tarplin, Downs & Young, LLC|as|bg|jj|42.l1.1wh.lz.0.4be.1w.2l.c.f.3.k.0.3.0.0.0.0.1.0.0.1
+L|Joseph Eannello|R|Capitol Counsel LLC|hd|bb|jj|43.mt.ur.o2.0.4i6.21.41.m.5k.k.i.q.2.0.0.0.0.0.0.0.0.0.1
+L|Benjamin Quayle|R|Venture Government Strategies|j4|c0|jj|44.mu.tv.o4.0.3rf.y.20.n.8m.j.u.e.0.0.2
+L|Joseph Britton|D|Pioneer Public Affairs|ad|d7|jj|45.ol.2w.pi.0.2kd.l.a.8.us.1e.7b.1y.3.0.0.p.0.0.0.0.0.0.0.1
+L|Ivelisse Porroa-Garcia|D|Crossroads Strategies, LLC|aq|ef|jj|46.n4.ow.oe.0.2sp.1q.6o.10.22.i.d.0.2
+L|Gordon Bates|R|Akin Gump Strauss Hauer & Feld|c0|a0|jc|4s.pb.j.ps.0.35a.13.3c.q.164.1r.k6.26.1.0.0.0.1
+L|Carlisle Clarke|R|VAN Scoyoc Associates|mf|91|jb|4x.nq.ea.o2.c.2kb.s.2s.9.hs.s.6i.16.1
+L|Daniel Farmer|D|BGR Government Affairs|8b|ah|j4|5v.pg.a.q2.0.5y1.20.d.m.wc.1e.go.2m.2.0.0.5.0.0.0.0.2
+L|JON Porter|M|Porter Group, LLC|fc|8n|j2|69.lv.1ei.m2.c.qa.e.7.9.z1.v.5b.10.0.3.2.1u.0.1
+L|William Wichterman|R|Covington & Burling LLP|m8|4j|ip|87.mp.wl.ms.6.37r.a.e.h.1y.4.2q.y.1.0.0.0.4
+L|Mark Warren|R|Brownstein Hyatt Farber Schrec|g7|de|il|8q.pi.8.py.0.5xr.27.13.z.je.1f.a1.4v.1
+L|Erskine Wells|R|BGR Government Affairs|kh|a1|ii|96.pl.5.q4.0.5u4.1u.0.u.1bt.1m.18c.66.1.2.0.0.2
+L|Ryan Leavitt|R|Barker Leavitt, PLLC (SKA MR.|mm|5q|ia|b3.n2.py.p8.c.32j.m.1.l.a0.d.5.3.5
+L|Chris Jahn|R|American Chemistry Council|ft|5t|i8|bf.mi.10f.ls.c.4yk.1.64.u.p.1.6e.55.0.0.0.0.0.0.0.0.0.5.0.1
+L|Remy Mason|D|BGR Government Affairs|cl|9v|i8|bn.pg.b.q2.0.5jt.1y.5.q.js.1g.j8.2k.2.0.0.0.0.0.0.0.1
+L|Robert Goodlatte|R|Goodlatte Group, LLC F.k.a. Ro|ok|fe|i7|bx.k7.2el.n7.8.1g3.5.27.7.be.1y.0.0.0.0.2
+L|Joseph LAI|R|BGR Government Affairs|kk|cb|i3|d1.pf.d.pw.0.4ay.1k.0.q.sb.10.1d2.6p.1.3.0.0.1.0.0.0.1
+L|Collin Peterson|M|The Peterson Group Inc|h8|ax|i0|dd.k2.2h2.m4.c.r2.c.26.3.nr.19.p.0.0.0.2
+L|Tola Thompson|D|Ballard Partners|5s|ca|hz|dv.lp.1i6.mu.4.2fu.18.2.u.2c.8.1t.1.1.1.0.p.1.0.0.0.1
+L|Kate Hull|R|Fierce Government Relations|il|87|hy|e3.nw.cc.ok.4.4i5.2f.9j.x.mk.p.8r.1s
+L|TED Lehman|R|Todd Strategy Group|i3|c1|hw|ej.q0.1.ps.0.3yy.22.1y.d.m6.w.ds.2q.0.1
+L|SYD Terry|D|BGR Government Affairs|b3|e0|ht|ey.pd.g.pz.0.3qb.1g.1.r.ts.1t.a8.2g.2.2
+L|Jonathan Heafitz|R|Pharmaceutical Care Management|mb|9z|hl|hd.pd.f.oy.0.7x8.1.4j.6.1cc.3o.eq.4o.0.0.0.a.0.0.0.0.0.0.0.1
+L|Carlos Trujillo|R|Continental Strategy, LLC|go|4h|hi|i5.oo.2l.ob.g.9b2.26.0.y.eh.9.k8.53.0.0.0.0.1.1.0.0.0.0.1
+L|James Brandell|R|John Hancock Life Insurance Co|lp|3h|hh|ig.mc.145.m8.4.1l4.i.1c.k.30.6.14.13.1
+L|Scott Mason|U|Holland & Knight LLP|mr|6l|hb|ki.lc.1p5.kw.g.1l4.p.1b.i.h.3.2o.1b.0.0.0.0.1
+L|Shawn Donilon|R|National Association Of Broadc|ip|dq|h1|oh.pw.2.pj.0.4ls.1.2b.4.8w.d.7x.2i.0.0.0.0.0.0.0.0.1.0.0.1
+L|Shannon Kellogg|R|Amazon.com Services LLC|ka|8f|gx|pq.na.m6.my.o.1mo.1.1w.t.62.i.69.2p.0.0.0.0.0.0.0.0.7
+L|John Leganski|R|Harbinger Strategies, LLC|ln|6a|gx|pv.lo.1ig.mq.1.5lw.20.3k.d.u.5.p.8
+L|Timothy Costa|R|Continental Strategy, LLC|jx|c3|gx|pz.od.4o.pf.8.556.14.0.v.8u.d.1w.k.1
+L|Natalie McIntyre|R|Miller Strategies, LLC|be|6h|gs|s4.lj.1kx.n0.4.1kx.v.5.w.1t.4.a.3.2
+L|Travis Lucas|R|Lucas / Compton|kx|fp|gr|sl.o6.7p.op.c.28i.d.0.1.dy.8.48.1g.1
+L|Matthew Haller|R|International Franchise Associ|nx|5z|gk|w6.la.1qh.k6.c.19u.1.14.5.p.1.46.2f.0.0.0.0.0.1.0.0.0.2.0.3
+L|Leslie Belcher|M|Steptoe LLP|hb|7n|gi|x2.po.4.pw.0.3mh.v.1.m.ve.27.cb.1e.0.0.0.f.1
+L|Tracie Pough|D|Ballard Partners|58|7t|g4|13x.lo.1ij.n9.8.1fl.t.2.n.20.a.f.1.1.0.0.0.1
+L|Truman Reed|R|Akin Gump Strauss Hauer & Feld|du|er|g0|16a.gk.4n7.fl.8.1d1.10.d.n.0.0.b.6.2.2
+L|Rick Zampelli|R|Cornerstone Government Affairs|k9|ej|fz|16o.mp.w3.nn.c.24o.18.6.i.9q.u.1g.n
+L|Scott Kamins|R|Kamins Consulting|pd|fi|fy|177.lh.1mb.mh.o.1vx.a.9.3.2c.8.9.2
+L|Terry Campbell|R|Nasdaq, Inc.|gc|7k|fx|17r.mi.10u.m1.c.2c2.1.o.3.z.4.34.21
+L|Christopher Lacivita|R|Checkmate Government Relations|h2|dw|fw|18a.kp.246.lz.x.8bu.37.3.15.u.1.2.7.0.0.0.0.0.0.0.0.0.0.0.0.p
+L|Paul Richman|D|Insured Retirement Institute|46|4q|fu|1a0.l6.1tc.k3.4.10o.1.5n.5.f.3.u.q.0.0.0.0.0.0.1.0.0.0.0.1
+L|Matthew Forck|M|Ameren Services|q4|8a|fq|1c6.n0.r3.mh.4.2l7.1.y.1.19.6.4t.25
+L|Joseph Devooght|R|Textron Inc.|cy|5i|fq|1c7.mm.y1.m3.c.2ur.1.0.0.w.3.3u.1v.1
+L|Michael Galano|U|Holland & Knight LLP|kq|6y|fo|1dm.gb.4ui.eq.c.1sg.f.17.h.0.0.z.g.0.0.0.0.2.0.0.0.5
+L|Jameel Aalim-Johnson|D|Nasdaq, Inc.|5z|98|fn|1du.n7.nh.mz.6.2c2.1.o.3.4c.6.41.1l
+L|Theodore Okon|R|Community Oncology Alliance|3p|eq|fl|1f6.pc.h.ox.0.5d9.1.7.2.1w0.24.46.23.0.0.0.0.0.0.0.0.0.0.0.1
+L|Craig Carbone|R|Continental Strategy, LLC|cf|30|fj|1g4.lm.1jn.m0.4.2on.q.0.m.a.1.4g.2.1
+L|William Walters|R|Select Medical Holdings Corpor|cn|ee|fe|1j8.pe.e.ow.0.5k0.1.0.1.2n4.18.64.29.0.0.0.a.0.1.0.0.0.0.0.0.2s
+L|Robert Porter|R|Capitol Hill Policy Group LLC|jr|fo|ev|1xh.j2.308.mb.2.1bf.d.22.o.5u.8
+L|Cameron Krier Massey|M|Cameron Krier Massey, Inc. DBA|i2|es|es|1zp.h7.43i.jv.c.ku.2.u.9.28.3.0.0.1
+L|Kent Hance|R|Hance Scarborough|ka|ce|er|20o.ln.1iw.lc.c.hs.e.5.c.we.14.zb.92.0.0.0.a
+L|Mike Carr|D|Boundary Stone Partners|pi|4l|eq|213.lg.1n7.lv.6.1v1.i.2.l.14.5.28.3.0.1
+L|JOE Ellis|R|BGR Government Affairs|i0|fb|en|23v.ma.160.m8.4.ry.l.0.f.3m.6.33.17.1
+L|Michael Doyle|D|K&L Gates, LLP|5b|e5|ed|2c9.ke.2a2.jr.c.i8.f.j.j.1m.6.1t.14.0.0.1
+L|George Sorial|R|Javelin Advisors LLC|p9|ed|ec|2d2.id.3ed.le.c.1e0.9.0.a.2i.2.0.0.0.0.0.0.3
+L|Thomas Kahn|D|The Cormac Group, LLC|ai|cs|e9|2f7.l3.1v6.l7.c.gx.a.e.6.rz.y.sx.b.0.0.0.0.0.0.0.0.8
+L|Peter Grollman|M|The Children's Hospital Of Phi|fv|du|e4|2k0.k2.2gt.kh.c.o4.1.x.7.2d.6.1r.4
+L|John Tanner|D|Bridgeway Advocacy|l1|2f|e4|2k2.g6.4yz.ih.2.gs.6.1.2.k.2.0.0.0.0.2.0.3
+L|Paul Feenstra|D|Paccar Inc|cc|45|e2|2lr.ky.1yb.kz.c.1sq.1.1.g.k.2.k.a.0.0.0.0.0.0.1.1.2
+L|Laramie Adams|U|Texas Farm Bureau|es|gx|dv|2rc.gm.4l5.f5.o.2dz.1.7.0.0.0.i.7.0.0.0.0.0.0.0.0.1.0.0.1
+L|Todd Askew|U|American Medical Association|p5|3f|du|2se.eb.6hi.f8.c.2kn.1.cv.16
+L|Lori Laudien Ziebart|M|Ziebart Consulting, LLC|lv|9q|ds|2u4.k6.2ex.lr.c.nc.1.c.2.z2.m.5.0.0.0.0.0.0.0.0.0.0.0.0.1
+L|Matthew Shapanka|U|Covington & Burling LLP|96|68|dr|2vd.jm.2pu.jy.4.1fz.2.9.a.4.3.i.0.0.0.0.0.0.0.0.0.1.0.0.0.2
+L|Wayne Pacelle|M|Animal Wellness Action|82|84|dp|2wg.l5.1tw.kb.8.94.1.1c.c.1sw.42.2s.24.0.0.0.0.0.0.0.0.0.0.0.1
+L|Thomas Fletcher|R|Blue Cross And Blue Shield Ass|n2|81|dh|34t.do.74e.eb.4.q4.2.ax.7.0.0.0.0.1.0.0.0.0.0.0.0.2
+L|Brad Close|U|Nfib (National Federation Of I|c0|2h|dg|35p.e1.6r6.ew.8.1zx.2.4e.d
+L|Kevin Conlon|D|Conlon Public Strategies|3v|4w|de|37i.lj.1l3.lb.2.jq.6.0.b.hs.p.95.2s.0.0.0.u.0.0.0.0.3
+L|Christopher Kearney|U|The Ferguson Group, LLC|ja|g3|dc|39g.dg.7ch.ev.c.1y8.t.19.n
+L|Regan Beck|U|Texas Farm Bureau|fs|hl|d9|3bu.go.4iv.f5.c.2dz.1.5.0.0.0.l.8.0.0.0.0.0.0.0.0.0.0.0.1
+L|Natalie Torentinos|U|National Association Of Childr|fm|fe|d8|3d3.dz.6tr.f5.c.2ej.1.2b.g.0.0.0.0.0.0.0.0.0.0.0.1
+L|MAX Richtman|U|National Committee To Preserve|dl|gc|d4|3ha.dz.6ts.cv.14.nu.1.4t.c.0.0.1.0.0.0.0.0.0.0.0.0.0.0.0.1
+L|Kelly Bobek|U|Volvo Group North America, LLC|l2|gk|d0|3ln.fa.5o0.dn.c.zf.1.1f.6.0.0.f.6.0.0.0.2.0.0.0.0.1
+L|VIN Weber|R|Mercury Public Affairs, LLC|n9|93|cy|3n6.hi.3w5.ka.c.hj.5.d.3.5d.6
+L|Patrick Flood|R|Cornerstone Government Affairs|kk|8q|cp|3wx.ka.2ce.ks.8.me.h.1.a.3h.e.p.c
+L|Anthony Wilkinson|U|National Association Of Govern|oy|av|ch|465.dh.7bx.e7.o.1bd.1.12.2
+L|Mike Conaway|U|Conaway Graves Group, LLC|qd|a6|c3|4lp.c5.8yu.d3.c.qh.9.2.1.0.0.0.0.0.0.2
+L|Haley Olchyk|U|Nextera Energy, Inc.|y|eh|by|4rq.eq.63t.fl.c.3m0.1.0.j.0.0.0.0.0.0.0.0.0.0.1
+L|Manuel Espina|U|Continental Strategy, LLC|g4|he|bu|4w1.dv.6xu.f0.o.26b.9.0.4
+L|Steve Stivers|R|Ohio Chamber Of Commerce|im|e2|bh|5b6.hz.3lk.g5.4.0.1.4.5.c6.g.6f.22.0.0.2
+L|Jamie Dangers|U|Susan B Anthony List|nr|l|bd|5ex.c9.8u3.cj.c.jy.1.8d.2.0.0.0.0.0.1
+L|Sean McCarty|U|Helena Agri-Enterprises, LLC|l3|1v|bd|5f4.gi.4o4.iy.c.11i.1.0.2.5.1
+L|Jeff Duncan|U|Covenant Government Affairs, L|ac|ei|as|61c.h4.45l.h5.4.9v.a.0.9.a.2.8.4.0.1.1.0.0.0.0.0.0.0.1
+L|Mark Bowersox|U|Manufactured Housing Institute|nc|g3|aa|6m0.f2.5ud.br.c.d2.1.2.c.0.0.57.35.0.0.0.0.0.0.0.0.0.0.0.1
+L|Maryanne Dunlap|U|Chattem, Inc D/b/a Opella|oj|ec|a2|6ua.cj.8gg.dn.c.z0.1.8.1
+L|Denise Edwards|U|National Children's Alliance|r7|23|9t|750.d2.7t2.ec.c.1eu.1
+L|Heather Ansley|U|Paralyzed Veterans Of America|br|49|9b|7q1.a0.cbo.aa.c.50.1.iy.j.0.0.0.0.0.0.0.0.0.0.2.0.b.1.1.1
+L|Steve Symms|U|Parry, Romani, Deconcini & Sym|oq|8l|99|7ro.bv.9cg.ca.8.h8.5.0.1.0.0.0.0.0.0.0.0.2.1
+L|Laura Hall|D|Bipartisan Policy Center Actio|r|5l|97|7tu.by.98o.cu.4.ni.1.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.0.1
+L|Tiernan Sittenfeld|U|League Of Conservation Voters|61|h8|93|7yr.bq.9kw.bs.4.5g.1.80.u.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1
+L|LIZ Clark|U|International Health Racquet &|60|89|92|7z4.cm.8co.b4.o.8w.1.6.0.0.0.9.4.0.0.0.0.0.0.0.0.0.0.3
+L|Mini Timmaraju|U|Reproductive Freedom For ALL|p|5q|91|80u.bf.a1f.9r.4.3b.1.4a.d.0.0.w.0.0.0.0.p
+L|Alisa Casavant|U|Arthritis Foundation|5x|o|8m|8g5.b6.aea.bu.c.dk.1.n.8
+L|David Bradley|U|David A. Bradley|b2|h4|89|8ul.c0.96b.cx.c.o9.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1
+L|JT Young|U|Ford Motor Company|lm|1x|83|90k.bu.9e4.c0.o.eu.1.0.e
+L|Daniel Zimmerman|U|Boundary Stone Partners|at|3q|7z|94e.be.a3g.c3.4.fp.b.4.a.0.0.0.0.0.0.0.0.0.0.0.0.0.0.2
+L|Josh Winegarner|U|Texas Cattle Feeders Associati|fd|hf|7w|97x.b9.aah.b1.c.8c.1.d.f
+L|Monica Reid|U|National Fair Housing Alliance|ov|33|7s|9c2.am.ba3.b2.c.8o.1.d.2.0.0.0.0.0.0.0.0.0.0.1
+L|TOM Luce|U|TOM Luce Consulting|nt|bo|7h|9nn.ed.6f4.g2.4.32.1.0.0.k.3
+L|Fred Wertheimer|U|Democracy 21|5d|4o|7g|9pr.a9.bve.am.c.6e.1.12.e.0.0.0.0.0.0.0.0.0.0.0.0.2
+L|Dustin Bryant|U|The Texas A&M University Syste|c3|g8|7a|9wc.ax.ast.bh.c.b5.1.5.1.0.0.0.0.0.0.0.0.0.0.0.0.2
+L|Ryan Whitehouse|U|Illinois Agricultural Associat|78|40|72|a3v.ci.8im.aq.8.6w.1.0.2.0.0.2.0.0.0.0.0.0.0.0.0.1
+L|Zachary Hartman|U|Ducks Unlimited, Inc|lt|1o|60|b7x.a7.bzr.aj.c.60.1.2.7.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1
+L|Katy Button|U|Georgetown University|eg|ha|5u|be8.bp.9mk.ci.c.0.1.0.0.2.1.0.0.0.0.0.0.0.0.1
+L|Francis Bradley|U|Electricity Canada (Formerly K|mx|go|5r|bgk.ag.bjy.av.c.7l.1.0.3
+L|ROB Wallace|U|ROB Wallace Group, LLC|pk|f4|5e|btj.am.b9g.b3.4.8r.1.0.2
+L|Steven Winberg|U|Net-Negative Co2 Baseload Powe|ox|ak|4s|cf3.9z.cdp.9x.c.3r.1.0.0.0.0.c
+L|DAN Stein|U|Federation For American Immigr|r4|fu|44|czc.8j.eya.8a.c.d.1.e.0.0.0.0.0.0.1.0.0.0.0.0.1
+L|Thomas Porter|U|Iraq And Afghanistan Veterans|m|2b|3t|d95.8h.f0l.88.o.a.1.9.2
+L|Nikki McKinney|U|Democracy Forward|2w|21|3q|db9.91.e3f.8y.e.1e.1.1
+L|Bill Woolf|U|Woolf Strategic Solutions Grou|nm|eq|2o|e9l.8c.f9x.81.c.3.4
+L|Patricia Miller|U|American Wild Horse Campaign|hp|gp|2d|ejc.8i.ezm.89.c.b.1.0.4
+L|Garrett Harencak|U|Harencak Consulting|63|6e|1o|f3s.7z.g0p.7k.c.0.1
+K|American Petroleum Institute|U||df|a4|oq|1.nzw.60.3b.b6s.1v.9.0.0.0.6.7.t
+K|National Association Of Realtors|U|501(c)(6)|ap|c4|oe|2.5g40.4r.2u.moy.5.5.0.0.0.0.0.15
+K|American Chemistry Council|U||cj|73|o9|3.1kls.6i.3b.s2.1c.9.0.0.0.1.1.w
+K|AFL-CIO|U||76|dv|o8|4.8do.dh.66.1mx.d.7.0.0.0.4.4.n
+K|Southern Company|U||it|90|o3|5.13f1.16.v.2s.k.5.0.8.d.0.0.g
+K|American Fuel And Petrochemical Manufacturers|U||b6|c5|nm|6.w6w.1x.19.gj.11.4.0.0.0.2.2.4
+K|Johnson & Johnson|U||ds|au|nj|7.w80.2u.1l.35.9.1.0.g.i.8.9.e
+K|American Civil Liberties Union|U||7l|dq|nj|8.6gd.fo.6j.a0.6.j.0.0.0.1.1.18
+K|Association Of American Railroads|U||e4|ay|nj|9.hb3.3l.22.rs.3.d.0.0.0.1.1.4
+K|Microsoft|U||gw|7x|nd|a.103w.40.29.f.2.6.m.s.10.0.0.y
+K|Doordash|U||c5|bu|n6|b.94c.1z.1i.u5.4.1.0.2.0.0.0.f
+K|CVS Health|U||bq|9e|n3|c.zdr.1k.x.10y.1.5.0.6.7.6.6.7
+K|League Of Conservation Voters|U|501(c)(4)|83|fv|n1|d.33e.a6.4w.1gn9.b.0.0.0.0.0.0.v
+K|International Association Of Fire Fighters|U||bh|cz|mo|e.2av.4t.34.up.2.9.0.0.0.2.2.x
+K|General Motors|U||cr|9g|mh|f.1mf2.26.1f.64.3.0.0.1.3.0.0.i
+K|National Nurses United|U||4m|c8|mf|g.1va.3k.20.5o1.4.1.0.0.0.3.3.g
+K|American Federation Of Teachers|U||7i|e6|mc|h.4ce.gu.6v.7n.3.2.0.0.0.0.0.j
+K|Elevance Health, Inc.|U||f3|bi|mb|i.pf5.2c.19.8k.1.3.0.4.2.2.2.7
+K|Pfizer Inc|U||bb|9s|m9|j.169t.2i.1i.2x.2.0.0.e.e.5.5.g
+K|Valero Energy Corporation|U||iy|db|m7|k.9om.n.i.6y.5.0.0.4.1.0.0.c
+K|American Federation Of State County And Municipa|U||7a|f1|m6|l.7gw.e8.5x.6yf.2.0.0.0.0.0.0.2
+K|Altria Client Services LLC|U||cm|bf|m5|m.1cx8.1q.11.ghk.2.0.0.0.0.1.1.c
+K|American GAS Association|U||js|6i|m2|n.4fg.1h.y.u.7.a.1.0.0.1.1.7
+K|American Exploration & Production Council|U||k6|di|ln|o.659.1h.w.2s.a.1.0.0.0.0.0.a
+K|Duke Energy Corporation|U||ho|80|lm|p.qxq.48.2d.0.8.5.0.1.c.0.0.i
+K|United Airlines, Inc.|U||c9|7o|ll|q.jf6.16.t.1c.4.1.0.1.1.0.0.8
+K|Meta Platforms, Inc.|U||jb|6y|ll|r.2711.2y.1s.4v.0.2.0.11.x.0.0.s
+K|Communications Workers Of America|U||8w|3b|lk|s.5hz.3a.1z.dmv.0.5.0.0.0.1.1.i
+K|Safari Club International|U||my|c8|li|t.370.m.f.3v.4.3.0.0.0.0.0.4
+K|National Education Association|U||7u|ee|lh|u.95g.cm.5b.b9.2.0.0.0.0.3.3.g
+K|Intel Corporation|U||gx|6t|lh|v.hyy.1m.12.5.5.2.0.d.a.0.0.i
+K|National Community Pharmacists Association|U||b0|7h|lg|w.4lc.30.1k.rs.1.3.0.0.0.0.0.i
+K|Biotechnology Innovation Organization|U||8n|9p|lg|x.r9j.7i.3f.p.3.3.0.0.0.4.5.q
+K|Poet LLC|U||h0|cc|lg|y.bx1.15.n.el.3.0.0.0.0.1.2.e
+K|The Boeing Company|U||eu|6x|le|z.15i6.38.1u.0.5.3.0.g.h.0.0.u
+K|Federation Of American Hospitals|U||bn|e3|lb|10.bj6.2t.1k.m.5.0.8.0.0.a.c.5
+K|Coinbase, Inc.|U||al|dd|l9|11.fff.l.i.29wt.0.9.0.0.0.1.1.e
+K|Delta AIR Lines|U||dw|b8|l8|12.lww.3o.26.z.3.0.0.1.1.1.1.p
+K|Vertex Pharmaceuticals|U||em|bd|l5|13.h9y.16.v.8c.1.0.0.4.4.3.3.e
+K|The Home Depot|U||cx|8q|l4|14.cd0.1p.16.1e.0.5.0.t.w.1.1.r
+K|Human Rights Campaign|U||fe|7b|l4|15.2s7.em.4x.r.4.2.0.0.0.1.1.l
+K|Airlines For America|U||hx|8r|l2|16.4me.1s.16.a.d.c.0.0.0.2.2.9
+K|American Property Casualty Insurance Association|U||fg|9i|l0|17.lf6.bb.5d.d7.0.4.0.0.0.0.0.d
+K|Bristol Myers Squibb|U||er|b0|kx|18.sma.1w.16.a.5.0.0.5.4.6.7.4
+K|American Israel Public Affairs Committee|U|501(c)(4)|b7|43|kx|19.9nh.7o.32.vmw.0.1.0.0.0.0.0.8
+K|Service Employees International Union|U||7k|8i|kv|1a.1cm.h.d.8w.4.2.0.0.0.2.2.1
+K|GUN Owners Of America Inc|U||8a|4d|ku|1b.6q3.fc.5n.109.0.2.0.0.0.0.0.4
+K|Xcel Energy Inc|U||k7|6s|kt|1c.74e.6z.35.0.6.2.0.2.4.0.0.4
+K|National Mining Association|U||e2|5p|ks|1d.9bx.7t.38.0.16.6.1.0.0.1.1.n
+K|Wells Fargo & Company|U||66|8s|kq|1e.e05.k.f.32.0.3.0.7.f.0.0.b
+K|Edison Electric Institute|U||g0|80|ko|1f.xlw.6l.3s.0.v.7.0.0.0.1.1.b
+K|National Association Of Manufacturers|U||8s|6l|kn|1g.quq.32.28.0.g.k.0.0.0.5.5.1p
+K|American Hospital Association|U||ej|85|km|1h.23im.7q.3e.0.e.7.0.0.0.b.d.r
+K|Laborers' International Union Of North America|U||ia|3i|kl|1i.4zg.11.p.858.0.2.0.0.0.3.3.8
+K|International Brotherhood Of Teamsters|U||b9|4u|kk|1j.4bb.51.33.1e.1.9.0.0.0.1.1.c
+K|Advanced Micro Devices (AMD)|U||ea|8g|kk|1k.dgg.i.c.rs.0.1.0.i.h.0.0.n
+K|RAI Services Company|U||bg|c6|kk|1l.pxf.k.g.u34.1.0.0.0.0.0.0.c
+K|National Association Of Home Builders|U||di|5m|kj|1m.blh.2q.1z.0.j.h.0.0.0.2.2.p
+K|National Rural Electric Cooperative Association|U||gb|ff|kj|1n.den.3u.21.0.m.8.0.0.0.0.0.6
+K|American Society Of Anesthesiologists|U||77|6z|kj|1o.3hq.2j.1t.5f.1.2.0.0.0.4.4.g
+K|Alkermes, Inc.|U||ew|90|kj|1p.f3m.1g.w.1g.2.0.0.1.0.0.0.c
+K|Siemens Corporation|U||he|68|kh|1q.cwq.w.m.16.3.1.0.0.0.0.0.10
+K|American Trucking Associations|U||hd|57|kh|1r.8ti.a0.4l.0.9.8.0.0.0.0.0.j
+K|Davita|U||fn|bg|kh|1s.gqs.z.i.2s.2.0.0.0.1.1.1.7
+K|AT&T|U||g5|65|kg|1t.14sy.49.2f.28.0.0.0.r.11.0.0.s
+K|Everytown For GUN Safety Action Fund|U||la|dm|ke|1u.7iu.2w.1r.gn8.0.0.0.0.0.0.0.7
+K|National Retail Federation|U||7e|63|kb|1v.rfi.3d.22.0.8.4.0.0.0.0.0.z
+K|Phillips 66|U||jh|7r|ka|1w.j42.2f.1i.0.i.0.0.5.3.0.0.v
+K|Alliance For Automotive Innovation|U||mh|76|ka|1x.ifh.17.u.0.r.b.0.0.0.2.2.g
+K|American Forest & Paper Association|U||ha|6k|k9|1y.9h4.21.1i.0.f.5.0.0.0.2.2.g
+K|Fedex Corporation|U||ib|5r|k9|1z.14uv.5a.30.0.7.0.0.3.3.0.0.c
+K|Environmental Defense Action Fund|U|501(c)(4)|al|eu|k7|20.5kk.1l.13.m9o.0.0.0.0.0.0.0.h
+K|Advanced Medical Technology Association (Advamed|U||ec|cd|k7|21.31q.d.9.rs.2.1.0.0.0.1.1.e
+K|Council For Innovation Promotion (C4ip)|U||o1|ad|k5|22.1oa.19.t.1hh.0.3.0.0.0.0.0.1
+K|American Benefits Council|U||ar|61|k5|23.7bj.4k.2o.0.5.6.0.0.0.3.3.g
+K|Unitedhealth Group|U||eo|9x|k4|24.y2y.u.m.q.0.5.0.6.1.7.8.9
+K|Juul Labs|U||96|cg|k4|25.7to.b.8.xh.2.0.0.0.0.0.0.5
+K|Bank Of America Corporation|U||cr|6b|k2|26.9w4.1a.x.2d.0.0.0.a.12.1.1.9
+K|Conocophillips|U||jk|dt|k2|27.n02.1e.x.0.9.0.0.4.5.0.0.h
+K|Archer Daniels Midland Company|U||bz|7f|k1|28.ewe.x.k.2s.1.0.0.2.1.0.0.l
+K|Amgen|U||dh|9y|k0|29.17t2.41.1y.0.3.0.0.9.c.6.7.7
+K|Associated Builders And Contractors Inc|U||66|b3|k0|2a.866.64.3e.0.k.2.0.0.0.1.1.s
+K|Charles Schwab & Co., Inc.|U||ld|e0|jz|2b.960.k.e.8s.0.0.0.6.m.0.0.7
+K|American Hotel & Lodging Association|U||e7|72|jy|2c.ahb.2h.1o.0.4.5.0.0.0.0.0.j
+K|American Airlines, Inc.|U||ht|9r|jy|2d.nmz.1q.15.0.4.1.0.1.3.0.0.g
+K|National Pork Producers Council|U||c4|et|jy|2e.70y.1a.t.0.7.8.0.0.0.3.3.d
+K|Interstate Natural GAS Association Of America|U||js|6w|jx|2f.5s0.1o.13.0.a.4.0.0.0.2.3.b
+K|ELI Lilly And Company|U||c6|cd|jx|2g.y4m.p.j.8.2.1.0.b.6.4.4.9
+K|Exxon Mobil Corporation|U||k4|8r|jx|2h.lzo.1b.v.0.4.0.0.5.j.0.0.j
+K|National Parks Conservation Association|U||lc|d2|jx|2i.29v.76.3h.0.b.5.0.0.0.0.0.1
+K|Consumer Technology Association|U||h9|em|jw|2j.ed0.3y.2n.0.1.7.4r.0.0.1.1.y
+S|WinSenate|D|super pac ie only|h1|dj||6at0
+S|Defend American Jobs|R|super pac ie only|ed|ey||2lnp.jag
+S|NO Going Back PAC Inc.|R|super pac ie only|bc|ei||1ul9
+S|Americans for Prosperity Action, Inc. (AFP Actio|R|hybrid pac nonqualified|do|ft||1rbv.azu0
+S|Protect Progress|D|super pac ie only|8q|as||znt.jag
+S|LCV Victory Fund|D|super pac ie only|ag|fm||xj7.t0as
+S|United Democracy Project (UDP)|M|super pac ie only|8n|3u||rbg.hkps
+S|WIN IT Back PAC|M|super pac ie only|a8|cv||r53
+S|NRCC|R|party qualified|6v|f6||qcl
+S|DCCC|D|party qualified|h8|ff||otl
+S|Last Best Place PAC|D|super pac ie only|gn|gj||opo
+S|Fairshake|M|super pac ie only|7g|cb||i4k.k1g8
+S|NRSC|R|party qualified|9u|bn||gdi
+S|Duty and Country|D|super pac ie only|ex|f9||flr
+S|Lower Costs Now|D|super pac ie only|if|f2||eka
+S|AB PAC|D|hybrid pac nonqualified|8r|fz||e68.a4nr
+S|A Stronger Michigan|D|super pac ie only|4y|3k||d9n
+S|North Star|D|super pac ie only|d2|g4||ceu
+S|DSCC|D|party qualified|go|fx||cee
+S|Nebraska Values PAC|D|super pac ie only|nu|dh||c8h
+S|Your Community PAC|D|super pac ie only|dk|f8||c5a.3m0i
+S|FIX Washington PAC|R|super pac ie only|2z|f0||c4w
+S|People Over Politics Action Fund|D|super pac ie only|ll|gh||bd7
+S|EDF Action Votes|D|super pac ie only|c3|dz||aha.cd7n
+S|Safety & Affordability PAC Inc.|R|super pac ie only|9n|e5||afv
+S|Club For Growth Action|M|super pac ie only|a0|e8||9vf.b4
+S|New Deal for All, Inc.|D|super pac ie only|jp|g7||9gm
+S|VoteVets|D|hybrid pac qualified|ce|f3||8an.n5c
+S|Accountability Project Inc|R|super pac ie only|j2|39||89o
+S|Equality PAC|D|hybrid pac|8k|ac||0.4pz
+S|HMP|D|hybrid pac qualified|91|e7||4v5t.wo6y
+S|National Association Of Realtors Congressional F|M|super PAC|7x|dk||0.9h1s
+S|Communications Workers Of America - Working Voic|D|super PAC|7s|2o||0.6x8h
+S|Everytown For GUN Safety Victory Fund (Everytown|D|super PAC|n5|ev||0.98er
+S|Laborers' International Union Of North America P|D|super PAC|j8|2t||0.4ac4
+S|Make America Great Again Inc.|R|super PAC|8t|f2||0.2oef
+S|Maga Inc.|R|super PAC|cg|c1||0.2sb4
+S|National Nurses United For Patient Protection|D|super PAC|33|cu||0.31vj
+S|SLF PAC|R|super PAC|cz|cx||0.w08c
+S|CLF|R|super PAC|9z|ab||0.wzre
+S|NHA Action|U|super PAC|9y|ef||0.14ic
+S|SMP|U|super PAC|95|ep||0.1px6
+S|Neighbor Voices PAC|D|super PAC|5i|g0||0.uv4
+S|AFL-CIO Committee On Political Education Treasur|D|super PAC|4h|fa||0.bxi
+S|WAY To Lead PAC|D|super PAC|84|2n||0.l7w
+S|GOA Victory Fund|R|super PAC|6r|3g||0.k28
+S|Organizing Empowerment PAC|U|super PAC|5r|fk||0.hqw
+S|Givegreen United Action|D|super PAC|6o|gu||0.k5i
+S|FF PAC|D|super PAC|6w|gi||0.1nlso
+S|Democracy PAC|U|super PAC|2m|id||0.nkrk
+S|Working For Working Americans - Federal|U|super PAC|1h|it||0.a46e
+S|Duty To America PAC|U|super PAC|od|iv||0.52eo
+S|Climate Power Action|U|super PAC|4x|id||0.2868
+S|Blackpac|U|super PAC|5o|hj||0.1r2u
+S|FC PAC|U|super PAC|p0|iu||0.1czw
+C|NRSC|R|party national committee|ij|ap||1nff.du
+C|DSCC|D|party national committee|a3|9f||1ekb.hp
+C|DCCC|D|party national committee|9f|9o||t5c.e4
+C|NRCC|R|party national committee|hm|a7||gt8.8e
+C|Harris Victory Fund|D|joint fundraising committee|4b|4i||b50.hx
+C|Johnson Leadership Fund|R|joint fundraising committee|ik|ce||9u6.3t
+C|McCarthy Victory Fund|R|joint fundraising committee|l5|9a||81m.3u
+C|Trump 47 Committee, Inc.|R|joint fundraising committee|kr|4k||7n1.3l
+C|Bhfs-E, PC PAC (Brownstein Hyatt Farber Schreck|M|corporate pac|f0|ap||6i0.2d
+C|DNC Services Corp / Democratic National Committe|D|party national committee|3h|c2||5rm.9x
+C|Akin Gump Strauss Hauer & Feld LLP Civic Action|M|nonconnected pac|cu|b9||42n.1s
+C|Cooper Victory Fund|D|joint fundraising committee|3e|53||3xe.80
+C|Emmer Majority Builders|R|joint fundraising committee|n4|8o||3wf.2z
+C|Katherine Clark Majority Fund|D|joint fundraising committee|88|8p||3vj.4o
+C|Holland & Knight Committee For Effective Governm|M|nonconnected pac|j0|a3||3nv.1r
+C|Casey Keystone Victory Fund|D|joint fundraising committee|9k|em||3mg.7r
+C|BGR PAC|R|nonconnected pac|gr|dn||3i1.1h
+C|Collins Victory Committee|R|joint fundraising committee|kc|7m||3hg.6j
+N|Future Forward USA Action|U|501(c)(4)|56|hg||kvbb
+N|Democratic Governors Association|U|527 political org|eo|9i||8c08
+N|Republican Governors Association|U|527 political org|e9|9h||6ra1
+N|Fund For Policy Reform Inc|U|501(c)(4)|3k|hq||5tyc
+N|FF PAC|U|grantee|3u|i6||5e24
+N|House Majority Forward|U|501(c)(4)|6r|g2||58gy
+N|Sixteen Thirty Fund|U|501(c)(4)|7t|gg||548n
+N|Stand Together Chamber Of Commerce Inc|U|501(c)(6)|dn|hd||4rzo
+N|America Votes|U|501(c)(4)|7b|gn||4mmq
+N|Republican State Leadership Committee - RSLC|U|527 political org|f9|a1||3uai
+N|ONE Nation|U|501(c)(4)|bp|ey||3myg
+N|American Action Network Inc|U|501(c)(4)|4i|a7||3mvf
+N|AB Foundation|U|501(c)(4)|73|ha||2usz
+N|Americans for Prosperity|U|501(c)(4)|e1|ib||2ld4
+N|Jobsohio|U|501(c)(4)|5p|k||2jlc
+N|Open Society Action Fund Inc|U|501(c)(4)|5q|gq||2818
+N|Republican Attorneys General Association|U|527 political org|cb|dd||203q
+N|Democratic Attorneys General Association, Inc.|U|527 political org|cv|dc||1yhv
+N|Democratic Legislative Campaign Committee|U|527 political org|9p|dp||1wmy
+N|Building America's Future|U|501(c)(4)|om|iv||1rhi
+N|Restoration Of America|U|501(c)(4)|89|iw||1ia6
+N|Advocacy Action Fund Inc|U|501(c)(4)|67|hb||1e2x
+N|Climate Power|U|501(c)(4)|5n|hs||18k9
+N|Eastern Atlantic States Regional|U|501(c)(5)|1p|iu||155o
+N|North Fund|U|501(c)(4)|98|fr||10lb
+N|Global Impact Social Welfare Fund|U|501(c)(4)|a7|gb||zyf
+N|American Federation Of State County|U|501(c)(5)|l|gk||z1m
+N|HMP|U|grantee|4s|h2||tpg
+N|LCV Victory Fund|U|grantee|64|h1||rs0
+N|America Votes|U|grantee|3z|i4||qdq
+N|Honda Development & Manufacturing Of America LLC|U|grantee|54|l||opt
+N|Congressional Leadership Fund|U|grantee|30|a3||lfo
+N|AB PAC|U|grantee|65|i5||khi
+N|AFSCME Working|U|527 / political org|l|gs||igm
+N|American Independent Media|U|501(c)(4)|5t|i3||i4s
+N|The Cleveland Clinic Foundation|U|501(c)(3)|6b|k||hv1
+N|Americans for Prosperity Action|U|grantee|dg|ib||hlc
+N|America Votes Education Fund|U|501(c)(3)|48|i7||euq
+N|National Philanthropic Trust|U|501(c)(3)|3r|i2||cxa
+N|OUR American Future Action|U|grantee|44|hh||cmk
+N|Working America Education Fund|U|501(c)(3)|41|i8||btk
+N|American Majority Action Inc|U|501(c)(4)|8z|iw||b0t
+N|Floridians Protecting Freedom|U|grantee|6g|hj||asw
+N|Campaign for a Family Friendly Economy|U|501(c)(4)|5w|hm||ard
+N|NAR Fund|U|527 / political org|6q|e2||ai2
+N|Courier Newsroom Inc|U|grantee|4c|ia||ahq
+N|Congressional Institute|U|Travel sponsor|l4|86||1
+N|Center Forward|U|Travel sponsor|a8|6r||1
+N|Conservative Partnership Institute|U|Travel sponsor|mn|fp||0
+N|American Israel Education Foundation|U|Travel sponsor|cu|ds||0
+N|Global Women's Innovation Network (GlobalWIN)|U|Travel sponsor|6k|71||0
+N|Stanford University|U|Travel sponsor|gy|h1||0
+N|Third Way Foundation, Inc.|U|Travel sponsor|3o|94||0
+N|Republican Main Street Partnership|U|Travel sponsor|it|gh||0
+N|Ripon Society and the Franklin Center for Global|U|Travel sponsor|nv|7s||0
+N|Animal Wellness Action|U|501(c)(4)|28|5f||0
+N|Ducks Unlimited Inc|U|501(c)(3)|ni|n||0
+N|Energy Infrastructure Council|U|501(c)(6)|qr|8n||0
+N|International Franchise Association|U|501(c)(6)|r3|3q||0
+N|Community Oncology Alliance Inc|U|501(c)(6)|p|gf||0
+N|National Committee To Preserve Social Security A|U|501(c)(4)|d8|is||0
+N|Texas Farm Bureau|U|501(c)(5)|gl|is||0
+N|Manufactured Housing Institute|U|501(c)(6)|q6|hx||0
+N|Bipartisan Policy Center Action Inc|U|501(c)(4)|o|4b||0
+N|Campaign For Sustainable RX Pricing|U|501(c)(6)|3l|3e||0
+N|American Council Of Life Insurers|U|501(c)(6)|1w|bu||0
+N|American Gaming Association|U|501(c)(6)|l0|hl||0
+F|Embassy of the Republic of Korea|U|KOREA, SOUTH|hy|dm||eb.1
+F|The Embassy of the Republic of Kazakhstan|U|KAZAKHSTAN|37|53||dp.1
+F|Foreign Ministry of Azerbaijan|U|AZERBAIJAN|7k|1e||cd.1
+F|Kurdistan Regional Government|U|IRAQ|lz|37||b1.1
+F|Administrative Ministry of the Presidency, Domin|U|DOMINICAN REPUBLIC|4z|2l||ad.1
+F|Embassy of the State of Qatar|U|QATAR|o5|d4||a4.1
+F|Ministry of Justice of the Republic of Azebraija|U|AZERBAIJAN|6m|1h||9m.1
+F|Embassy of the Kingdom of Bahrain to the United|U|BAHRAIN|r3|ck||8a.1
+F|Okinawa Prefectural Government of Japan|U|JAPAN|2y|2s||6v.1
+F|Embassy of the Republic of Cyprus in the United|U|CYPRUS|r1|d5||6u.1
+F|Embassy of the Republic of Serbia|U|SERBIA|qz|dp||6q.1
+F|Embassy of Mexico|U|MEXICO|fa|ir||6l.1
+F|Turkish Republic of Northern Cyprus (TRNC) Washi|U|CYPRUS|r4|ew||5z.1
+F|Ministry of Foreign Affairs of the Arab Republic|U|EGYPT|2u|5y||5q.1
+F|Ministry of Foreign Affairs of the Kingdom of Sa|U|SAUDI ARABIA|3q|47||59.1
+F|Embassy of Colombia|U|COLOMBIA|1q|9j||4u.1
+F|Asociacion Colombiana de Ciudades Capitales|U|COLOMBIA|1p|ah||4u
+F|The Government of the Republic of Benin|U|BENIN|45|gj||4s.1
+F|Government of the Republic of Angola|U|ANGOLA|3t|g9||4s.1
+F|Embassy of the United Arab Emirates|U|UNITED ARAB EMIRATES|9h|2y||4l.1
+F|Commissariat of the Holy Land for the USA|U|ISRAEL|px|dg||4j
+F|Qatar Foundation for Education, Science and Comm|U|QATAR|bn|hz||47
+F|Embassy of India|U|INDIA|ps|gb||3i.1
+R|Brownstein Hyatt Farber Schreck, LLP|U|Lobbying firm or registrant|an|9d|2c|5r9y.hh.l.x
+R|Friedlander Consulting Group LLC|U|FARA registrant|9q|39||ck.0.0.6
+R|BGR Government Affairs, LLC|U|Lobbying firm or registrant|mu|bw|2b|4sgr.dk.o.1x
+R|Vision Americas LLC|U|Lobbying firm or registrant|9o|5t|1n|of.8.0.4
+R|Kurdistan Regional Government - Liaison Office -|U|FARA registrant|fj|4e||92.0.0.1
+R|Akin, Gump, Strauss, Hauer & Feld, LLP|U|Lobbying firm or registrant|da|8i|2b|4yos.ee.g.2h
+R|LB International Solutions, LLC|U|FARA registrant|ne|cx||7f.0.0.5
+R|Squire Patton Boggs, LLP|U|Lobbying firm or registrant|bk|co|27|1vv7.8s.5.3v
+R|Okinawa Prefecture DC Office, Inc.|U|FARA registrant|74|5b||6v.0.0.1
+R|Mercury Public Affairs, LLC|U|Lobbying firm or registrant|kr|d6|26|1edz.5t.3.1x
+R|Glassman Enterprises, LLC|U|Lobbying firm or registrant|eb|ga|1k|ci.1.0.2
+R|Cornerstone Government Affairs|U|Lobbying firm or registrant|e5|9p|2a|43os.ep.d.e
+R|ArentFox Schiff LLP|U|Lobbying firm or registrant|ih|7w|20|c8u.30.2.3
+R|Livingston Group, LLC|U|Lobbying firm or registrant|j3|bc|1w|62m.15.0.u
+R|Holland & Knight|U|Lobbying firm or registrant|ju|ax|2a|44y8.fg.9.17
+R|Dentons Global Advisors Government Relations LLC|U|FARA registrant|6h|ad||4y.0.0.5
+R|Venable, LLP|U|Lobbying firm or registrant|d3|ed|25|15cm.4g.1.j
+A|White House and EOP|U|Executive agency|ck|8t||13t5
+A|HHS|U|Executive agency|bi|av||yev
+A|Defense|U|Executive agency|97|3y||m8f
+A|Treasury|U|Executive agency|fk|8f||k3n
+A|Transportation|U|Executive agency|h4|85||heq
+A|Commerce|U|Executive agency|mq|88||f9t
+A|EPA|U|Executive agency|ep|ae||bsg
+A|USDA|U|Executive agency|9m|ex||br8
+A|Energy|U|Executive agency|nz|6x||b4n
+A|Homeland Security|U|Executive agency|ev|2u||9s1
+A|USTR|U|Executive agency|5j|32||83j
+A|State|U|Executive agency|m3|3l||7xb
+A|Interior|U|Executive agency|mz|fc||7qk
+A|Labor|U|Executive agency|6x|7v||5te
+A|Education|U|Executive agency|bq|fu||4do
+A|Justice|U|Executive agency|p3|dl||3gm
+A|SEC|U|Executive agency|ot|gd||27h
+A|SBA|U|Executive agency|29|7l||24j
+H|Transportation and Infrastructure Committee|U|HSPW|eq|5e||1v
+H|Appropriations Committee|U|HSAP|ek|5p||1r
+H|Armed Services Committee|U|HSAS|da|4d||1l
+H|Energy and Commerce Committee|U|HSIF|fk|97||1i
+H|Agriculture Committee|U|HSAG|hg|db||1h
+H|Financial Services Committee|U|HSBA|be|6v||1h
+H|Foreign Affairs Committee|U|HSFA|c7|56||1h
+H|Oversight and Government Reform Committee|U|HSGO|ay|6o||1b
+H|Natural Resources Committee|U|HSII|lr|7i||19
+H|Ways and Means Committee|U|HSWM|ez|8l||19
+H|Judiciary Committee|U|HSJU|jn|ag||18
+H|Science, Space, and Technology Committee|U|HSSY|9a|50||14
+H|Budget Committee|U|HSBU|et|8o||11
+H|Education and Workforce Committee|U|HSED|e6|42||11
+H|Homeland Security Committee|U|HSHM|em|64||x
+H|Appropriations Committee|U|SSAP|dr|5g||s
+H|Senate Committee on Commerce, Science, and Trans|U|SSCM|dc|65||s
+H|Intelligence (Permanent Select) Committee|U|HLIG|gc|3a||r
+H|Armed Services Committee|U|SSAS|m0|5n||r
+H|Senate Committee on Finance|U|SSFI|ma|5c||r
+H|Small Business Committee|U|HSSM|hm|3u||q
+H|Veterans' Affairs Committee|U|HSVR|aj|51||p
+H|Senate Committee on Banking, Housing, and Urban|U|SSBK|kn|35||o
+H|House Select Committee on the Strategic Competit|U|HSZS|l6|it||o
+H|Senate Committee on Agriculture, Nutrition, and|U|SSAF|dr|4q||n
+H|Senate Committee on Health, Education, Labor, an|U|SSHR|62|ez||n
+H|Senate Committee on Foreign Relations|U|SSFR|ow|7e||m
+H|Senate Committee on the Judiciary|U|SSJU|3y|81||l
+H|Senate Select Committee on Intelligence|U|SLIN|g0|9r||l
+H|Senate Committee on Energy and Natural Resources|U|SSEG|bi|5w||k
+H|Senate Committee on the Budget|U|SSBU|3g|7p||k
+H|Joint Economic Committee|U|JSEC|iw|fd||k
+H|Senate Committee on Small Business and Entrepren|U|SSSB|d5|eo||j
+H|Senate Committee on Veterans' Affairs|U|SSVA|d7|fq||j
+H|Senate Committee on Environment and Public Works|U|SSEV|m5|73||i
+H|Senate Committee on Rules and Administration|U|SSRA|3c|6n||h
+H|Senate Committee on Homeland Security and Govern|U|SSGA|fh|4l||f
+H|Rules Committee|U|HSRU|ga|4r||d
+H|Senate Special Committee on Aging|U|SPAG|7c|3l||d
+H|Committee on House Administration|U|HSHA|a6|5f||c
+H|Senate Committee on Indian Affairs|U|SLIA|3n|de||b
+H|Joint Committee on Printing|U|JSPR|4a|6q||a
+H|Joint Committee on Taxation|U|JSTX|li|6p||a
+H|Joint Committee of Congress on the Library|U|JSLC|48|6z||a
+H|Commission on Security and Cooperation in Europe|U|JCSE|nf|cn||9
+H|United States Senate Caucus on International Nar|U|SCNC|mv|d7||7
+H|Senate Select Committee on Ethics|U|SLET|n8|br||6
+W|An act to provide for reconciliation pursuant to|R|hr1-119|cz|70||21t.1
+W|National Defense Authorization Act for Fiscal Ye|R|hr8800-119|fo|5i||ms
+W|National Defense Authorization Act for Fiscal Ye|R|hr2670-118|fc|5v||m8.1
+W|National Defense Authorization Act for Fiscal Ye|R|s2296-119|lf|5k||kh
+W|National Defense Authorization Act for Fiscal Ye|R|s4784-119|jk|5n||jx
+W|Full-Year Continuing Appropriations and Extensio|R|hr1968-119|fw|50||jw.1
+W|Servicemember Quality of Life Improvement and Na|R|hr8070-118|g1|5h||is
+W|Consolidated Appropriations Act, 2024|R|hr4366-118|lk|9t||hx.1
+W|Streamlining Procurement for Effective Execution|R|hr3838-119|f5|67||hm
+W|National Defense Authorization Act for Fiscal Ye|D|s2226-118|hz|4x||hi
+W|Department of Defense Appropriations Act, 2026|R|hr4016-119|id|52||gu
+W|Department of Defense Appropriations Act, 2025|R|hr8774-118|gw|4v||ft
+W|Department of Defense Appropriations Act, 2027|R|hr9495-119|9w|b6||fp
+W|National Defense Authorization Act for Fiscal Ye|D|s4638-118|i6|4g||fo
+W|American Relief Act, 2025|R|hr10545-118|ge|60||ew.1
+W|Department of Defense Appropriations Act, 2026|R|s2572-119|cw|4u||eo
+W|Department of Defense Appropriations Act, 2024|R|hr4365-118|e4|4g||e0
+W|Further Consolidated Appropriations Act, 2024|R|hr2882-118|g9|77||do.1
+W|Establishing the congressional budget for the Un|R|hconres14-119|c8|5r||do
+W|Department of Defense Appropriations Act, 2025|D|s4921-118|hc|47||cr
+W|Tax Relief for American Families and Workers Act|R|hr7024-118|hj|5u||cg
+W|Consolidated Appropriations Act, 2026|R|hr7148-119|gk|5j||bw.1
+W|Department of Defense Appropriations Act, 2024|D|s2587-118|d9|3s||bv
+W|Continuing Appropriations, Agriculture, Legislat|R|hr5371-119|iz|54||b7.1
+W|Share the Savings with Seniors Act|R|hr5376-118|gi|cc||b3
+W|Departments of Labor, Health and Human Services|R|hr9260-119|gj|46||an
+W|Departments of Labor, Health and Human Services|R|s2587-119|is|61||ad
+W|BUILD America 250 Act|R|hr8870-119|hr|49||a9
+W|Departments of Labor, Health and Human Services|R|hr9029-118|en|4r||a6
+W|Transportation, Housing and Urban Development, a|R|hr9028-118|iq|5s||a2
+U|Congressional Equality Caucus|U|Caucus|5e|9e||4h
+U|Republican Study Committee|U|Caucus|i4|dx||4a
+U|Congressional Taiwan Caucus|U|Caucus|in|d0||3k
+U|Congressional Black Caucus|U|Caucus|5w|7k||2n
+U|Congressional Western Caucus|U|Caucus|h2|cs||2e
+U|Congressional Asian Pacific American Caucus|U|Caucus|6d|c0||2c
+U|Congressional Progressive Caucus|U|Caucus|68|9k||25
+U|Climate Solutions Caucus|U|Caucus|di|df||1q
+B|American Israel Public Affairs Committee|U|Form 3L bundler|86|c5||gix
+B|J Street|U|Form 3L bundler|4k|fy||16l
+B|Mortgage Bankers Association|U|Form 3L bundler|4o|8a||1q
+B|League Of Conservation Voters|U|Form 3L bundler|44|il||10
+B|National Association Of Broadcasters|U|Form 3L bundler|by|ec||x
+M|Nicholas A. Langworthy|R|H-NY-23|||bk|37.2u4.9v.y.4u.0.3.0.0.7v.0.7.76.l.0.0.3.2.0.0.7t
+M|Lucy McBath|D|H-GA-6|||bj|au.pj.3l.0.29.7k.0.5.2.1p.9.3.3n.l.1b.0.2.4.5.0.7u
+M|Betty McCollum|D|H-MN-4|||bj|3s.2mt.99.0.36.f.0.5.2.r.8.5.ar.8.0.0.1.0.1k.0.7v
+M|Barry Moore|R|H-AL-1|||bi|98.xe.5l.19.1o.d78.17c.1.2.1c.a.0.55.q.0.0.2.3.9.0.7w
+M|Warren Davidson|R|H-OH-8|||bi|a3.s8.52.q.1t.3.0.5.2.3u.k.6.2n.9.2.0.2.4.0.0.7x
+M|Josh Harder|D|H-CA-9|||bh|84.192.3h.0.2i.2b.12a.1.5.2k.7.1.26.2.2.0.1.2.0.0.7z
+M|Brian Jack|R|H-GA-3|||be|2g.30q.8u.jy.6a.23y.1s.0.1.9.3.d.li.4.0.0.3.0.0.0.80
+M|Scott Perry|R|H-PA-10|||be|ak.bb.3y.fr.s.2u4.a13.0.2.1m.k.8.z.h.0.0.4.3.0.0.81
+M|Ron Estes|R|H-KS-4|||bb|66.1k1.cw.0.31.0.0.0.1.6p.f.4.41.h.0.0.3.2.f.0.83
+M|Ami Bera|D|H-CA-6|||ba|7z.16x.6n.0.2l.n.0.0.7.13.y.b.84.u.1.0.2.5.r.0.84
+M|Robert P. Bresnahan, Jr.|R|H-PA-8|||b9|7h.pr.93.iw.22.1ed.e23.1.0.11.5.1.i.4.1u.2n.3.1.4.0.85
+M|Madeleine Dean|D|H-PA-4|||b7|95.wy.7m.0.26.0.0.6.4.28.c.i.25.g.0.0.2.2.1y.0.86
+M|Lauren Underwood|D|H-IL-14|||b7|93.12l.22.1.34.4h.0.3.3.4q.9.4.6u.5.0.0.1.3.0.0.87
+M|Gabe Vasquez|D|H-NM-2|||b7|5j.1tn.9w.0.5z.pm.3gl.0.0.1b.a.7.20.2.0.0.2.2.6.0.88
+M|Hillary J. Scholten|D|H-MI-3|||b7|7l.18a.89.4.4v.be.hv.1.1.38.7.3.3u.9.0.0.2.1.3.0.89
+M|Janice D. Schakowsky|D|H-IL-9|||b6|bh.lw.2s.0.1q.0.0.9.5.56.c.2.1t.m.0.0.1.4.0.0.8a
+M|Jason Crow|D|H-CO-6|||b6|9e.109.1e.16.1o.b.0.3.5.28.i.d.42.k.0.0.2.1.t.0.8b
+M|Aaron Bean|R|H-FL-4|||b6|3f.2n7.dm.5.6a.0.0.1.0.26.9.3.5y.d.2.0.1.2.a.0.8c
+M|Scott Franklin|R|H-FL-18|||b5|83.17w.4s.0.2b.0.0.6.1.1c.a.3.6h.p.i.2f.2.2.1t.0.8d
+M|Nicholas J. Begich III|R|H-AK-0|||b5|9d.q5.81.4o.1x.2zs.dui.1.2.2l.0.4.k.2.5.0.3.2.4.0.8e
+M|James P. McGovern|D|H-MA-2|||b3|79.1he.2n.0.2j.0.0.4.2.2p.d.6.30.a.0.0.2.2.0.0.8g
+M|Jamie Raskin|D|H-MD-8|||b3|9q.v1.4f.n.2u.4.0.5.8.1y.d.5.3u.b.2.0.1.4.0.0.8h
+M|Kristen McDonald Rivet|D|H-MI-8|||b3|5k.1v6.7t.b.6k.14c.15p.0.2.1u.3.1.1m.a.0.0.2.1.0.0.8i
+M|Sean Casten|D|H-IL-6|||b2|ag.oq.6j.0.1l.25.0.5.7.3k.7.2.a.w.0.0.2.1.0.0.8k
+M|Tina Smith|D|S-MN|||ax|8s.14c.24.0.1j.0.0.4.2.5i.6.c.i.0.5.8.4.0.0.0.8m
+M|Emilia Strong Sykes|D|H-OH-13|||ax|6r.1eb.a2.3.58.1wi.1g2.1.2.1o.3.1.3f.a.0.0.2.3.0.0.8n
+M|Salud O. Carbajal|D|H-CA-24|||aw|af.p1.6r.0.1j.15.0.1.7.2v.f.6.3j.x.0.0.3.7.v.0.8o
+M|James A. Himes|D|H-CT-4|||au|8x.uu.ak.0.2b.0.0.7.6.f.e.8.23.u.2.1.2.4.14.0.8p
+M|Derrick Van Orden|R|H-WI-3|||at|9c.m9.9y.75.1m.20l.f9j.0.2.2o.7.3.32.6.0.0.3.0.i.0.8q
+M|Grace Meng|D|H-NY-6|||at|av.ox.46.0.1w.0.0.6.5.1s.g.9.1t.h.5.0.1.4.0.0.8r
+M|Ryan Mackenzie|R|H-PA-7|||at|7n.rv.6p.i2.24.102.ezl.0.0.1b.d.0.1o.5.0.0.3.0.0.0.8s
+M|Jared F. Golden|D|H-ME-2|||ar|9t.ux.4d.d.2l.130.4yh.0.2.1x.c.8.50.6.0.0.2.1.0.0.8t
+M|Lois Frankel|D|H-FL-22|||aq|cu.bt.3g.0.14.5e.2y.4.2.11.o.7.1g.f.1x.3y.1.4.2.0.8u
+M|John B. Larson|D|H-CT-1|||an|78.1be.8v.0.2x.1e.45.3.6.z.9.2.4r.4.1.0.1.4.5.0.8v
+M|Robert Garcia|D|H-CA-42|||ae|5q.1vs.4y.q.4t.8l.0.0.0.1b.a.0.6e.k.1.0.2.2.0.0.8w
+M|Randy K. Weber, Sr.|R|H-TX-14|||ae|an.ok.5p.0.1m.2.0.1.8.45.c.4.3a.v.0.0.2.3.e.0.8x
+M|Andrea Salinas|D|H-OR-6|||ad|4g.2ce.93.0.7b.v.q.0.2.27.4.2.6m.i.0.0.2.3.6.0.8y
+M|Mike Quigley|D|H-IL-5|||ac|a8.sa.53.0.1x.0.0.8.8.17.g.7.1t.i.0.0.2.1.9.0.8z
+M|Suzanne Bonamici|D|H-OR-1|||ab|ad.s9.3l.0.1f.b.0.8.3.56.3.5.1e.2.2.0.2.4.0.0.90
+M|Christopher H. Smith|R|H-NJ-4|||aa|d2.co.1g.6.10.3n.0.6.4.2p.w.0.6m.2.0.0.1.3.0.0.91
+M|Brittany Pettersen|D|H-CO-7|||a9|6c.1ie.af.0.5t.2s.0.1.2.2b.5.3.2o.a.1.0.1.1.0.0.92
+M|Chip Roy|R|H-TX-21|||a9|9l.x1.1v.2k.1r.c.0.1.5.47.8.3.8d.g.2.1.3.1.0.0.93
+M|Michelle Fischbach|R|H-MN-7|||a8|7k.15l.ai.n.2w.4m.0.1.2.29.5.5.2k.k.0.0.2.2.l.0.94
+M|Paul Tonko|D|H-NY-20|||a7|ah.mp.8h.0.25.0.0.6.3.3n.9.3.23.m.0.0.2.3.0.0.95
+M|Jake Auchincloss|D|H-MA-4|||a7|9j.u4.73.j.2k.5o.0.1.3.24.a.5.1j.k.0.0.1.2.1.0.96
+M|Eric A. "Rick" Crawford|R|H-AR-1|||a7|75.1di.89.0.2k.0.0.2.2.2z.d.3.4g.7.0.0.3.2.j.0.97
+M|Brian Babin|R|H-TX-36|||a6|8w.vq.7p.29.2a.d.0.1.4.2j.7.6.2q.e.7.2.2.4.1f.0.98
+M|Daniel S. Goldman|D|H-NY-10|||a4|aj.s6.23.s.2h.7z.31.0.2.20.d.1.6m.8.5d.a5.2.3.0.0.99
+M|Richard McCormick|R|H-GA-7|||a4|a0.v4.3e.4.20.67.0.0.1.1h.k.e.2n.j.6.d.3.2.t.0.9a
+M|Craig A. Goldman|R|H-TX-12|||a4|71.1bu.7h.2p.3f.11k.18.0.1.23.6.0.s.b.0.0.1.0.j.0.9b
+M|Elizabeth Warren|D|S-MA|||a3|ex.h.0.0.5.0.bc.5.8.6a.8.b.x.0.0.0.4.0.0.0.9c
+M|Julie Johnson|D|H-TX-32|||a3|8t.14a.1w.0.34.1ub.4m.0.0.1c.9.0.48.7.4c.23.4.0.9.0.9d
+M|Jake Ellzey|R|H-TX-6|||a3|3w.2e0.c7.4n.4d.3r.0.0.0.3.d.3.9z.f.0.0.2.2.10.0.9e
+M|Julie Fedorchak|R|H-ND-0|||a1|7a.17m.ak.16.37.8g.g6.0.2.1x.5.3.k.a.0.0.1.2.0.0.9g
+M|Gary J. Palmer|R|H-AL-6|||a0|at.mw.68.0.1q.3n.0.0.2.3g.e.6.2g.k.2.0.2.2.l.0.9h
+M|Christopher R. Deluzio|D|H-PA-17|||a0|9v.uf.4z.4.2h.87.1g.0.2.5c.7.8.4r.7.0.0.2.1.0.0.9i
+M|Jasmine Crockett|D|H-TX-30|||9z|ar.pb.4i.0.2o.rw.3gc.2.3.16.a.5.u.6.0.0.3.2.0.0.9j
+M|Peter Welch|D|S-VT|||9z|be.op.d.0.1l.0.0.4.5.8a.b.5.20.0.1.0.4.2.a.0.9k
+M|Shomari Figures|D|H-AL-2|||9z|6y.1fr.6t.5.4j.5bf.2j4.1.1.v.3.4.30.3.0.0.2.1.0.0.9l
+M|Derek Tran|D|H-CA-45|||9x|7r.18c.6s.9.41.3wm.bo.0.2.h.6.5.50.4.6.0.2.2.0.0.9n
+M|Judy Chu|D|H-CA-28|||9x|b4.na.32.0.1b.0.0.4.6.3v.b.6.19.4.2.0.2.4.3.0.9o
+M|Sam T. Liccardo|D|H-CA-16|||9x|7m.1ai.5l.j.3r.1fa.9v.0.0.1c.7.1.3h.9.4.0.1.3.0.0.9p
+M|Sharice Davids|D|H-KS-3|||9w|64.1oe.8z.0.5s.5r.0.1.1.1m.6.4.1j.8.0.0.2.0.4.0.9q
+M|Dale W. Strong|R|H-AL-5|||9u|4f.2dp.8k.8.4r.0.0.2.0.13.d.5.6a.5.0.0.2.1.8.0.9r
+M|Nanette Diaz Barragán|D|H-CA-44|||9s|69.1m4.9m.0.3g.0.0.2.6.22.4.5.8u.9.0.0.1.5.z.0.9s
+M|Eugene Simon Vindman|D|H-VA-7|||9s|8g.15e.42.4.4e.1wv.1e2.0.0.1r.9.2.7k.7.0.0.2.1.0.0.9t
+M|Val T. Hoyle|D|H-OR-4|||9r|7g.1bz.61.0.2t.8m.oq.0.1.1n.0.8.c.0.w.1e.2.1.0.0.9u
+M|Maxine Waters|D|H-CA-43|||9n|a4.tx.40.0.1q.0.0.5.4.2f.9.4.2g.g.0.0.1.4.0.0.9x
+M|Pat Harrigan|R|H-NC-10|||9j|8b.15n.4f.b.2n.oa.8.0.0.1h.9.3.2i.d.1.0.2.0.0.0.9y
+M|Jeff Hurd|R|H-CO-3|||9g|80.15s.6l.z.3a.1z4.21g.0.0.12.6.2.2l.i.0.0.3.2.d.0.a0
+M|Tom Barrett|R|H-MI-7|||9g|9a.od.91.6f.22.29x.lgg.1.0.1i.5.1.k.4.0.0.2.0.0.0.a1
+M|Marc A. Veasey|D|H-TX-33|||9g|88.10u.ag.0.2k.0.0.3.3.i.l.c.8e.h.0.0.1.5.8.0.a2
+M|Kevin Kiley|I|H-CA-3|||9e|b1.l6.5l.15.1k.1tn.2lv.0.0.3w.7.2.1j.8.0.0.3.4.0.0.a4
+M|Brad Knott|R|H-NC-13|||9b|5u.1rd.8m.j.4r.5l.a5.1.0.f.8.1.2g.8.0.0.4.0.0.0.a6
+M|Ron Johnson|R|S-WI|||9a|eg.41.k.0.c.2e.0.b.4.2a.f.6.s.0.1.0.4.0.0.0.a7
+M|Cory Mills|R|H-FL-7|||9a|9u.y6.1c.4.1r.0.b6.0.0.m.t.c.5u.w.0.0.2.1.0.0.a8
+M|Laura Gillen|D|H-NY-4|||9a|9n.x1.3k.1.3l.3zw.1pv.0.0.3t.3.1.2g.2.0.0.2.1.9.0.a9
+M|Randy Fine|R|H-FL-6|||96|9f.xz.1y.2t.25.2v0.26.0.0.1q.7.0.92.5.4.0.2.0.6.0.aa
+M|Pat Fallon|R|H-TX-4|||94|cp.dq.2m.0.14.0.0.3.2.2e.n.7.0.a.b.0.3.4.9.0.ab
+M|Michael Baumgartner|R|H-WA-5|||94|bl.kc.3i.0.1f.3k.ic.0.1.3u.d.1.a.8.0.0.3.1.8.0.ac
+M|Lance Gooden|R|H-TX-5|||94|b6.jp.46.2c.1c.0.0.0.2.47.k.5.4g.e.3.0.2.2.0.0.ad
+M|Dave Min|D|H-CA-47|||8z|8p.14i.2q.0.2m.2q7.68f.0.0.q.5.0.4e.6.3.0.3.2.0.0.ae
+M|John Garamendi|D|H-CA-8|||8y|by.h2.3b.0.1b.0.0.3.4.2f.m.8.2g.7.1.0.2.2.b.0.af
+M|Ro Khanna|D|H-CA-17|||8v|dm.ag.1.0.g.31.12.1.4.2g.j.a.14.h.0.0.3.5.5.0.ah
+M|Clay Higgins|R|H-LA-3|||8u|d1.9a.15.3w.a.0.0.5.2.3h.f.2.0.j.0.0.3.2.0.0.ai
+M|Sarah McBride|D|H-DE-0|||8t|7s.1bb.3u.0.3f.c1.0.0.0.t.a.3.6y.e.0.0.2.0.0.0.aj
+M|Chuck Edwards|R|H-NC-11|||8r|b2.n4.4k.5.21.i.o2.1.1.1m.6.3.2u.m.1.0.2.2.d.0.ak
+M|Troy E. Nehls|R|H-TX-22|||8r|am.qo.3s.0.21.1g.0.3.3.3h.8.0.24.6.0.0.3.2.g.0.al
+M|Jeff Crank|R|H-CO-5|||8n|7y.185.54.r.3o.1l0.1xy.0.1.c.8.2.1m.6.0.0.2.1.0.0.an
+M|Wesley Bell|D|H-MO-1|||8n|9g.z7.3d.0.3b.4lp.jj.0.2.n.5.4.1c.b.0.0.3.3.0.0.ao
+M|Pramila Jayapal|D|H-WA-7|||8m|eb.5i.h.0.o.1.0.6.6.3n.a.7.0.d.1.1.3.2.0.0.ap
+M|John J. McGuire III|R|H-VA-5|||8m|aq.px.1a.2p.21.25k.2nh.0.0.u.8.3.3s.8.6.3.2.0.0.0.ar
+M|Ed Case|D|H-HI-1|||8l|89.15b.5z.0.26.0.0.0.1.14.h.a.60.e.5.0.1.4.p.0.at
+M|Maggie Goodlander|D|H-NH-2|||8l|7x.15s.2m.5o.36.tm.2v.1.0.8.8.4.6d.6.0.0.3.0.0.0.au
+M|Bernard Sanders|I|S-VT|||8k|ey.c.1.0.6.0.0.9.e.dl.7.3.0.0.0.0.5.1.0.0.av
+M|Michael F. Bennet|D|S-CO|||8k|e4.5e.e.18.e.0.0.a.6.6z.8.3.1m.0.0.0.4.1.4.0.aw
+M|Bennie G. Thompson|D|H-MS-2|||8j|8a.116.9l.0.2f.0.0.5.2.s.6.0.7q.f.2.0.1.4.0.0.ax
+M|Sarah Elfreth|D|H-MD-3|||8i|81.1aa.2t.0.3q.3e5.0.0.0.j.6.5.37.6.0.0.2.1.4.0.ay
+M|Jared Huffman|D|H-CA-2|||8i|b7.ne.2q.0.1d.0.0.4.1.3u.5.5.1n.i.1.0.2.2.0.0.az
+M|George Whitesides|D|H-CA-27|||8h|as.ny.54.6.1o.39j.1vn.1.0.19.3.4.y.2.7.7.2.1.0.0.b0
+M|Michael Guest|R|H-MS-3|||8e|7p.1c1.4f.0.2l.0.0.1.3.b.5.6.5z.l.r.10.3.2.2.0.b1
+M|Thomas Massie|R|H-KY-4|||8e|cx.d4.1q.0.y.31z.82l.0.5.1q.5.3.f.1.1.0.2.1.0.0.b2
+M|Jennifer L. McClellan|D|H-VA-4|||8c|9p.u1.65.0.2f.u.0.1.0.1p.7.8.4m.u.1.2.1.2.0.0.b3
+M|Wesley Hunt|R|H-TX-38|||8c|bx.fk.29.2k.17.pz.a24.0.1.10.8.3.u.8.2.0.2.0.0.0.b4
+M|Josh Riley|D|H-NY-19|||8c|92.10z.3r.1.3k.48e.2hp.0.2.n.4.4.5q.3.0.0.2.1.0.0.b5
+M|Riley M. Moore|R|H-WV-2|||8b|9i.wg.4q.x.2h.xc.0.0.1.y.a.0.a.3.2.0.1.0.7.0.b6
+M|Joe Courtney|D|H-CT-2|||84|bs.hw.46.0.1n.0.0.3.4.2b.d.4.k.8.0.0.2.1.m.0.b7
+M|Joe Wilson|R|H-SC-2|||83|c5.fm.3h.0.14.0.0.3.3.1a.1a.0.9o.d.0.0.3.2.2h.0.b8
+M|Mark Takano|D|H-CA-39|||81|d4.bf.2j.0.19.3x.0.1.4.24.b.1.3a.g.1.0.2.4.1i.0.b9
+M|Michael A. Rulli|R|H-OH-6|||80|87.13p.6y.o.3g.12.40.0.0.1a.2.0.1o.8.k.7.2.1.0.0.ba
+M|Glenn Grothman|R|H-WI-6|||80|cj.e1.32.0.14.4.b.5.1.3i.6.2.1q.8.1.0.4.4.0.0.bb
+M|Nydia M. Velázquez|D|H-NY-7|||7y|dl.9t.r.0.u.0.0.8.5.2l.8.5.k.7.0.0.2.5.0.0.bc
+M|Mary Gay Scanlon|D|H-PA-5|||7y|cn.bx.4v.0.14.1.0.1.6.3z.7.3.1l.9.4.2.2.2.0.0.bd
+M|Julia Brownley|D|H-CA-26|||7x|cq.df.2w.0.q.6q.0.1.5.31.5.3.a.6.1.0.3.1.0.0.be
+M|Elijah Crane|R|H-AZ-2|||7x|e6.46.h.1u.7.39t.2ko.0.4.x.a.2.0.j.0.0.2.1.0.0.bf
+M|Jefferson Van Drew|R|H-NJ-2|||7w|di.8s.27.6.p.di.159.1.4.2t.2.b.21.1.0.0.2.2.0.0.bh
+M|Lizzie Fletcher|D|H-TX-7|||7w|9m.rc.8g.15.29.o.0.0.2.19.a.f.1c.d.0.0.1.1.0.0.bi
+M|Mike Haridopolos|R|H-FL-8|||7w|72.1ds.50.38.2g.q2.0.0.0.6.6.3.ci.5.0.0.2.0.4.0.bj
+M|Jonathan L. Jackson|D|H-IL-1|||7v|cf.g7.1o.0.1h.46.0.0.3.6.j.0.2s.f.w.1z.2.1.7.0.bk
+M|James R. Walkinshaw|D|H-VA-11|||7u|6z.1ip.3v.0.3y.s5.3.0.0.k.2.5.3a.4.0.0.2.3.0.0.bl
+M|Andrew Ogles|R|H-TN-5|||7u|do.81.1w.0.p.ni.0.0.1.2f.a.2.f.q.0.0.2.4.b.0.bm
+M|Shri Thanedar|D|H-MI-13|||7r|ed.4b.r.0.l.272.cv.2.1.w.9.4.5.2.g.o.2.3.0.0.bn
+M|J. Luis Correa|D|H-CA-46|||7q|ay.iq.9t.1.1l.2z.0.1.5.17.2.g.p.a.0.0.2.4.a.0.bo
+M|Robert F. Onder, Jr.|R|H-MO-3|||7p|dv.5u.2f.0.o.1b4.1wl.0.2.2d.4.1.f.7.6.0.3.1.5.0.bp
+M|Mark B. Messmer|R|H-IN-8|||7n|9w.on.4g.6c.1u.1hr.26.0.0.z.7.5.a.6.0.0.3.2.0.0.bq
+M|Andrew S. Clyde|R|H-GA-9|||7n|de.bf.t.0.b.10.18.2.3.23.8.3.19.n.1.0.2.1.h.0.br
+M|Gwen Moore|D|H-WI-4|||7n|86.158.6c.0.2n.s.0.1.2.1i.8.0.14.3.0.0.2.4.a.0.bs
+M|Tim Moore|R|H-NC-14|||7n|ap.lc.4l.41.1h.m5.0.1.0.n.7.0.w.4.l.a.2.1.c.0.bt
+M|Mike Ezell|R|H-MS-4|||7m|85.16u.5m.1.2u.24.0.0.0.25.8.3.2u.2.0.0.2.1.5.0.bu
+M|Sylvia R. Garcia|D|H-TX-29|||7k|c8.dm.55.0.w.fi.0.1.2.1y.8.0.3b.7.0.0.2.3.0.0.bv
+M|William R. Keating|D|H-MA-9|||7k|bm.m4.1g.0.1b.0.0.2.2.o.n.c.3t.1.p.g.2.2.1.0.bw
+M|Bonnie Watson Coleman|D|H-NJ-12|||7g|ce.fe.2i.0.y.0.0.3.8.2a.4.9.1b.9.0.0.2.6.0.0.bx
+M|Stephen F. Lynch|D|H-MA-8|||7f|dt.6m.22.0.v.26.5y.5.3.l.8.3.1l.6.3.0.2.3.0.0.bz
+M|Victoria Spartz|R|H-IN-5|||7c|e8.5s.i.0.8.87.357.3.6.g.6.4.z.5.0.0.1.1.n.0.c1
+M|Summer L. Lee|D|H-PA-12|||7b|dw.7m.h.0.h.lz.0.1.1.49.4.0.0.8.0.0.2.2.0.0.c2
+M|Anna Paulina Luna|R|H-FL-13|||7a|e0.3w.n.2z.a.o9.4pj.0.2.x.b.3.0.c.0.0.2.3.7.0.c3
+M|Frank J. Mrvan|D|H-IN-1|||79|6x.1a4.cn.0.3x.4u.0.0.2.9.6.3.37.1.0.0.1.1.0.0.c4
+M|André Carson|D|H-IN-7|||78|bd.ja.61.0.14.0.0.2.6.o.b.4.0.l.0.0.3.5.0.0.c5
+M|Deborah K. Ross|D|H-NC-2|||77|c4.ba.80.0.s.1.0.1.4.1x.7.4.k.9.d.5.3.2.0.0.c6
+M|Paul A. Gosar|R|H-AZ-9|||77|ee.4s.5.0.9.0.0.5.6.2d.9.2.a.f.0.0.2.5.7.0.c7
+M|James C. Justice|R|S-WV|||72|ax.lm.55.1u.1p.2wg.1mi.0.0.1h.3.3.3m.0.0.0.4.0.0.0.c8
+M|Ilhan Omar|D|H-MN-5|||71|ej.32.c.0.d.kp.1v.1.3.r.b.a.q.b.0.0.2.4.a.0.c9
+M|Norma J. Torres|D|H-CA-35|||70|c0.h3.2v.0.1l.0.0.4.3.1m.a.0.28.7.1.0.2.3.1j.0.ca
+M|Emily Randall|D|H-WA-6|||70|bq.l4.1x.0.1n.22i.0.1.0.q.4.2.1k.b.1.1.2.1.1.0.cb
+M|Jahana Hayes|D|H-CT-5|||6y|cd.dt.4d.0.29.cp.3q.1.2.1s.5.3.2e.4.0.0.2.4.0.0.cc
+M|Nancy Pelosi|D|H-CA-11|||6x|dk.79.j.2s.n.0.0.h.a.1.8.3.28.0.l.w.0.3.25.0.ce
+M|Suhas Subramanyam|D|H-VA-10|||6w|aa.up.21.0.38.ne.0.0.0.14.5.1.15.a.0.0.3.2.2.0.cf
+M|Troy Downing|R|H-MT-2|||6w|bp.ij.4c.7.1e.ob.0.0.1.1o.5.1.p.c.0.0.2.1.0.0.cg
+M|Timothy M. Kennedy|D|H-NY-26|||6v|9o.wf.3v.2.2j.1x.0.1.0.1f.9.1.23.3.1.0.2.2.5.0.ch
+M|John W. Rose|R|H-TN-6|||6v|el.25.p.0.7.0.0.4.5.1y.9.2.1.9.4.0.2.2.0.0.ci
+M|Morgan McGarvey|D|H-KY-3|||6u|8o.11b.60.0.2i.3.0.0.1.1l.3.3.1w.e.3.6.3.1.1i.0.cj
+M|Joaquin Castro|D|H-TX-20|||6u|bo.m4.11.0.1h.0.0.1.3.10.o.g.51.6.0.0.2.3.c.0.ck
+M|Henry C. "Hank" Johnson, Jr.|D|H-GA-4|||6u|co.c7.47.0.1d.0.0.1.6.1u.b.0.1q.h.0.0.2.6.9.0.cl
+M|Alma S. Adams|D|H-NC-12|||6r|df.96.2n.0.j.0.0.6.a.1g.8.3.15.5.0.0.2.4.0.0.cm
+M|John Fetterman|D|S-PA|||6q|dq.8f.d.r.o.1m.0.2.0.2z.5.7.w.0.c.8.4.0.0.0.cn
+M|Maxine Dexter|D|H-OR-3|||6q|ae.u4.1p.0.1p.1ph.2.0.0.q.4.1.b.9.0.0.2.0.0.0.co
+M|Morgan Luttrell|R|H-TX-8|||6p|bb.jn.2a.3l.1f.7.0.1.1.s.d.8.5.h.0.0.3.1.0.0.cp
+M|Tracey Mann|R|H-KS-1|||6n|a1.r3.73.d.1n.0.0.0.1.2y.7.4.p.b.0.0.2.2.0.0.cq
+M|Lauren Boebert|R|H-CO-4|||6n|cw.e1.r.8.o.mz.1fc.0.3.1m.4.3.k.1.0.0.2.6.0.0.cr
+M|Jill N. Tokuda|D|H-HI-2|||6k|c2.ii.12.0.18.0.0.0.2.1p.e.7.z.k.0.0.3.3.16.0.cs
+M|Johnny Olszewski, Jr.|D|H-MD-2|||6h|br.jz.2c.0.1m.5w.0.1.0.j.a.3.z.b.1.0.2.1.3.0.ct
+M|Sara Jacobs|D|H-CA-51|||6h|ds.8a.g.1.u.0.0.0.0.1x.s.6.12.k.2.0.2.3.9.0.cu
+M|Mark Pocan|D|H-WI-2|||6c|d6.bx.1e.0.16.0.0.5.4.10.a.2.l.9.0.0.2.3.0.0.cv
+M|Brandon Gill|R|H-TX-26|||6b|bu.hy.2x.k.1i.pq.r0.0.1.15.3.0.14.a.0.0.3.0.0.0.cw
+M|Tony Wied|R|H-WI-8|||6b|bc.kr.4i.6.1a.4.ja.1.0.p.4.0.p.2.4.0.3.1.0.0.cx
+M|Seth Magaziner|D|H-RI-2|||68|b8.lc.4r.0.1y.1.0.1.1.22.8.2.16.3.2.1.2.1.0.0.cz
+M|Valerie P. Foushee|D|H-NC-4|||67|dc.98.3a.0.t.1u8.6q.0.0.1j.5.3.z.a.0.0.2.3.5.0.d0
+M|Jerrold Nadler|D|H-NY-12|||63|ca.f6.3b.0.z.0.0.2.8.1f.4.8.1j.5.0.0.2.3.0.0.d1
+M|Shontel M. Brown|D|H-OH-11|||62|8u.zs.6c.0.2b.4.0.1.1.z.6.2.16.5.0.0.3.2.0.0.d2
+M|Sydney Kamlager-Dove|D|H-CA-37|||62|ai.qb.4t.0.2j.0.0.1.0.1v.3.4.n.q.0.0.2.3.f.0.d3
+M|Stacey E. Plaskett|D|H-VI-0|||61|9s.wz.2y.0.1o.0.0.1.3.s.6.6.2m.8.0.0.3.4.1g.0.d4
+M|Keith Self|R|H-TX-3|||61|d8.cj.k.0.z.0.0.0.1.1f.o.c.12.o.0.0.3.1.1a.0.d5
+M|Nellie Pou|D|H-NJ-9|||60|8j.13w.57.0.4h.2k.4c.0.0.g.5.2.5f.1.0.0.2.2.1.0.d6
+M|April McClain Delaney|D|H-MD-6|||5z|bk.kw.2w.4.1e.f9.6g.0.0.v.1.1.u.2.8.l.2.2.0.0.d7
+M|Addison P. McDowell|R|H-NC-6|||5y|8h.13s.4w.r.28.5h.0.0.0.f.4.0.46.6.0.0.3.0.0.0.d8
+M|Cleo Fields|D|H-LA-6|||5y|cm.gg.e.0.p.8c.0.2.1.6.4.1.1j.5.a.1a.1.1.0.0.d9
+M|Al Green|D|H-TX-9|||5x|ek.30.8.0.6.0.1b.5.3.r.d.2.0.1.0.0.2.4.0.0.db
+M|Melanie A. Stansbury|D|H-NM-1|||5x|ck.ft.18.0.1o.1f.0.1.5.1c.5.3.2.8.0.0.2.2.8.0.dc
+M|John W. Mannion|D|H-NY-22|||5w|bf.l6.3q.4.1y.2hz.12x.0.1.g.4.1.1r.0.0.0.2.1.0.0.dd
+M|Jefferson Shreve|R|H-IN-6|||5w|dh.7m.3k.4.n.2j.0.0.0.v.9.1.a.n.y.1r.1.0.f.0.de
+M|Sheri Biggs|R|H-SC-3|||5s|cs.b7.2z.1j.11.a0.0.0.1.u.9.0.2a.4.5.3.3.0.5.0.dg
+M|Veronica Escobar|D|H-TX-16|||5p|ab.sw.3o.0.25.0.0.0.1.y.b.9.30.7.0.0.2.3.6.0.dh
+M|Derek Schmidt|R|H-KS-2|||5p|aw.o1.4t.0.1s.99.24.0.0.d.7.3.0.7.0.0.3.0.0.0.di
+M|Juan Vargas|D|H-CA-52|||5p|dg.9a.2k.0.l.0.0.4.2.n.e.3.1u.7.0.0.1.5.1.0.dj
+M|Maxwell Frost|D|H-FL-10|||5o|bw.je.15.0.22.d.0.0.3.1h.5.2.3r.k.0.0.2.3.0.0.dk
+M|Delia C. Ramirez|D|H-IL-3|||5o|bv.ju.14.9.r.0.0.1.1.1l.7.2.0.p.0.0.2.2.7.0.dl
+M|Dwight Evans|D|H-PA-3|||5n|cz.cd.28.0.t.j.0.1.2.q.8.4.a.2.m.g.1.3.0.0.dm
+M|Eric Burlison|R|H-MO-7|||5m|c6.f6.3m.7.1h.c.0.0.1.2e.4.1.1e.q.0.0.2.1.0.0.dn
+M|Mark DeSaulnier|D|H-CA-10|||5l|ch.gl.q.0.l.0.0.5.2.1c.5.2.0.0.1.0.3.3.b.0.dp
+M|Becca Balint|D|H-VT-0|||5l|bj.lt.24.0.1r.4d.0.0.3.z.6.2.1o.3.0.0.2.0.6.0.dq
+M|Daniel Webster|R|H-FL-11|||5k|cb.fa.2y.a.18.d.0.2.3.i.6.2.u.l.0.0.3.1.0.0.dr
+M|Tim Burchett|R|H-TN-2|||5j|eh.1y.1e.k.5.0.0.1.1.1n.n.8.19.a.0.0.3.1.0.0.ds
+M|Teresa Leger Fernandez|D|H-NM-3|||5i|c1.gi.38.0.18.p.0.0.0.2c.4.2.12.c.1.0.2.3.e.0.dt
+M|Tom McClintock|R|H-CA-5|||5h|dx.6q.14.0.x.0.0.4.4.1s.6.3.u.5.0.0.3.4.0.0.du
+M|Alexandria Ocasio-Cortez|D|H-NY-14|||5g|eu.p.1.0.c.2.fe.1.2.22.1.1.1.6.0.0.1.3.0.0.dv
+M|Matt Van Epps|R|H-TN-7|||5f|bz.gq.3g.0.18.1uk.19m.0.0.k.0.0.1c.0.1.1.2.1.0.0.dw
+M|Yassamin Ansari|D|H-AZ-3|||5d|d5.ci.w.0.12.206.39.0.0.1c.2.5.f.1.0.0.2.2.1.0.dx
+M|Kevin Mullin|D|H-CA-15|||5d|b0.n9.4p.0.29.0.0.0.3.11.7.3.19.e.0.0.1.4.0.0.dy
+M|Chellie Pingree|D|H-ME-1|||58|e9.4a.1q.0.d.0.0.1.1.2w.9.2.5.d.0.0.2.1.0.0.e0
+M|Mary E. Miller|R|H-IL-15|||55|ec.4b.u.0.c.l.2.2.0.1x.5.0.u.m.0.0.4.1.5.0.e1
+M|Adelita S. Grijalva|D|H-AZ-7|||52|bi.nk.m.0.1d.if.5g.0.0.m.1.0.f.4.0.0.2.2.0.0.e2
+M|George Latimer|D|H-NY-16|||50|e2.6a.12.0.10.4be.vt.0.0.9.7.1.u.6.0.0.2.2.0.0.e3
+M|Barry Loudermilk|R|H-GA-11|||4z|du.5k.31.2.j.0.0.2.6.1i.6.3.w.6.0.0.3.4.5.0.e4
+M|Burgess Owens|R|H-UT-4|||4x|ci.ep.1s.m.11.0.0.0.1.3h.3.1.14.g.0.0.2.2.5.0.e5
+M|Eleanor Holmes Norton|D|H-DC-0|||4v|ew.2.e.0.1.0.0.0.8.2r.3.2.0.3.2.0.2.7.0.0.e6
+M|Scott DesJarlais|R|H-TN-4|||4p|cr.dk.2i.0.l.0.0.1.4.1.b.8.0.1.1.1.2.3.3.0.e7
+M|Christian D. Menefee|D|H-TX-18|||4m|d3.do.d.0.w.5im.0.0.0.4.0.0.2.0.0.0.2.1.0.0.e8
+M|Jesús G. "Chuy" García|D|H-IL-4|||4j|cv.e4.11.0.w.0.0.1.4.12.6.0.k.c.0.0.2.4.0.0.e9
+M|Rashida Tlaib|D|H-MI-12|||4h|es.16.2.0.8.5.m.1.2.1i.a.3.0.2.0.0.2.2.0.0.ea
+M|Mark Harris|R|H-NC-8|||4h|e7.5a.11.0.h.d.4t.0.0.n.6.0.5.9.j.0.3.1.0.0.eb
+M|Kweisi Mfume|D|H-MD-7|||46|da.b4.1l.0.16.0.0.2.3.e.8.7.y.2.0.0.2.3.0.0.ed
+M|Laura Friedman|D|H-CA-30|||44|ea.5a.p.0.q.75.0.0.1.o.3.2.f.2.f.4.2.1.6.0.ee
+M|Lateefah Simon|D|H-CA-12|||43|d9.c4.z.0.u.39.0.2.1.k.4.1.2.1.0.0.2.2.5.0.ef
+M|Ayanna Pressley|D|H-MA-7|||43|en.20.5.0.a.0.c.1.1.27.5.4.0.5.0.0.2.5.0.0.eg
+M|Clay Fuller|R|H-GA-14|||3y|dp.7s.25.0.q.2cw.q.0.0.4.1.0.14.2.0.0.2.0.0.0.eh
+M|Greg Casar|D|H-TX-35|||3r|d0.dt.l.0.17.0.0.0.1.1e.7.1.20.e.0.0.2.2.0.0.ei
+M|Michael Cloud|R|H-TX-27|||3q|dn.8a.1r.0.m.9.0.0.0.14.7.4.5.f.0.0.2.2.2.0.ej
+M|Thomas P. Tiffany|R|H-WI-7|||3p|dy.6j.16.0.m.4.0.0.1.1c.a.4.i.4.0.0.2.3.8.0.ek
+M|Herbert C. Conaway, Jr.|D|H-NJ-3|||3g|az.oe.3z.0.2a.0.e.0.0.k.0.5.0.4.0.0.2.1.0.0.el
+M|LaMonica McIver|D|H-NJ-10|||3f|bn.jy.3j.0.1e.2.0.0.0.14.4.3.p.4.0.0.2.2.0.0.em
+M|Aisha Wahab|D|H-CA-14|||35|ez.5.2.0.1.qc.27b.0.0.0.0.0.k.0.0.0.0.0.0.0.en
+M|Josh Brecheen|R|H-OK-2|||2x|er.p.n.0.4.0.0.0.2.t.6.2.0.q.0.0.2.2.0.0.ep
+M|Darline Graham|R|S-SC|||2g|b5.g5.30.75.s.0.0.0.0.i.0.0.0.0.0.0.0.0.0.0.er
+M|Analilia Mejia|D|H-NJ-11|||2e|e5.5v.o.0.q.98.0.0.0.0.0.0.a.0.0.0.2.0.0.0.es
+M|James C. Moylan|R|H-GU-0|||2c|et.0.z.0.0.0.0.0.0.17.9.4.5.2.0.0.3.1.d.0.et
+M|Pablo José Hernández|D|H-PR-0|||1r|dd.au.1k.0.r.0.0.0.0.u.1.0.0.0.1.0.2.2.0.0.eu
+M|Luz M. Rivas|D|H-CA-29|||1p|cy.cm.25.0.1e.0.0.0.0.9.4.0.4s.2.1.0.2.2.7.0.ev
+M|James Gallagher|R|H-CA-1|||l|ef.3c.1h.0.a.0.0.0.0.g.0.0.1e.0.0.0.3.1.0.0.ew
+M|Kimberlyn King-Hinds|R|H-MP-0|||l|eq.19.a.0.1.0.0.0.0.6.0.2.0.6.0.0.3.0.0.0.ex
+M|Aumua Amata Coleman Radewagen|R|H-AS-0|||i|ev.5.e.0.1.0.0.0.0.5.0.c.0.0.0.0.3.3.13.0.ey
+M|Everton Blair Jr.|D|H-GA-13|||7|eo.24.0.0.9.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ez
+L|Gregory Sunstrum|D|Brownstein Hyatt Farber Schrec|||ji|47.o9.6c.on.0.2sm.2j.1o.13.2u.p.3u.1h.2.0.0.2
+L|Elizabeth Craddock|D|Holland & Knight LLP|||ji|48.m3.1ag.lv.0.36n.v.16.k.p.2.37.12.1.0.0.a.0.0.3.0.2
+L|Timothy Molino|D|Tiber Creek Group|||ji|49.oy.1c.pw.0.4o2.y.3q.b.ou.z.ih.26.1.0.0.0.0.0.1.0.1.0.0.0.c
+L|Jeanne Haggerty|R|Williams And Jensen, PLLC|||jh|4a.os.25.p6.0.2j3.18.19.d.e8.p.8l.2o.1.0.0.1e
+L|Hazen Marshall|R|Marshall & Popp, LLC|||jg|4b.p4.u.q1.0.62w.11.2u.7.xv.12.ha.3f.1.0.0.0.0.1
+L|William Dunham|R|Brownstein Hyatt Farber Schrec|||jg|4c.oq.2h.oq.0.21l.14.1r.q.8a.q.6w.1z.2.1
+L|John Stipicevic|R|Cgcn Group, LLC|||jg|4d.nu.cn.oc.0.3o0.1n.9c.f.dc.t.dc.3u.1.0.0.0.1
+L|Sean Richardson|D|Tiber Creek Group|||jf|4e.ne.kc.p0.0.3ww.x.2b.f.46.f.3q.0.2.0.0.0.0.0.0.0.0.0.0.0.a
+L|Cynthia Brown|D|Forbes-Tate|||jf|4f.o2.9h.op.0.5pf.2e.3m.j.l2.13.6t.31.1.0.0.0.1
+L|Stoney Burke|R|Aquia Group Inc.|||jf|4g.oh.3k.op.0.3on.10.1c.2.1a8.1k.bm.4x.2.0.0.0.0.0.0.0.3
+L|Leslie Zelenko|D|Kountoupes Denham Carr & Reid|||jf|4h.ni.ig.ol.0.2mz.u.y.a.2v.h.48.c.2.0.0.a
+L|Scott Nelson|M|K&L Gates, LLP|||jf|4i.nl.gu.nd.0.1aj.1c.2h.u.3mh.7g.dp.5e.1.0.0.z.1
+L|Kathryn Mills|D|Monument Advocacy|||je|4j.od.4u.pa.0.2np.1c.y.r.dt.w.9n.13.1.0.0.26
+L|Elizabeth Bennett|R|Forbes-Tate|||je|4k.mi.10h.og.0.24r.14.15.8.3f.i.a.1.4.0.0.0.0.1
+L|Saathvik Alety|R|Federal Hall Policy Advisors|||je|4l.nl.gr.pv.0.3ke.1e.11.f.xo.1t.a.1.3
+L|Leslie Pollner|D|Holland & Knight LLP|||je|4m.ns.di.o3.0.44g.1n.1i.w.6x.i.3h.17.2
+L|Michael Smith|D|Cornerstone Government Affairs|||je|4n.od.4s.oy.0.5ic.1w.x.m.3gc.20.39b.n0.0.0.0.2i.2
+L|Kelsey Griswold-Berger|R|Arentfox Schiff LLP|||je|4o.lj.1ks.n7.0.1kv.15.58.15.2m.4.5.2.1.5.0.0.1
+L|Noah Marine|D|Invariant LLC|||jd|4p.o5.81.pm.0.3z0.w.1c.m.c2.v.14.r.2
+L|Carlos Jackson|D|Cornerstone Government Affairs|||jd|4q.oc.57.pk.0.34a.w.z.b.f9.1e.4l.k.1.0.0.19.0.0.0.0.1
+L|Timothy Hannegan|D|Penn Avenue Partners|||jc|4r.o7.79.os.0.577.1a.2q.v.14i.12.hi.4e.0.0.0.48.0.1.0.0.b
+L|Madison Smith|R|Cozen O'Connor Public Strategi|||jc|4t.nz.ae.oo.0.37s.1k.q.17.4g.6.1v.k.3.1
+L|Barry Lasala|D|Avoq, LLC|||jc|4u.o0.ab.ok.0.47w.1a.1l.7.kk.y.ak.3j.1.0.0.5.0.1
+L|Bradford Cheney|D|The Majority Group, LLC|||jb|4v.os.24.pp.0.4f4.c.2.4.eg.t.9s.21.2.0.0.2w.0.1.0.0.2
+L|Rosemary Gutierrez|D|Mehlman Consulting, Inc.|||jb|4w.mo.x5.o8.0.3kr.4i.ds.14.1d.a.1t.0.0.2.0.a
+L|Keith Castaldo|D|Avoq, LLC|||jb|4y.oa.64.p4.0.3jm.14.17.h.5z.f.69.1w.2.0.0.0.0.0.0.0.1
+L|Nicole Venable|D|Invariant LLC|||ja|4z.nk.hd.o3.0.2i5.v.19.h.j1.10.1ux.1m.1.0.0.26
+L|Bart Stupak|D|Venable LLP|||ja|50.lw.1dx.ml.0.1h0.d.19.d.49.g.1e.2.0.0.2.a.1
+L|Cheryl Jaeger|R|Crossroads Strategies, LLC|||ja|51.ng.jl.nm.0.20q.1z.3z.t.d0.o.4o.1n.1.2.0.0.0.0.0.1
+L|Daniel Zawitoski|D|Tiber Creek Group|||ja|52.or.28.po.0.3rb.17.3d.e.eq.15.8c.2a.1.0.0.5.0.0.0.0.1
+L|Dean Rosen|R|Mehlman Consulting, Inc.|||ja|53.nz.ah.oh.0.37s.3u.cx.13.wp.11.p1.53.0.0.0.19.0.0.1
+L|Sean Joyce|R|Atlas Crossing LLC|||ja|54.ne.kp.ob.0.364.1y.3s.11.g1.12.2i.u.1.1
+L|John Twomey|R|Tiber Creek Group|||j9|55.n3.pm.o1.0.2z3.x.2m.a.av.l.23.p.2
+L|Thomas Koonce|D|Rich Feuer Anderson|||j9|56.or.29.pr.0.485.1e.5.9.f1.13.6z.1p.1.3.0.k
+L|Mary Reid|R|Kountoupes Denham Carr & Reid|||j9|57.nb.lx.ol.0.3ij.14.1r.r.tr.1f.5c.3.2.0.0.0.0.0.0.1.1
+L|Todd Bertoson|R|Capitol Hill Policy Group LLC|||j9|58.mw.st.o0.0.2s7.o.2l.p.fu.i.14.l.1.0.0.0.0.0.2.0.4
+L|Jeff Mackinnon|R|Farragut Partners LLP|||j9|59.o2.9i.om.0.35i.20.p.a.1zf.30.nb.2y.1.1.0.a
+L|Brittan Specht|R|Michael Best Strategies LLC|||j9|5a.mk.yz.nb.0.3w8.1z.v.s.k.3.11.9.0.s.0.0.0.0.0.0.9
+L|Jeffrey Forbes|D|Forbes-Tate|||j8|5b.o8.6w.os.0.4cl.1p.2z.a.1be.1f.mg.7s.0.0.0.1m.1.0.0.0.0.0.0.0.1j
+L|Brian McGuire|R|Brownstein Hyatt Farber Schrec|||j8|5c.p2.11.pe.0.4fk.34.1q.15.78.k.cy.2q.1.0.0.0.1
+L|Janice Bashford|D|Arnold & Porter Kaye Scholer L|||j8|5d.nw.cb.nx.0.157.i.1k.h.ev.n.h6.2d.0.3.0.x.0.0.0.0.1
+L|Joshua Teitelbaum|D|Akin Gump Strauss Hauer & Feld|||j8|5e.nz.ar.o2.0.3vm.13.h.f.52.10.6m.2f.2.0.0.2.1
+L|Rick Murphy|R|Forbes-Tate|||j7|5f.nq.e8.ol.0.40t.1q.2z.f.qe.v.3w.1b.1.0.0.0.1
+L|Mary Beal|R|Kountoupes Denham Carr & Reid|||j7|5g.ne.k7.pg.0.3pc.14.1g.f.8m.r.p.1.2
+L|Kirsten Chadwick|R|Fierce Government Relations|||j7|5h.oa.5v.ov.0.4i5.2f.9j.x.2d0.27.ps.7f.0.0.0.5.0.2
+L|Scott Shewcraft|D|Mindset Advocacy, LLC|||j7|5i.oa.5s.ph.0.44u.1t.n.n.9h.m.2g.11.1.0.0.z
+L|Joseph Bushong|D|Invariant LLC|||j6|5j.mq.vw.ns.0.2s7.m.1k.o.19.5.4l.4.3.0.0.0.0.0.0.0.1
+L|Michael Rogers|D|Greenberg Traurig, LLP|||j6|5k.o6.7n.p4.0.2wt.s.d.c.9o.c.12.h.2.0.0.c.0.0.0.0.0.0.0.0.7
+L|Joel White|R|Horizon Government Affairs|||j6|5l.ni.il.nv.0.1ve.x.14.c.164.17.hi.4t.1.0.0.0.0.0.1.0.0.5.0.1
+L|Katherine Monge|D|Capitol TAX Partners, LLP|||j6|5m.nm.gi.pa.0.3ha.14.j.5.6t.o.2s.1.1.1.0.f.0.0.0.0.1
+L|Erik Olson|D|Venn Strategies|||j6|5n.mt.ui.nx.0.2nl.o.d.z.8u.y.1j.c.1.5.0.0.1.0.0.2.0.0.1.1
+L|Harold Hancock|R|Brownstein Hyatt Farber Schrec|||j5|5o.o9.6b.oo.0.651.2d.1l.x.ia.z.2h.29.1.0.0.0.1
+L|Charles French|M|Cozen O'Connor Public Strategi|||j5|5p.os.1y.py.0.505.1s.7.12.m7.1m.3x.1c.3.0.0.0.0.1
+L|Mark Williams|R|Ferox Strategies|||j4|5q.nz.ak.o5.0.48z.19.8.m.7x.i.ih.1c.3.1.0.0.1.0.0.1.0.0.2.0.f
+L|Joel Roberson|R|Holland & Knight LLP|||j4|5r.no.fc.no.0.44y.10.2j.x.3h.d.5f.2n.0.0.0.0.1.0.6
+L|Zach Deatherage|R|Akin Gump Strauss Hauer & Feld|||j4|5s.mq.w2.n4.0.1w9.1n.1f.p.1u.2.18.p.5
+L|John Green|R|Crossroads Strategies, LLC|||j4|5t.na.me.o6.0.2w9.1f.6z.v.gw.q.5f.f.0.0.0.3k.0.1.0.0.0.0.3
+L|LEA Sulkala|D|Resolution Public Affairs, LLC|||j4|5u.nz.ap.o4.0.3fs.10.1o.5.ip.b.9n.36.1.1
+L|Charles Cooper|R|Brumidi Group|||j4|5w.mc.14f.pg.0.4ir.p.2a.b.99.h.0.2.2.0.0.0.0.0.0.0.0.0.2
+L|Chris Giblin|R|OGR|||j3|5x.ot.1u.pu.0.3d2.1f.48.p.13j.1r.6e.1n.1.0.0.2
+L|Beau Schuyler|D|Thorn RUN Partners|||j3|5y.of.3y.oq.0.5bx.y.m.a.q9.13.g1.3i.0.2.0.p
+L|Brady King|D|NVG, LLC|||j3|5z.lz.1ci.mv.0.17w.c.p.5.bu.1c.2k.5.6.0.0.1w.0.0.0.0.0.0.0.0.8
+L|Constantine Hingson|R|Mehlman Consulting, Inc.|||j3|60.m5.18w.n8.0.26o.3o.9k.10.50.e.20.4.1.2
+L|Michael Williams|D|The Williams Group|||j3|61.o8.6v.os.0.40o.x.1n.i.1oy.1y.lt.6k.0.0.0.9q.1
+L|Jeffrey Billman|R|Axadvocacy Government Relation|||j3|62.nc.lf.oa.0.20p.u.11.9.5q.7.2s.o.4
+L|Reginald Babin|D|Akin Gump Strauss Hauer & Feld|||j3|63.o0.a3.ob.0.1xg.11.r.i.3u.n.4b.1m.1.1.0.5.1.0.0.0.2
+L|Maia Estes|D|Invariant LLC|||j2|64.nk.hk.o6.0.2fk.n.11.d.ns.1g.ct.1b.1.0.0.1o.0.0.0.0.1
+K|Sanofi U.s.|U||||jw|2k.lgx.26.1i.0.4.0.0.4.3.2.3.c
+K|American Academy Of Family Physicians|U||||jw|2l.azp.60.35.0.3.5.0.0.0.8.8.7
+K|American Academy Of Pediatrics|U||||jv|2m.3c5.4h.2j.0.9.3.0.0.0.3.3.r
+K|Nucor Corporation|U||||ju|2n.7ia.p.m.19.0.4.0.0.3.0.0.e
+K|Associated General Contractors Of America|U||||jt|2o.2kv.5u.3g.0.c.3.0.0.0.6.8.m
+K|Marathon Petroleum Corporation|U||||js|2p.9z6.1m.14.0.k.0.0.1.2.0.0.e
+K|National Shooting Sports Foundation|U||||jr|2q.lon.78.35.b4.0.0.0.0.0.1.1.3
+K|Occidental Petroleum Corporation|U||||jr|2r.xt5.4.3.9cy.4.0.0.0.0.0.0.i
+K|Nuclear Energy Institute|U||||jr|2s.8r0.45.2f.i.1.7.0.0.0.2.2.a
+K|Ncta, The Internet & Television Association|U||||jr|2t.1c8e.8j.3p.0.1.3.1f.0.0.0.0.f
+K|CMS Energy Corp|U||||jr|2u.3ck.5l.3a.a.4.0.0.0.1.0.0.6
+K|Solana Policy Institute|U||||jq|2v.45g.1l.1b.1dl.0.0.0.0.0.0.0.3
+K|Walmart Inc|U||||jp|2w.ug8.1i.12.0.2.1.0.b.d.0.0.15
+K|Novartis|U||||jo|2x.omc.45.22.z.0.1.0.2.2.0.0.g
+K|American Heart Association|U||||jo|2y.4ce.6s.30.0.7.2.0.0.0.4.4.c
+K|American Electric Power|U||||jn|2z.r3.5.4.28.6.3.0.6.c.0.0.7
+K|Pepsico|U||||jn|30.gdg.12.r.0.3.0.0.w.o.0.0.i
+K|Southern Environmental LAW Center|U||||jm|31.26m.2n.1m.0.i.3.0.0.0.2.2.9
+K|Giffords|U||||jm|32.1c4.81.3u.5xl.0.0.0.0.0.0.0.6
+K|Tesla|U||||jm|33.60t.j.d.0.a.1.0.c.a.1.1.g
+K|T-Mobile USA Inc|U||||jm|34.13lu.24.1n.q.0.0.0.b.d.0.0.4
+K|International Fresh Produce Association|U||||jm|35.563.2a.1r.0.7.2.0.0.0.0.0.f
+K|National Association of Broadcasters|U||||jm|36.11ow.2m.1i.0.1.8.c.0.0.0.0.5
+K|Transportation Trades Department AFL-CIO|U||||jl|37.4hj.1t.1a.0.3.b.0.0.0.2.2.n
+K|Calportland Company|U||||jk|38.2oy.8.8.3m.5.0.0.0.0.0.0.f
+K|Mortgage Bankers Association|U||||jk|39.9ow.4a.2d.0.2.c.0.0.0.0.0.c
+K|Novo Nordisk Inc.|U||||jk|3a.nha.i.e.22.1.2.0.0.0.0.0.d
+K|Independent Petroleum Association Of America|U||||jj|3b.22q.1v.x.0.7.7.0.0.0.0.0.7
+K|Aerospace Industries Association Of America Inc|U||||jj|3c.5ws.1a.z.0.3.8.0.0.0.2.2.g
+K|Earthjustice|U||||jj|3d.14y.77.3p.0.1u.5.0.0.0.1.a.6
+K|Southwest Airlines|U||||ji|3e.66i.1b.q.2.3.1.0.1.2.0.0.b
+K|Uber Technologies Inc.|U||||ji|3f.d2p.w.n.1t.0.0.0.3.5.0.0.e
+K|Reproductive Freedom For ALL|U||||ji|3g.t6.50.2c.156.1.0.0.0.0.0.0.f
+K|PHRMA|U||||jh|3h.7ia.n.h.7s.0.2.0.0.0.0.0.7
+K|International Union Of Operating Engineers|U||||jh|3i.1h5.1h.11.cqk.0.0.0.0.0.0.0.8
+K|Motion Picture Association|U||||jh|3j.9u6.1u.1e.a.0.3.g.0.0.0.0.8
+K|National Milk Producers Federation|U||||jg|3k.4dm.1z.19.0.3.5.0.0.0.2.2.e
+K|Cummins Inc.|U||||jg|3l.9ii.21.1b.0.3.0.0.2.3.0.0.m
+K|National Association For GUN Rights|U||||je|3m.302.8d.44.5z.0.1.0.0.0.0.0.3
+S|Earn International Union Of Operating Engineers|U|super PAC||||0.3fpq
+C|Republican National Committee|R|party national committee||||lci.1n
+C|Grow The Majority|R|joint fundraising committee||||457.13
+N|The PAC for America's Future|U|527 political org||||1qx9
+N|National Rural Water Association|U|501(c)(6)||||13et
+F|Taipei Economic and Cultural Representative Offi|U|TAIWAN||||5r
+A|HUD|U|Executive agency||||3az
+A|FCC|U|Executive agency||||2gs
+A|FTC|U|Executive agency||||222
+A|CFPB|U|Executive agency||||1fj
+H|House Committee on Ethics|U|HSSO||||a
+H|House Select Subcommittee to Investigate the Rem|U|HSQJ||||7
+B|National Association Of Realtors|U|Form 3L bundler||||6u
+M|Kamala D. Harris|D|S-CA (former)|iz|je|0|
+M|Joseph Biden|D|S-DE (former)|90|pw|0|
+M|Sherrod Brown|D|S-OH (former)|dv|9j|0|
+M|Mary Sattler Peltola|D|H-AK (former)|h4|rc|0|
+M|Colin Z. Allred|D|H-TX (former)|70|hn|0|
+M|Yadira Caraveo|D|H-CO (former)|if|dp|0|
+M|Jon Tester|D|S-MT (former)|bo|tl|0|
+M|Robert P. Casey, Jr.|D|S-PA (former)|a8|9x|0|
+M|Susan Wild|D|H-PA (former)|jm|n5|0|
+M|Katie Porter|D|H-CA (former)|6u|ni|0|
+M|Matt Cartwright|D|H-PA (former)|g4|9i|0|
+M|Joe Donnelly|D|S-IN (former)|fe|u1|0|
+M|Mondaire Jones|D|H-NY (former)|7f|e5|0|
+M|Debbie Mucarsel-Powell|D|H-FL (former)|k8|h4|0|
+M|Elaine G. Luria|D|H-VA (former)|9a|sq|0|
+M|Jamaal Bowman|D|H-NY (former)|cf|84|0|
+M|Abigail Davis Spanberger|D|H-VA (former)|iv|qy|0|
+M|Richard M. Nolan|D|H-MN (former)|65|jx|0|
+M|Cori Bush|D|H-MO (former)|ih|b8|0|
+M|Joe Garcia|D|H-FL (former)|d0|v6|0|
+M|Ann Kirkpatrick|D|H-AZ (former)|8n|ae|0|
+M|Hillary Clinton|D|S-NY (former)|kn|l1|0|
+M|Bill Nelson|D|S-FL (former)|79|qa|0|
+M|Collin C. Peterson|D|H-MN (former)|ez|7q|0|
+M|Kay R. Hagan|D|S-NC (former)|h2|tx|0|
+M|Ruben J. Kihuen|D|H-NV (former)|63|ft|0|
+M|Heidi Heitkamp|D|S-ND (former)|k8|ec|0|
+M|Bruce L. Braley|D|H-IA (former)|ae|us|0|
+M|Anthony Brindisi|D|H-NY (former)|as|7z|0|
+M|Xochitl Torres Small|D|H-NM (former)|k5|p8|0|
+M|Tom Malinowski|D|H-NJ (former)|5x|mn|0|
+M|Pete P. Gallego|D|H-TX (former)|hm|90|0|
+M|Claire McCaskill|D|S-MO (former)|ex|vs|0|
+M|Ted Strickland|D|H-OH (former)|75|bq|0|
+M|TJ Cox|D|H-CA (former)|l3|if|0|
+M|Brad Ashford|D|H-NE (former)|7y|sp|0|
+M|Jennifer Wexton|D|H-VA (former)|dd|6o|0|
+M|Donna F. Edwards|D|H-MD (former)|||0|
+M|Carol Shea-Porter|D|H-NH (former)|||0|
+M|Mark L. Pryor|D|S-AR (former)|||0|
+M|William L. Enyart|D|H-IL (former)|||0|
+M|Max Rose|D|H-NY (former)|||0|
+M|John Barrow|D|H-GA (former)|||0|
+M|Stephanie N. Murphy|D|H-FL (former)|||0|
+M|Mark S. Critz|D|H-PA (former)|||0|
+M|Nick J. Rahall II|D|H-WV (former)|||0|
+M|Mark Udall|D|S-CO (former)|||0|
+M|Ron Barber|D|H-AZ (former)|||0|
+M|Wiley Nickel|D|H-NC (former)|95|v0|0|
+M|Mark Begich|D|S-AK (former)|||0|
+M|Sean Patrick Maloney|D|H-NY (former)|||0|
+M|Tom O’Halleran|D|H-AZ (former)|||0|
+M|Evan Bayh|D|S-IN (former)|||0|
+M|Douglas Applegate|D|H-OH (former)|||0|
+M|Russell Feingold|D|S-WI (former)|||0|
+M|Ann M. Kuster|D|H-NH (former)|||0|
+M|Timothy H. Bishop|D|H-NY (former)|||0|
+M|Cynthia Axne|D|H-IA (former)|||0|
+M|Daniel T. Kildee|D|H-MI (former)|||0|
+M|Daniel B. Maffei|D|H-NY (former)|||0|
+M|Jerry McNerney|D|H-CA (former)|||0|
+M|Joe Cunningham|D|H-SC (former)|||0|
+M|Barbara Boxer|D|S-CA (former)|||0|
+M|Ben McAdams|D|H-UT (former)|||0|
+M|Tim Ryan|D|H-OH (former)|||0|
+M|Joe Sestak|D|H-PA (former)|||0|
+M|Antonio Delgado|D|H-NY (former)|||0|
+M|William L. Owens|D|H-NY (former)|||0|
+M|Doug Jones|D|S-AL (former)|||0|
+M|Conor Lamb|D|H-PA (former)|||0|
+M|Dean Phillips|D|H-MN (former)|||0|
+M|Mike McIntyre|D|H-NC (former)|||0|
+M|Cheri Bustos|D|H-IL (former)|||0|
+M|Gwen Graham|D|H-FL (former)|||0|
+M|Kendra S. Horn|D|H-OK (former)|||0|
+M|Scott Murphy|D|H-NY (former)|||0|
+M|Carolyn Bourdeaux|D|H-GA (former)|||0|
+M|Jim Matheson|D|H-UT (former)|||0|
+M|Betty Sutton|D|H-OH (former)|||0|
+M|David Loebsack|D|H-IA (former)|||0|
+M|Harold Johnson|D|H-CA (former)|||0|
+M|Patrick Murphy|D|H-FL (former)|||0|
+M|Thomas Perriello|D|H-VA (former)|||0|
+M|Ben Chandler|D|H-KY (former)|||0|
+M|John F. Tierney|D|H-MA (former)|||0|
+M|Donna E. Shalala|D|H-FL (former)|||0|
+M|Mark Schauer|D|H-MI (former)|||0|
+M|Abby Finkenauer|D|H-IA (former)|||0|
+M|Mary L. Landrieu|D|S-LA (former)|||0|
+M|John Boccieri|D|H-OH (former)|||0|
+M|Charles Wilson|D|H-OH (former)|||0|
+M|Denny Heck|D|H-WA (former)|||0|
+M|Ike Skelton|D|H-MO (former)|||0|
+M|Harry Mitchell|D|H-AZ (former)|||0|
+M|Zachary Space|D|H-OH (former)|||0|
+M|Kathy E. Manning|D|H-NC (former)|||0|
+M|Bobby Bright|D|H-AL (former)|||0|
+M|John Spratt|D|H-SC (former)|||0|
+M|Earl Pomeroy|D|H-ND (former)|||0|
+M|Larry Kissell|D|H-NC (former)|||0|
+M|Phil Hare|D|H-IL (former)|||0|
+M|Ed Perlmutter|D|H-CO (former)|||0|
+M|Paul Kanjorski|D|H-PA (former)|||0|
+M|Travis Childers|D|H-MS (former)|||0|
+M|Baron Hill|D|H-IN (former)|||0|
+M|Betsy Markey|D|H-CO (former)|||0|
+M|Frank Kratovil|D|H-MD (former)|||0|
+M|Kurt Schrader|D|H-OR (former)|||0|
+M|Kathleen C. Hochul|D|H-NY (former)|||0|
+M|Lois Capps|D|H-CA (former)|||0|
+M|John Salazar|D|H-CO (former)|||0|
+M|Christopher Carney|D|H-PA (former)|||0|
+M|Stephanie Herseth Sandlin|D|H-SD (former)|||0|
+M|Frederick Boucher|D|H-VA (former)|||0|
+M|Allen Boyd|D|H-FL (former)|||0|
+M|Leonard L. Boswell|D|H-IA (former)|||0|
+M|Harley Rouda|D|H-CA (former)|||0|
+M|Harry Reid|D|S-NV (former)|||0|
+M|Robert Menendez|D|S-NJ (former)|||0|
+M|Harry Teague|D|H-NM (former)|||0|
+M|Edward Edwards|D|S-NJ (former)|||0|
+M|Alan Grayson|D|H-FL (former)|||0|
+M|Suzanne Kosmas|D|H-FL (former)|||0|
+M|Barack Obama|D|S-IL (former)|||0|
+M|Melissa Bean|D|H-IL (former)|6s|vm|0|
+M|Lincoln Davis|D|H-TN (former)|||0|
+M|Timothy J. Walz|D|H-MN (former)|||0|
+M|Ciro Rodriguez|D|H-TX (former)|||0|
+M|Kathleen Dahlkemper|D|H-PA (former)|||0|
+M|James Wall|D|S-NJ (former)|||0|
+M|Daniel Hamilton|D|H-IA (former)|||0|
+M|Michael Arcuri|D|H-NY (former)|||0|
+M|Glenn Nye|D|H-VA (former)|||0|
+M|Steve Kagen|D|H-WI (former)|||0|
+M|Ben Nelson|D|S-NE (former)|||0|
+M|Thomas Edwards|D|H-TX (former)|||0|
+M|James Marshall|D|H-GA (former)|||0|
+M|Hilda Solis|D|H-CA (former)|8g|xx|0|
+M|Colleen Hanabusa|D|H-HI (former)|||0|
+M|Gene Taylor|D|H-MS (former)|||0|
+M|Andy Levin|D|H-MI (former)|||0|
+M|Patrick Murphy|D|H-PA (former)|||0|
+M|Joseph Miller|D|H-OH (former)|||0|
+M|David N. Cicilline|D|H-RI (former)|||0|
+M|Mikie Sherrill|D|H-NJ (former)|||0|
+M|Michael E. Capuano|D|H-MA (former)|||0|
+M|Charlie Crist|D|H-FL (former)|||0|
+M|Deborah Halvorson|D|H-IL (former)|||0|
+M|Katie Hill|D|H-CA (former)|||0|
+M|Al Lawson, Jr.|D|H-FL (former)|||0|
+M|John Adler|D|H-NJ (former)|||0|
+M|Dennis Cardoza|D|H-CA (former)|||0|
+M|Ron Kind|D|H-WI (former)|||0|
+M|James Thompson|D|H-PA (former)|||0|
+M|John Griffin|D|H-SC (former)|||0|
+M|David Scott|D|H-GA (former)|||0|
+M|Walter Minnick|D|H-ID (former)|||0|
+M|Gene Green|D|H-TX (former)|||0|
+M|Kent Conrad|D|S-ND (former)|||0|
+M|Nancy Boyda|D|H-KS (former)|||0|
+M|Daniel Driscoll|D|H-NY (former)|||0|
+M|Steve Israel|D|H-NY (former)|||0|
+M|Kathleen M. Rice|D|H-NY (former)|||0|
+M|Debbie Stabenow|D|S-MI (former)|||0|
+M|Val Butler Demings|D|H-FL (former)|||0|
+M|Shelley Berkley|D|H-NV (former)|||0|
+M|Michael F. Doyle|D|H-PA (former)|||0|
+M|Kendrick Meek|D|H-FL (former)|||0|
+M|Mike Rogers|R|H-MI (former)|1c9|je|0|
+M|David Perdue|R|S-GA (former)|11p|q6|0|
+M|Martha McSally|R|S-AZ (former)|16q|9t|0|
+M|Dean Heller|R|S-NV (former)|1a5|rn|0|
+M|John Sununu|R|S-NH (former)|zx|hn|0|
+M|Michelle Steel|R|H-CA (former)|1bp|du|0|
+M|Patrick J. Toomey|R|S-PA (former)|14j|tq|0|
+M|Ron DeSantis|R|H-FL (former)|136|9y|0|
+M|Yvette Herrell|R|H-NM (former)|1co|my|0|
+M|Cory Gardner|R|S-CO (former)|zz|nm|0|
+M|Mike Braun|R|S-IN (former)|194|9i|0|
+M|Mike Garcia|R|H-CA (former)|18b|tx|0|
+M|Joseph J. Heck|R|H-NV (former)|108|du|0|
+M|John S. Duarte|R|H-CA (former)|1d2|h1|0|
+M|Marcus J. Molinaro|R|H-NY (former)|125|so|0|
+M|Kelly Ayotte|R|S-NH (former)|154|88|0|
+M|Mike Coffman|R|H-CO (former)|1bp|qv|0|
+M|Bruce Poliquin|R|H-ME (former)|z2|jx|0|
+M|Rodney Davis|R|H-IL (former)|1bd|ba|0|
+M|Anthony D’Esposito|R|H-NY (former)|15w|v5|0|
+M|David Young|R|H-IA (former)|11j|ae|0|
+M|Matthew M. Rosendale, Sr.|R|H-MT (former)|1di|l2|0|
+M|Steve Chabot|R|H-OH (former)|105|q9|0|
+M|Kelly Loeffler|R|S-GA (former)|17v|7u|0|
+M|Karen C. Handel|R|H-GA (former)|19t|u1|0|
+M|Lori Chavez-DeRemer|R|H-OR (former)|z2|fs|0|
+M|Robert J. Dold|R|H-IL (former)|1d3|ec|0|
+M|Carlos Curbelo|R|H-FL (former)|13c|um|0|
+M|John Katko|R|H-NY (former)|13n|7u|0|
+M|Barbara Comstock|R|H-VA (former)|1d0|p7|0|
+M|Richard Burr|R|S-NC (former)|yr|mp|0|
+M|Jim Hagedorn|R|H-MN (former)|1ad|91|0|
+M|Jeff Denham|R|H-CA (former)|17j|vr|0|
+M|Brandon Williams|R|H-NY (former)|106|bq|0|
+M|Rob Portman|R|S-OH (former)|1eb|ie|0|
+M|Roy Blunt|R|S-MO (former)|10w|sq|0|
+M|John J. Faso|R|H-NY (former)|169|6r|0|
+M|Stephen Knight|R|H-CA (former)|1bj|sy|0|
+M|Mayra Flores|R|H-TX (former)|ya|i8|0|
+M|Will Hurd|R|H-TX (former)|1co|bp|0|
+M|George Logan|R|S-PA (former)|14r|w6|0|
+M|Lindsey Graham|R|S-SC (former)|11y|8h|0|
+M|Jeff Flake|R|S-AZ (former)|1e0|mw|0|
+M|Evan H. Jenkins|R|H-WV (former)|yz|pd|0|
+M|Denny Rehberg|R|H-MT (former)|193|71|0|
+M|Cresent Hardy|R|H-NV (former)|19b|vm|0|
+M|David W. Jolly|R|H-FL (former)|yu|dt|0|
+M|Frank C. Guinta|R|H-NH (former)|1e3|fk|0|
+M|Erik Paulsen|R|H-MN (former)|123|v1|0|
+M|Thomas MacArthur|R|H-NJ (former)|14j|6h|0|
+M|Lee M. Zeldin|R|H-NY (former)|1cz|r8|0|
+M|Jason Lewis|R|H-MN (former)|xz|l4|0|
+M|Doug Ose|R|H-CA (former)|1bi|93|0|
+M|Robert T. Schilling|R|H-IL (former)|16k|wo|0|
+M|Tony Gonzales|R|H-TX (former)|10c|9t|0|
+M|Steve Southerland II|R|H-FL (former)|1eh|js|0|
+M|Dana Rohrabacher|R|H-CA (former)|zt|s5|0|
+M|Peter J. Roskam|R|H-IL (former)|17e|5x|0|
+M|George Allen|R|S-VA (former)|1b5|um|0|
+M|J.D. Vance|R|S-OH (former)|||0|
+M|Samuel Peters|R|H-KS (former)|||0|
+M|Scott Taylor|R|H-VA (former)|||0|
+M|James B. Renacci|R|H-OH (former)|||0|
+M|Rick Berg|R|H-ND (former)|||0|
+M|Leonard Lance|R|H-NJ (former)|||0|
+M|Scott Garrett|R|H-NJ (former)|||0|
+M|Scott P. Brown|R|S-MA (former)|||0|
+M|Rod Blum|R|H-IA (former)|||0|
+M|Peter Meijer|R|H-MI (former)|||0|
+M|Francisco "Quico" Canseco|R|H-TX (former)|||0|
+M|Nan A. S. Hayworth|R|H-NY (former)|||0|
+M|Michael G. Grimm|R|H-NY (former)|||0|
+M|Charles F. Bass|R|H-NH (former)|||0|
+M|Chip Cravaack|R|H-MN (former)|||0|
+M|Kevin Yoder|R|H-KS (former)|||0|
+M|Thad Cochran|R|S-MS (former)|||0|
+M|Allen B. West|R|H-FL (former)|||0|
+M|Dan Benishek|R|H-MI (former)|||0|
+M|John Abney Culberson|R|H-TX (former)|||0|
+M|Steve Watkins|R|H-KS (former)|||0|
+M|Randy Hultgren|R|H-IL (former)|||0|
+M|Bill Johnson|R|H-OH (former)|||0|
+M|Scott R. Tipton|R|H-CO (former)|||0|
+M|Sean P. Duffy|R|H-WI (former)|||0|
+M|Mike Bishop|R|H-MI (former)|||0|
+M|Mimi Walters|R|H-CA (former)|||0|
+M|Brian P. Bilbray|R|H-CA (former)|||0|
+M|Marco Rubio|R|S-FL (former)|||0|
+M|Jaime Herrera Beutler|R|H-WA (former)|||0|
+M|Keith J. Rothfus|R|H-PA (former)|||0|
+M|Christopher P. Gibson|R|H-NY (former)|||0|
+M|Judy Biggert|R|H-IL (former)|||0|
+M|Bob Good|R|H-VA (former)|||0|
+M|Tom Latham|R|H-IA (former)|||0|
+M|Daniel E. Lungren|R|H-CA (former)|||0|
+M|Mia B. Love|R|H-UT (former)|||0|
+M|Chris Collins|R|H-NY (former)|||0|
+M|George Santos|R|H-NY (former)|||0|
+M|Dave Brat|R|H-VA (former)|||0|
+M|Trey Hollingsworth|R|H-IN (former)|||0|
+M|Johnny Isakson|R|S-GA (former)|||0|
+M|Mo Brooks|R|H-AL (former)|||0|
+M|David B. McKinley|R|H-WV (former)|||0|
+M|Don Young|R|H-AK (former)|||0|
+M|Bob Gibbs|R|H-OH (former)|||0|
+M|Dan Bishop|R|H-NC (former)|||0|
+M|John L. Mica|R|H-FL (former)|||0|
+M|Jerry L. Carl|R|H-AL (former)|1cs|8a|0|
+M|John Hostettler|R|H-IN (former)|||0|
+M|Jacob Johnson|R|H-UT (former)|||0|
+M|Martha Roby|R|H-AL (former)|||0|
+M|Lee Terry|R|H-NE (former)|||0|
+M|David Rivera|R|H-FL (former)|||0|
+M|Mary Bono Mack|R|H-CA (former)|||0|
+M|Ann Marie Buerkle|R|H-NY (former)|||0|
+M|Alexander X. Mooney|R|H-WV (former)|||0|
+M|Mitt Romney|R|S-UT (former)|||0|
+M|Vicky Hartzler|R|H-MO (former)|||0|
+M|Mark Kirk|R|S-IL (former)|||0|
+M|Charles Djou|R|H-HI (former)|||0|
+M|Jackie Walorski|R|H-IN (former)|||0|
+M|Mark Walker|R|H-NC (former)|||0|
+M|Mick Mulvaney|R|H-SC (former)|||0|
+M|E. Scott Rigell|R|H-VA (former)|||0|
+M|Ken Buck|R|H-CO (former)|||0|
+M|Tom Reed|R|H-NY (former)|||0|
+M|Kay Granger|R|H-TX (former)|||0|
+M|Richard L. Hanna|R|H-NY (former)|||0|
+M|Richard G. Lugar|R|S-IN (former)|||0|
+M|Alan Nunnelee|R|H-MS (former)|||0|
+M|Patrick Meehan|R|H-PA (former)|||0|
+M|Michael G. Fitzpatrick|R|H-PA (former)|||0|
+M|Mark Sanford|R|H-SC (former)|||0|
+M|Gary G. Miller|R|H-CA (former)|||0|
+M|Renee L. Ellmers|R|H-NC (former)|||0|
+M|Steve King|R|H-IA (former)|||0|
+M|Ryan A. Costello|R|H-PA (former)|||0|
+M|Pat Roberts|R|S-KS (former)|||0|
+M|Ross Spano|R|H-FL (former)|||0|
+M|Lou Barletta|R|H-PA (former)|||0|
+M|Fred Upton|R|H-MI (former)|||0|
+M|Jon Runyan|R|H-NJ (former)|||0|
+M|Bill Flores|R|H-TX (former)|||0|
+M|Tom Marino|R|H-PA (former)|||0|
+M|Robert Hurt|R|H-VA (former)|||0|
+M|George Scott|R|H-IA (former)|||0|
+M|Mike Gallagher|R|H-WI (former)|||0|
+M|Larry Bucshon|R|H-IN (former)|||0|
+M|Michael Waltz|R|H-FL (former)|||0|
+M|Stevan Pearce|R|H-NM (former)|||0|
+M|John Kasich|R|H-OH (former)|||0|
+M|Mark Neumann|R|H-WI (former)|||0|
+M|Bradley Byrne|R|H-AL (former)|||0|
+M|Robert L. Turner|R|H-NY (former)|||0|
+M|Kristi L. Noem|R|H-SD (former)|||0|
+M|Luther Strange|R|S-AL (former)|||0|
+M|Daniel M. Donovan, Jr.|R|H-NY (former)|||0|
+M|A. Drew Ferguson IV|R|H-GA (former)|||0|
+M|George Holding|R|H-NC (former)|||0|
+M|Greg Gianforte|R|H-MT (former)|||0|
+M|Jake LaTurner|R|H-KS (former)|||0|
+M|John Shimkus|R|H-IL (former)|||0|
+M|Vance M. McAllister|R|H-LA (former)|||0|
+M|Jeff Miller|R|H-FL (former)|||0|
+M|Joe Walsh|R|H-IL (former)|||0|
+M|Reid J. Ribble|R|H-WI (former)|||0|
+M|Madison Cawthorn|R|H-NC (former)|||0|
+M|Steven M. Palazzo|R|H-MS (former)|||0|
+M|Duncan Hunter|R|H-CA (former)|||0|
+M|Patrick T. McHenry|R|H-NC (former)|w8|dz|0|
+M|John Kline|R|H-MN (former)|||0|
+M|Patrick J. Tiberi|R|H-OH (former)|||0|
+M|Van Taylor|R|H-TX (former)|||0|
+M|Ron Wright|R|H-TX (former)|||0|
+M|W. Todd Akin|R|H-MO (former)|||0|
+M|John Ratcliffe|R|H-TX (former)|||0|
+M|Chris Jacobs|R|H-NY (former)|||0|
+M|Tim Huelskamp|R|H-KS (former)|||0|
+M|Liz Cheney|R|H-WY (former)|||0|
+M|Richard C. Shelby|R|S-AL (former)|||0|
+M|Greg Walden|R|H-OR (former)|||0|
+M|Eric Cantor|R|H-VA (former)|||0|
+M|Steve Stivers|R|H-OH (former)|||0|
+M|Joseph Kerr|R|S-OH (former)|||0|
+M|Marjorie Taylor Greene|R|H-GA (former)|||0|
+M|Denver Riggleman|R|H-VA (former)|||0|
+M|Blake Farenthold|R|H-TX (former)|||0|
+M|Cathy McMorris Rodgers|R|H-WA (former)|||0|
+M|Heather Wilson|R|H-NM (former)|||0|
+M|Kevin Brady|R|H-TX (former)|||0|
+M|Lamar Alexander|R|S-TN (former)|||0|
+M|Ben Sasse|R|S-NE (former)|||0|
+M|Jack Kingston|R|H-GA (former)|||0|
+M|Stephen Bullock|U|H-MA (former)|tj|jj|0|
+M|Joseph Kent|U|S-MD (former)|q5|sz|0|
+M|Kyrsten Sinema|I|S-AZ (former)|s2|4a|0|
+M|Joe Manchin, III|I|S-WV (former)|tf|wd|0|
+M|James Ford|U|H-PA (former)|||0|
+M|Robert Burns|U|H-NH (former)|||0|
+M|Thomas Smith|U|H-PA (former)|||0|
+M|Justin Amash|U|H-MI (former)|||0|
+R|Ballard Partners|U|Lobbying firm or registrant|j6|8h|2b|4s5s.el.1b.q
+R|Invariant LLC|U|Lobbying firm|ff|9k|2a|3k2k.8x.c.0
+R|Miller Strategies, LLC|U|Lobbying firm or registrant|jf|72|29|2q3y.6k.9.3
+R|Thorn Run Partners|U|Lobbying firm|jb|a9|28|2ju4.a8.a.0
+R|Cassidy & Associates, Inc.|U|Lobbying firm or registrant|dr|76|28|27oc.76.8.11
+R|Crossroads Strategies, LLC|U|Lobbying firm or registrant|kz|6x|28|26vg.78.c.3
+R|Mehlman Consulting, Inc.|U|Lobbying firm|ce|6z|28|25j4.50.g.0
+R|Capitol Counsel LLC|U|Lobbying firm or registrant|jo|8k|27|230a.7k.8.8
+R|Forbes-tate|U|Lobbying firm or registrant|j6|9j|27|2260.6i.a.2
+R|Tiber Creek Group|U|Lobbying firm or registrant|ei|97|27|1yrd.4o.d.1
+R|S-3 Group|U|Lobbying firm or registrant|ki|7i|26|1kh6.4j.9.7
+R|Van Scoyoc Associates|U|Lobbying firm or registrant|if|ax|26|1kay.6o.4.g
+R|Strategic Marketing Innovations|U|Lobbying firm|fo|5n|26|1k8i.7y.0.0
+R|Avoq, LLC|U|Lobbying firm|m2|7s|26|1k6s.3t.7.0
+R|K&l Gates, LLP|U|Lobbying firm or registrant|f7|8u|26|1ivz.8e.3.7
+R|Alpine Group Partners, Llc.|U|Lobbying firm|in|72|26|1iuq.4n.5.1
+R|Tarplin, Downs & Young, LLC|U|Lobbying firm|iq|a6|26|1gou.2u.7.0
+R|Williams And Jensen, PLLC|U|Lobbying firm or registrant|ds|8k|26|1f2m.57.6.7
+R|Continental Strategy, LLC|U|Lobbying firm or registrant|k1|6o|26|1exu.5z.8.f
+R|Mindset Advocacy, LLC|U|Lobbying firm|e3|ao|25|1bm6.3u.5.0
+R|Checkmate Government Relations|U|Lobbying firm or registrant|kn|5v|25|19mk.4n.5.8
+R|Monument Advocacy|U|Lobbying firm|in|9i|25|19dw.4s.3.0
+R|Capitol Tax Partners, LLP|U|Lobbying firm|es|7q|25|14t6.33.4.0
+R|Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)|U|Lobbying firm|ki|8l|25|13re.3h.4.0
+R|The Vogel Group|U|Lobbying firm or registrant|hu|aq|25|13q0.74.1.2
+R|Cgcn Group, LLC|U|Lobbying firm or registrant|ja|5z|25|13ic.40.4.2
+R|Dla Piper LLP (us)|U|Lobbying firm or registrant|lq|88|25|12r0.3s.0.1v
+R|Venn Strategies|U|Lobbying firm or registrant|co|a0|24|12de.2h.1.3
+R|Alston & Bird LLP|U|Lobbying firm or registrant|j7|7r|24|10ww.3v.3.b
+R|Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp)|U|Lobbying firm or registrant|i7|a2|24|10h2.44.3.1y
+R|Fgs Global (us) LLC (fka Fgh Holdings Llc)|U|Lobbying firm or registrant|e7|8a|24|10fo.45.0.1e
+R|Kountoupes Denham Carr & Reid, LLC|U|Lobbying firm|j3|6l|24|109u.2c.5.0
+R|Arnold & Porter Kaye Scholer LLP|U|Lobbying firm or registrant|f5|as|24|znc.3z.3.3h
+R|Ogr|U|Lobbying firm|ku|6d|24|zn2.2n.6.0
+R|Todd Strategy Group|U|Lobbying firm|m3|9c|24|zjq.2y.6.0
+R|Fierce Government Relations|U|Lobbying firm|fb|7o|24|zau.2j.6.0
+R|Harbinger Strategies, LLC|U|Lobbying firm or registrant|jr|9g|24|z1y.2a.5.1
+R|J.a. Green And Company|U|Lobbying firm|f7|a5|24|y4c.3a.2.0
+R|Michael Best Strategies LLC|U|Lobbying firm|ep|6t|24|xsl.4b.3.0
+R|Bracewell LLP|U|Lobbying firm|l3|7p|24|v97.38.0.1
+R|Acg Advocacy|U|Lobbying firm|le|6a|23|umi.3k.2.1
+R|The Nickles Group, LLC|U|Lobbying firm or registrant|g6|5a|23|sbb.1t.6.2
+R|Thegroup Dc, LLC|U|Lobbying firm or registrant|kj|94|23|rk8.28.1.6
+R|Hb Strategies|U|Lobbying firm|fk|71|23|r3e.2t.1.0
+R|The Russell Group, Inc.|U|Lobbying firm|jx|7h|23|q86.1w.3.0
+R|Rich Feuer Anderson|U|Lobbying firm|e1|9s|23|pp5.1z.3.0
+R|Cozen O'connor Public Strategies|U|Lobbying firm|jr|66|23|pkf.44.3.0
+R|The Duberstein Group Inc.|U|Lobbying firm|lh|9n|23|p4y.1d.3.0
+R|Lewis-burke Associates, LLC|U|Lobbying firm|n6|8j|23|oy6.2c.0.0
+R|Polaris Government Relations, LLC|U|Lobbying firm or registrant|kc|a5|23|ojc.1m.3.1
+R|Elevate Government Affairs, LLC|U|Lobbying firm|dh|6n|22|o9q.2k.2.0
+R|Dentons Us LLP|U|Lobbying firm or registrant|db|9q|22|o4c.35.0.3
+R|Innovative Federal Strategies, LLC|U|Lobbying firm|ln|6x|22|mrg.2s.2.0
+R|Covington & Burling LLP|U|Lobbying firm or registrant|e8|6a|22|mqm.26.2.1w
+R|The Roosevelt Group|U|Lobbying firm|m8|8t|22|mm1.26.1.0
+R|Farragut Partners LLP|U|Lobbying firm or registrant|kz|ar|22|meq.24.1.1
+R|Townsend Public Affairs, Inc|U|Lobbying firm|dw|97|22|mb1.41.0.0
+R|American Defense International|U|Lobbying firm or registrant|ml|77|22|m9j.3q.1.4
+R|Avenue Solutions|U|Lobbying firm|cf|7j|22|lya.1n.0.0
+R|Merchant Mcintyre & Associates, LLC|U|Lobbying firm|e9|78|22|lxq.44.1.0
+R|Steptoe LLP|U|Lobbying firm or registrant|l9|8z|22|lme.3c.1.8
+R|Navigators Global LLC (formerly Dc Navigators, Llc)|U|Lobbying firm or registrant|mk|7s|22|lfe.2d.2.5
+R|Boundary Stone Partners|U|Lobbying firm|f6|5k|22|l40.3f.2.0
+R|The Ferguson Group, LLC|U|Lobbying firm|j0|8z|22|kpc.3v.1.0
+R|Nvg, LLC|U|Lobbying firm|jt|9y|22|kms.1s.3.0
+R|Penn Avenue Partners|U|Lobbying firm|da|8j|22|kaa.1n.3.0
+R|King & Spalding LLP|U|Lobbying firm or registrant|fo|al|22|k6a.2o.1.h
+R|Greenberg Traurig, LLP|U|Lobbying firm or registrant|l5|a6|22|k37.3n.1.r
+R|Federal Hall Policy Advisors, LLC|U|Lobbying firm|||21|im7.1u.2.0
+R|Capitol Hill Consulting Group|U|Lobbying firm|||21|i8e.1y.1.0
+R|Guidepoststrategies, LLC|U|Lobbying firm|||21|i2w.1e.0.0
+R|Foley & Lardner LLP|U|Lobbying firm or registrant|||21|i1z.2s.2.4
+R|The Washington Tax & Public Policy Group|U|Lobbying firm|||21|hwg.x.2.0
+R|Porterfield, Fettig & Sears, LLC|U|Lobbying firm|||21|hoy.1m.0.0
+R|Atlas Crossing LLC|U|Lobbying firm|||21|guy.1y.3.0
+R|Becker & Poliakoff, P.a.|U|Lobbying firm or registrant|||21|g8o.4y.1.5
+R|Actum I, LLC|U|Lobbying firm|||21|g69.28.0.0
+R|Mcguirewoods Consulting (a Subsidiary Of Mcguirewoods Llp)|U|Lobbying firm or registrant|||21|g10.3e.1.a
+R|Lot Sixteen LLC|U|Lobbying firm|||21|g0w.24.0.0
+R|Prime Policy Group|U|Lobbying firm or registrant|||21|g0j.1w.0.j
+R|Klein/johnson Group|U|Lobbying firm or registrant|||21|fx2.1k.2.1
+R|C2 Strategies|U|Lobbying firm|||21|fp0.1s.1.0
+R|Mcallister & Quinn, LLC|U|Lobbying firm|||21|fkf.3t.0.0
+R|Adams And Reese, LLP|U|Lobbying firm|||20|fdc.2n.1.9
+R|Ernst & Young LLP (washington Council Ernst & Young)|U|Lobbying firm|||20|f8m.1k.0.0
+R|Resolution Public Affairs, LLC|U|Lobbying firm|||20|ewy.13.4.0
+R|Baker Donelson Bearman Caldwell & Berkowitz|U|Lobbying firm or registrant|||20|eui.2v.0.5
+R|Empire Consulting Group|U|Lobbying firm or registrant|||20|etm.17.2.2
+R|Winning Strategies Washington|U|Lobbying firm or registrant|||20|epb.3a.0.1
+R|Franklin Square Group, LLC|U|Lobbying firm|||20|ela.1a.0.0
+R|The Mcmanus Group|U|Lobbying firm|||20|ebf.11.1.0
+R|Nelson Mullins Riley & Scarborough|U|Lobbying firm or registrant|||20|e92.1z.1.h
+R|Axadvocacy Government Relations|U|Lobbying firm|||20|e8s.27.2.0
+R|Sternhell Group|U|Lobbying firm|||20|e7t.x.1.0
+R|Ervin Graves Strategy Group, LLC|U|Lobbying firm or registrant|||20|e42.2q.0.2
+R|Baker & Hostetler LLP|U|Lobbying firm or registrant|||20|e0g.15.1.d
+R|Ferox Strategies|U|Lobbying firm or registrant|||20|duc.1d.1.4
+R|Powers Pyles Sutter & Verville, P.c.|U|Lobbying firm|||20|dly.21.0.0
+R|Salt Point Strategies|U|Lobbying firm|||20|dj3.1c.0.0
+R|Fs Vector LLC|U|Lobbying firm|||20|dhg.1l.1.0
+R|Troutman Strategies|U|Lobbying firm|||20|d9x.1k.1.0
+R|Public Strategies Washington, Inc.|U|Lobbying firm or registrant|||20|d7k.14.0.f
+R|Keller Partners & Company|U|Lobbying firm|||20|d5c.1y.1.0
+R|Blank Rome Government Relations|U|Lobbying firm or registrant|||20|d20.1p.0.3
+R|Carmen Group Incorporated|U|Lobbying firm or registrant|||20|d13.1i.1.4
+R|The Smith-free Group, LLC|U|Lobbying firm|||20|d0w.1d.2.0
+R|Tsg Advocates Dc, LLC|U|Lobbying firm or registrant|||20|cyi.3g.0.1
+R|Jeffrey J. Kimbell & Associates, Inc.|U|Lobbying firm|||20|cvp.31.0.0
+R|Fulcrum Public Affairs LLC|U|Lobbying firm|||20|cte.1q.1.0
+R|Wilmer Cutler Pickering Hale And Dorr LLP|U|Lobbying firm or registrant|||20|ciz.1a.1.l
+R|Federal Street Strategies, LLC|U|Lobbying firm|||20|cia.s.1.0
+R|Rubin, Turnbull & Associates|U|Lobbying firm or registrant|||20|cd7.1p.0.2
+R|The Bernhardt Group LLC|U|Lobbying firm|||20|cbc.1m.0.0
+R|Pace, LLP|U|Lobbying firm|||20|ca3.11.0.0
+R|Mcdermott+ LLC|U|Lobbying firm|||20|c9o.1r.0.0
+R|Marshall & Popp, LLC|U|Lobbying firm|||1z|c4y.14.2.0
+R|Torrey Advisory Group (formerly Michael Torrey Associates, Llc)|U|Lobbying firm|||1z|c3k.y.0.0
+R|Carpi & Clay, Inc|U|Lobbying firm|||1z|c1w.1y.0.0
+R|Red+blue Strategies|U|Lobbying firm|||1z|c1c.q.1.0
+R|A10 Associates, LLC|U|Lobbying firm|||1z|bxr.1v.1.0
+R|Bockorny Group, Inc.|U|Lobbying firm or registrant|||1z|bxg.14.1.1
+R|Pillsbury Winthrop Shaw Pittman LLP|U|Lobbying firm or registrant|||1z|bwc.2k.0.n
+R|The Picard Group, LLC|U|Lobbying firm|||1z|bwc.1e.0.0
+R|Cavarocchi Ruscio Dennis Associates, L.l.c.|U|Lobbying firm|||1z|brc.1l.0.0
+R|Bose Public Affairs Group|U|Lobbying firm|||1z|bqo.2c.0.0
+R|The Majority Group, LLC|U|Lobbying firm or registrant|||1z|bpc.q.1.2
+R|Db3, LLC (fka The Daschle Group)|U|Lobbying firm|||1z|bk4.27.0.0
+R|Polsinelli PC|U|Lobbying firm|||1z|bja.1o.0.0
+R|The Madison Group|U|Lobbying firm or registrant|||1z|bfh.1h.0.7
+R|Dga Group Government Relations LLC|U|Lobbying firm|||1z|bdc.1e.0.0
+R|Kelley Drye & Warren LLP|U|Lobbying firm or registrant|||1z|bbf.1v.0.9
+R|Cogent Strategies LLC|U|Lobbying firm or registrant|||1z|b90.y.0.8
+R|Natural Resource Results LLC|U|Lobbying firm|||1z|b86.1j.0.0
+R|Fti Government Affairs|U|Lobbying firm|||1z|b4u.1m.0.0
+R|Mayer Brown LLP|U|Lobbying firm or registrant|||1z|axw.1x.0.k
+R|Icebreaker Strategies, LLC|U|Lobbying firm|||1z|asm.1h.0.0
+R|W Strategies, LLC|U|Lobbying firm|||1z|aqo.u.0.0
+R|Kadesh & Associates, LLC|U|Lobbying firm|||1z|aod.z.1.0
+R|Owen Evans Ingols|U|Lobbying firm|||1z|ah8.n.0.0
+R|Vantageknight LLC|U|Lobbying firm or registrant|||1z|age.i.0.4
+R|Barnes & Thornburg, LLP|U|Lobbying firm or registrant|||1z|ag4.1y.1.a
+R|Jim Massie & Partners, LLC|U|Lobbying firm|||1z|aeg.x.0.0
+R|Liberty Partners Group, LLC|U|Lobbying firm|||1z|abq.2t.0.0
+R|Roberti Global (f/k/a Roberti White, Llc)|U|Lobbying firm|||1z|a50.u.0.0
+R|Smith Garson|U|Lobbying firm|||1z|a3r.1u.0.0
+R|The Cormac Group, LLC|U|Lobbying firm or registrant|||1z|9xz.1o.1.4
+R|Jones Walker, LLP|U|Lobbying firm or registrant|||1z|9xi.1h.0.3
+R|Ml Strategies, LLC|U|Lobbying firm|||1z|9tm.1i.0.0
+R|Summit Strategies Government Affairs LLC|U|Lobbying firm|||1z|9sx.1t.0.0
+R|Taft Stettinius & Hollister LLP Dba Taft Advisors LLC Fka (taft, Stettinius & Ho|U|Lobbying firm|||1z|9qz.20.0.0
+R|Faegre Drinker Biddle & Reath LLP|U|Lobbying firm|||1y|9pl.1v.0.0
+R|American Israel Public Affairs Committee|U|Lobbying firm|||1y|9ng.1.0.2
+R|Chartwell Strategy Group LLC|U|Lobbying firm or registrant|||1y|9h9.1j.0.8
+R|Aquia Group Inc.|U|Lobbying firm|||1y|9fv.19.1.0
+R|Cfm Strategic Communications (conkling Fiskum & Mccormick)|U|Lobbying firm|||1y|979.1v.0.0
+R|Alignment Government Strategies|U|Lobbying firm or registrant|||1y|956.1e.0.1
+R|Hance Scarborough|U|Lobbying firm|||1y|92o.1h.1.0
+R|Valcour LLC|U|Lobbying firm or registrant|||1y|91k.12.0.5
+R|Manatt, Phelps, And Phillips|U|Lobbying firm or registrant|||1y|91a.23.0.m
+R|Pioneer Public Affairs|U|Lobbying firm|||1y|8zm.14.1.0
+R|Bradley Arant Boult Cummings LLP|U|Lobbying firm|||1y|8zm.12.0.0
+R|Penn Hill Group|U|Lobbying firm|||1y|8y8.1g.0.0
+R|Miller & Chevalier Chartered|U|Lobbying firm or registrant|||1y|8uc.1b.0.p
+R|Alcalde & Fay|U|Lobbying firm or registrant|||1y|8ll.1c.0.i
+R|Mo Strategies, Inc.|U|Lobbying firm or registrant|||1y|8h0.15.0.1
+R|Cr Federal|U|Lobbying firm|||1y|8fp.v.0.0
+R|Platinum Advisors Dc, LLC|U|Lobbying firm|||1y|8de.19.0.0
+R|Phronesisdc, LLC|U|Lobbying firm|||1y|87u.x.0.0
+R|Ridgeline Advocacy Group LLC|U|Lobbying firm or registrant|||1y|7zn.13.1.1
+R|West Front Strategies LLC|U|Lobbying firm or registrant|||1y|7ty.13.0.1
+R|Porter Group, LLC|U|Lobbying firm|||1y|7to.1o.1.0
+R|Buchanan Ingersoll & Rooney PC|U|Lobbying firm or registrant|||1y|7t4.28.0.3
+R|A1.9 Strategies LLC|U|Lobbying firm|||1y|7su.r.0.0
+R|Grayrobinson PA|U|Lobbying firm|||1y|7si.2b.1.0
+R|Splitoak Strategies LLC|U|Lobbying firm|||1y|7rq.i.1.0
+R|Emergent Strategies|U|Lobbying firm|||1y|7qj.o.0.0
+R|Hill East Group, LLC|U|Lobbying firm|||1x|7lw.z.0.0
+R|Marcus G. Faust, PC|U|Lobbying firm or registrant|||1x|7lr.u.0.1
+R|O'keeffe Shahmoradi Strategies, LLC|U|Lobbying firm|||1x|7h1.x.0.0
+R|Washington2 Advocates|U|Lobbying firm|||1x|7gv.p.0.0
+R|Mclarty Inbound LLC|U|Lobbying firm or registrant|||1x|7et.q.0.1
+R|Radius Advocacy, LLC|U|Lobbying firm|||1x|7e4.l.0.0
+R|Blue Ridge Law & Policy, P.c.|U|Lobbying firm|||1x|7dk.r.0.0
+R|Sbl Strategies, LLC|U|Lobbying firm|||1x|7cr.s.0.0
+R|Whitmer & Worrall, LLC|U|Lobbying firm|||1x|77g.13.0.0
+R|Twinlogic Strategies, LLP|U|Lobbying firm or registrant|||1x|76c.o.0.1
+R|Brumidi Group|U|Lobbying firm|||1x|73p.y.1.0
+R|Tiber Creek Health Strategies, Inc.|U|Lobbying firm|||1x|73k.8.0.0
+R|Capitol Hill Policy Group LLC|U|Lobbying firm|||1x|726.n.2.0
+R|Putalastrategies|U|Lobbying firm|||1x|71m.10.0.0
+R|Daly Consulting Group|U|Lobbying firm|||1x|6yu.h.0.0
+R|Hart Health Strategies|U|Lobbying firm|||1x|6yc.w.0.0
+R|The Williams Group|U|Lobbying firm or registrant|||1x|6xv.k.1.3
+R|Tai Ginsberg & Associates, LLC|U|Lobbying firm|||1x|6wc.15.0.0
+R|Sustainable Strategies Dc|U|Lobbying firm|||1x|6v8.19.0.0
+R|Lsn Partners, LLC|U|Lobbying firm|||1x|6ue.1b.0.0
+R|Van Ness Feldman, LLP|U|Lobbying firm or registrant|||1x|6ta.1k.0.9
+R|Tremont Strategies Group LLC|U|Lobbying firm|||1x|6rl.z.0.0
+R|Carbonleaf LLC|U|Lobbying firm|||1x|6qr.3.0.0
+R|The Mckeon Group, Inc.|U|Lobbying firm or registrant|||1x|6qp.16.0.5
+R|The Simmons & Russell Group, LLC|U|Lobbying firm|||1x|6q8.e.0.0
+R|Viking Navigation LLC|U|Lobbying firm|||1x|6p1.e.0.0
+R|Banner Public Affairs, LLC|U|Lobbying firm|||1x|6oz.1a.0.0
+R|Corrigan & Ussery LLC|U|Lobbying firm|||1x|6nz.p.0.0
+R|H.a. Cumber & Company, Inc.|U|Lobbying firm or registrant|||1x|6n6.u.0.1
+R|Mission Strategies LLC (energy)|U|Lobbying firm|||1x|6mm.y.0.0
+R|Moran Global Strategies, Inc.|U|Lobbying firm or registrant|||1x|6lg.v.1.c
+R|Strategic Health Care|U|Lobbying firm|||1x|6jj.1z.0.0
+R|Tiger Hill Partners LLC|U|Lobbying firm or registrant|||1x|6ja.u.1.1
+R|1607 Strategies, LLC|U|Lobbying firm|||1x|6iy.11.1.0
+R|Strategies 360|U|Lobbying firm|||1x|6ig.1p.0.0
+R|Water Strategies, LLC|U|Lobbying firm|||1x|6ef.u.0.0
+R|Spirit Rock Consulting|U|Lobbying firm|||1x|6dd.r.0.0
+R|H&m Strategies LLP|U|Lobbying firm|||1x|6bn.k.0.0
+R|J M Burkman & Associates|U|Lobbying firm or registrant|||1x|6bm.2k.0.4
+R|The Petrizzo Group, Inc.|U|Lobbying firm|||1x|6a9.k.0.0
+R|The Normandy Group, LLC|U|Lobbying firm|||1x|69p.1c.0.0
+R|Corcoran & Associates, Inc. Dba Corcoran Partners|U|Lobbying firm or registrant|||1x|699.1z.0.2
+R|Colton Street Group|U|Lobbying firm|||1w|62c.9.1.0
+R|Rising Tide Associates|U|Lobbying firm|||1w|60e.13.0.0
+R|Federal Health Policy Strategies|U|Lobbying firm|||1w|604.p.0.0
+R|Potomac Partners Dc|U|Lobbying firm or registrant|||1w|5x4.j.0.1
+R|Raffaniello & Associates|U|Lobbying firm|||1w|5wn.j.0.0
+R|Lne Group|U|Lobbying firm|||1w|5wi.29.0.0
+R|Mccarthy Advanced Consulting LLC|U|Lobbying firm|||1w|5w8.i.0.0
+R|Imperium Global Advisors|U|Lobbying firm|||1w|5tx.13.0.0
+R|Sorini Strategic Advisors|U|Lobbying firm|||1w|5rs.1e.0.0
+R|Stanton Park Group|U|Lobbying firm|||1w|5pn.k.0.0
+R|535 Group, LLC|U|Lobbying firm|||1w|5pk.p.0.0
+R|Wheat Shroyer Government Relations LLC|U|Lobbying firm|||1w|5mi.f.0.0
+R|Republic Consulting, LLC|U|Lobbying firm|||1w|5kz.v.0.0
+R|Thompson Coburn LLP|U|Lobbying firm|||1w|5k5.y.0.0
+R|Welsh Rose, LLC|U|Lobbying firm|||1w|5hs.g.0.0
+R|Brody Group L.l.c. Public Affairs|U|Lobbying firm|||1w|5h3.z.0.0
+R|Nexxus Consulting, LLC|U|Lobbying firm|||1w|5gy.z.0.0
+R|Covenant Government Affairs, LLC|U|Lobbying firm|||1w|5g3.1i.0.0
+R|Marla Grossman LLC|U|Lobbying firm|||1w|5eg.4.0.0
+R|Sidley Austin LLP|U|Lobbying firm or registrant|||1w|5e6.17.0.p
+R|Horizons Global Solutions LLC|U|Lobbying firm or registrant|||1w|5df.s.0.1
+R|Bridge Public Affairs, LLC|U|Lobbying firm|||1w|5dc.t.0.0
+R|Stewart Strategies And Solutions, LLC|U|Lobbying firm|||1w|5dc.g.0.0
+R|Crowell & Moring LLP|U|Lobbying firm or registrant|||1w|5d2.z.0.8
+R|Ragnar Group LLC|U|Lobbying firm|||1w|5c8.z.0.0
+R|Kyle House Group|U|Lobbying firm|||1w|5bo.i.0.0
+R|Health Policy Source, Inc.|U|Lobbying firm|||1w|5al.u.0.0
+R|National Group, LLP|U|Lobbying firm|||1w|59l.l.0.0
+R|Milne, Wiener & Shofe Global Strategies (fka M & W Government Affairs, Llc)|U|Lobbying firm|||1w|57x.o.0.0
+R|Tributary LLP|U|Lobbying firm|||1w|56y.1.0.0
+R|Lobbyit.com|U|Lobbying firm|||1w|55c.2z.0.0
+R|Hooper, Lundy & Bookman, P.c.|U|Lobbying firm|||1w|558.m.0.0
+R|Alb Solutions|U|Lobbying firm|||1w|52i.g.0.0
+R|Davidoff Hutcher & Citron, LLP|U|Lobbying firm or registrant|||1w|528.1b.0.1
+R|Lmh Strategic Solutions|U|Lobbying firm|||1w|51y.v.1.0
+R|Rock Creek Counsel|U|Lobbying firm or registrant|||1w|51o.e.0.1
+R|Sl Strategies, LLC|U|Lobbying firm|||1w|510.i.0.0
+R|Stonington Global|U|Lobbying firm|||1w|50u.9.0.0
+R|Mercury Strategies, LLC|U|Lobbying firm|||1w|4z1.j.0.0
+R|Kit Bond Strategies|U|Lobbying firm or registrant|||1w|4y2.s.0.1
+R|Ats Communications, Inc. (dba Silbey Strategies)|U|Lobbying firm|||1w|4wm.r.0.0
+R|Telemedia Policy Corp.|U|Lobbying firm|||1w|4wd.f.0.0
+R|Plurus Strategies, LLC|U|Lobbying firm|||1w|4vu.l.0.0
+R|Hunton Andrews Kurth LLP (formerly Hunton & Williams Llp)|U|Lobbying firm or registrant|||1v|4ug.h.0.4
+R|Desimone Consulting, LLC|U|Lobbying firm|||1v|4ug.11.0.0
+R|Vnf Solutions, LLC|U|Lobbying firm|||1v|4ua.u.0.0
+R|Capitol Hill Partners|U|Lobbying firm|||1v|4tm.v.0.0
+R|Tides Group, LLC|U|Lobbying firm|||1v|4th.f.0.0
+R|Capitol 6 Advisors|U|Lobbying firm|||1v|4sk.t.0.0
+R|Ricchetti Incorporated|U|Lobbying firm|||1v|4re.c.0.0
+R|The Artemis Group, LLC (oklahoma)|U|Lobbying firm|||1v|4qz.z.0.0
+R|Ct Group Fka Ctf Global LLC|U|Lobbying firm|||1v|4q5.i.0.0
+R|Sirona Strategies LLC|U|Lobbying firm|||1v|4pl.c.0.0
+R|Vectis Dc|U|Lobbying firm|||1v|4pg.x.0.0
+R|Allon Advocacy, LLC (d/b/a Allon Advisors)|U|Lobbying firm|||1v|4oq.c.0.0
+R|S2r, LLC|U|Lobbying firm|||1v|4oc.j.0.0
+R|The Raben Group|U|Lobbying firm or registrant|||1v|4o2.1h.0.4
+R|Cj Lake, LLC|U|Lobbying firm|||1v|4mo.j.0.0
+R|Burrell International Group LLC|U|Lobbying firm|||1v|4m4.w.0.0
+R|Lincoln Policy Group|U|Lobbying firm|||1v|4lk.g.0.0
+R|Federal Science Partners LLC|U|Lobbying firm|||1v|4lk.f.0.0
+R|Drake Ventures, LLC|U|Lobbying firm or registrant|||1v|4la.b.0.2
+R|Waxman Strategies|U|Lobbying firm|||1v|4ku.p.0.0
+R|Freemyer & Associates P.c.|U|Lobbying firm|||1v|4kc.m.0.0
+R|Ballard Spahr LLP|U|Lobbying firm|||1v|4jm.f.0.0
+R|Debrunner & Associates|U|Lobbying firm|||1v|4jb.i.0.0
+R|Mg Housing Strategies LLC|U|Lobbying firm|||1v|4j9.k.0.0
+R|Mccaulley&company|U|Lobbying firm|||1v|4is.q.0.0
+R|Maynor & Stiers, LLC|U|Lobbying firm|||1v|4hy.9.0.0
+R|Clark Street Associates|U|Lobbying firm|||1v|4hy.g.0.0
+R|Brian Glackin & Associates LLC|U|Lobbying firm|||1v|4gu.v.0.0
+R|Passage Consulting Group LLC|U|Lobbying firm|||1v|4fu.w.0.0
+R|David Turch & Assoc.|U|Lobbying firm|||1v|4ec.t.0.0
+R|Alpine Advisors|U|Lobbying firm|||1v|4e2.8.0.0
+R|Sconset Strategies, LLC|U|Lobbying firm or registrant|||1v|4cy.b.0.1
+R|Bramer Group LLC|U|Lobbying firm|||1v|4c1.l.0.0
+R|East End Group, LLC|U|Lobbying firm|||1v|4bn.f.0.0
+R|Dutko Worldwide, LLC|U|Lobbying firm or registrant|||1v|4ba.1b.0.i
+R|North South Government Strategies, Fka Jdm Public Strategies, LLC|U|Lobbying firm or registrant|||1v|48x.j.0.2
+R|Congressional Partners|U|Lobbying firm|||1v|488.m.0.0
+R|Sandler, Travis & Rosenberg, P.a.|U|Lobbying firm or registrant|||1v|47e.1j.0.r
+R|Downs Government Affairs|U|Lobbying firm|||1v|470.29.0.0
+R|Corley Consulting, LLC|U|Lobbying firm|||1v|46a.k.0.0
+R|Chamber Hill Strategies|U|Lobbying firm|||1v|460.q.0.0
+R|Mason Street Consulting, LLC|U|Lobbying firm|||1v|460.s.0.0
+R|Dc Legislative And Regulatory Services, Inc.|U|Lobbying firm|||1v|45n.11.0.0
+R|Murray, Montgomery & O'donnell|U|Lobbying firm|||1v|45l.n.0.0
+R|Cardinal Infrastructure LLC|U|Lobbying firm|||1v|44y.v.0.0
+R|Stapleton & Associates, LLC|U|Lobbying firm|||1v|44r.m.0.0
+R|Sc Partners LLC|U|Lobbying firm|||1v|44h.k.0.0
+R|Geoffrey P. Gray|U|Lobbying firm|||1v|44c.h.0.0
+R|Forward Global|U|Lobbying firm or registrant|||1v|438.1a.0.3
+R|Clark Hill Public Strategies LLC|U|Lobbying firm or registrant|||1v|438.s.0.1
+R|Holly Strategies Incorporated|U|Lobbying firm or registrant|||1v|41k.e.0.4
+R|Winston Taylor LLP (formerly Known As Winston & Strawn Llp)|U|Lobbying firm|||1v|40q.6.0.0
+R|Guide Consulting Services, Inc.|U|Lobbying firm|||1v|3zr.n.0.0
+R|The Wessel Group Incorporated|U|Lobbying firm|||1v|3zc.e.0.0
+R|The Joseph Group, LLC|U|Lobbying firm|||1v|3xz.g.0.0
+R|Neale Creek, LLC|U|Lobbying firm or registrant|||1v|3xe.m.0.2
+R|The Kpm Group Dc LLC|U|Lobbying firm|||1v|3x9.o.0.0
+R|Founders Policy Group F/k/a 38 North Solutions, LLC|U|Lobbying firm|||1v|3x9.j.0.0
+R|Capitol Consulting Group LLC (dc)|U|Lobbying firm|||1v|3wu.e.0.0
+R|Onmessage Public Strategies|U|Lobbying firm|||1v|3wk.s.0.0
+R|Rubicon Advisors, LLC|U|Lobbying firm|||1v|3wi.d.0.0
+R|Delta Strategy Group|U|Lobbying firm|||1v|3wf.f.0.0
+R|Bell & Lindsay, Inc.|U|Lobbying firm|||1v|3w0.m.0.0
+R|Collective Strategies & Communications|U|Lobbying firm|||1v|3vl.m.0.0
+R|Combest, Sell & Associates, LLC|U|Lobbying firm|||1v|3vg.e.0.0
+R|Hall, Render, Killian, Heath & Lyman, P.c.|U|Lobbying firm|||1u|3v6.16.0.0
+R|Barker Leavitt, PLLC (ska Mr. James C. Barker)|U|Lobbying firm|||1u|3u3.l.0.0
+R|Revere Federal Strategies|U|Lobbying firm|||1u|3tn.11.0.0
+R|Mr. Robert Talley|U|Lobbying firm|||1u|3so.f.0.0
+R|Off Hill Strategies L.l.c.|U|Lobbying firm or registrant|||1u|3qa.i.0.1
+R|Red Maple Consulting, LLC|U|Lobbying firm|||1u|3q6.k.0.0
+R|Capitol Integration|U|Lobbying firm or registrant|||1u|3pm.n.0.1
+R|Advanced Policy Consulting, LLC|U|Lobbying firm|||1u|3p2.l.0.0
+R|Bc Consulting, LLC|U|Lobbying firm|||1u|3m0.a.0.0
+R|Kasowitz LLP|U|Lobbying firm or registrant|||1u|3ji.j.0.1
+R|Ice Miller Strategies LLC|U|Lobbying firm or registrant|||1u|3ji.k.0.2
+R|The Doerrer Group LLC|U|Lobbying firm|||1u|3ca.g.0.0
+R|Krl International LLC|U|Lobbying firm or registrant|||1u|3bo.8.0.d
+R|Ryan Costello Strategies|U|Lobbying firm|||1u|3b6.a.0.0
+R|Broydrick & Associates|U|Lobbying firm or registrant|||1u|39i.16.0.1
+R|Missy Edwards Strategies, LLC|U|Lobbying firm|||1u|37a.c.1.0
+R|The Ingram Group LLC|U|Lobbying firm or registrant|||1u|34s.h.0.1
+R|The Peterson Group Inc|U|Lobbying firm|||1t|2xh.e.1.0
+R|Goodlatte Group, LLC F.k.a. Robert Goodlatte|U|Lobbying firm|||1t|2us.5.0.0
+R|Robertson, Monagle, & Eastaugh LLC (fka Robertson, Monagle & Eastaugh Pc)|U|Lobbying firm or registrant|||1t|2ti.10.0.2
+R|Javelin Advisors LLC|U|Lobbying firm or registrant|||1t|2p8.a.1.3
+R|Conaway Graves Group, LLC|U|Lobbying firm|||1t|2o4.a.1.0
+R|Skyline Capitol LLC|U|Lobbying firm or registrant|||1t|2ng.p.0.5
+R|Nestpoint Associates LLC|U|Lobbying firm or registrant|||1t|2i0.m.0.2
+R|Telegraph Avenue Advisors|U|Lobbying firm or registrant|||1t|2i0.i.0.1
+R|Schaerr Jaffe LLP|U|Lobbying firm or registrant|||1t|2gm.i.0.1
+R|Lucas | Compton|U|Lobbying firm or registrant|||1t.0.1.1|2gf.h.0.1
+R|Akerman LLP|U|Lobbying firm or registrant|||1s|2d0.f.0.1
+R|Gephardt Group Government Affairs|U|Lobbying firm or registrant|||1s|2cv.h.0.7
+R|Mintz Levin Cohn Ferris Glovsky And Popeo, P.c.|U|Lobbying firm or registrant|||1s|2cj.4.0.2
+R|Ghazal & Associates, LLC|U|Lobbying firm or registrant|||1s|29y.9.0.1
+R|Bryan Cave Leighton Paisner LLP|U|Lobbying firm or registrant|||1s|21t.m.0.e
+R|Munk Policy & Law|U|Lobbying firm or registrant|||1s|212.c.0.3
+R|Keys Group, LLC|U|Lobbying firm or registrant|||1s|210.b.0.1
+R|Kamins Consulting|U|Lobbying firm|||1s|1zj.b.1.0
+R|Gray Global Advisors, LLC|U|Lobbying firm or registrant|||1r|1rm.8.0.7
+R|Grv Strategies LLC|U|Lobbying firm or registrant|||1r|1r2.5.0.2
+R|Apco Worldwide LLC|U|Lobbying firm or registrant|||1r|1q8.i.0.25
+R|Hbw Resources|U|Lobbying firm or registrant|||1r|1pc.b.0.3
+R|Ben Barnes Group LP|U|Lobbying firm or registrant|||1r|1m4.d.0.4
+R|Harper & Bailey Governmental Solutions LLC|U|Lobbying firm or registrant|||1q|1je.f.0.1
+R|The Gallagher Group, LLC|U|Lobbying firm or registrant|||1q|1hk.6.0.6
+R|Yorktown Solutions|U|Lobbying firm or registrant|||1q|1bs.3.0.j
+R|Bridgeway Advocacy|U|Lobbying firm or registrant|||1p|17c.7.1.3
+R|And Partners LLC|U|Lobbying firm or registrant|||1p|172.5.0.1
+R|Hecht Latham Spencer & Associates, Inc., Formerly Known As Hecht Spencer & Assoc|U|Lobbying firm or registrant|||1p|15e.5.0.1
+R|Washington Global Advisors LLC|U|Lobbying firm or registrant|||1p|13u.4.0.2
+R|Dinino Associates, LLC|U|Lobbying firm or registrant|||1p|131.5.0.4
+R|Parry, Romani, Deconcini & Symms|U|Lobbying firm or registrant|||1p|12m.7.0.5
+R|James P. Keese|U|Lobbying firm or registrant|||1o|vf.4.0.1
+R|Patino Brewster & Partners, LLC|U|Lobbying firm or registrant|||1o|v3.2.0.2
+R|Mww Group|U|Lobbying firm or registrant|||1o|tg.7.0.a
+R|Burke Consulting LLC|U|Lobbying firm or registrant|||1o|t6.3.0.1
+R|Bachner Group|U|Lobbying firm or registrant|||1o|sm.3.0.1
+R|Eversheds Sutherland (us) LLP|U|Lobbying firm or registrant|||1o|sm.4.0.2
+R|Gibson, Dunn & Crutcher LLP|U|Lobbying firm or registrant|||1o|s8.b.0.9
+R|Ziebart Consulting, LLC|U|Lobbying firm|||1n|p0.1.1.0
+R|David A. Bradley|U|Lobbying firm|||1n|o9.1.1.0
+R|Liberty Government Affairs|U|Lobbying firm or registrant|||1n|nf.5.0.1
+R|Crowell Global Advisors|U|Lobbying firm or registrant|||1m|lo.7.0.x
+R|Cameron Krier Massey, Inc. Dba Scout Gr|U|Lobbying firm|||1m|l9.2.0.0
+R|The Color Nine Group, LLC|U|Lobbying firm or registrant|||1m|kk.c.0.1
+R|Conlon Public Strategies|U|Lobbying firm|||1m|k0.8.1.0
+R|Blue Star Strategies LLC|U|Lobbying firm or registrant|||1m|ie.a.0.6
+R|Cravath, Swaine & Moore LLP|U|Lobbying firm or registrant|||1m|ic.1.0.2
+R|Rosemont Associates, LLC|U|Lobbying firm or registrant|||1l|h0.3.0.2
+R|The Policy Group|U|Lobbying firm|||1l|go.3.0.0
+R|Shw Partners LLC|U|Lobbying firm or registrant|||1l|g5.4.0.1
+R|Hyperfocal Communications, LLC|U|Lobbying firm or registrant|||1l|fk.2.0.3
+R|Seiden Law LLP|U|Lobbying firm or registrant|||1k|dw.3.0.2
+R|Thirdcircle, Inc.|U|Lobbying firm or registrant|||1k|dw.1.0.3
+R|Crestview Strategy Us LLC|U|Lobbying firm or registrant|||1k|dw.4.0.2
+R|Morrison & Foerster, LLP|U|Lobbying firm or registrant|||1k|dc.1.0.2
+R|Nexusone Consulting|U|Lobbying firm or registrant|||1k|d7.6.0.1
+R|Von Batten-montague-york|U|Lobbying firm or registrant|||1k|b4.5.0.9
+R|Ott Bielitzki & O'neill PLLC|U|Lobbying firm or registrant|||1j|a5.6.0.2
+R|Thomas Capitol Partners Inc.|U|Lobbying firm or registrant|||1j|a0.1.0.2
+R|Rb Crowe LLC Formerly Known As Robert Crowe|U|Lobbying firm or registrant|||1j|a0.1.0.1
+R|Conscience Point Consulting, Inc.|U|Lobbying firm or registrant|||1j|99.4.0.1
+R|Rrb Strategies LLC|U|Lobbying firm or registrant|||1j|96.2.0.1
+R|Rob Wallace Group, LLC|U|Lobbying firm|||1i|8r.1.1.0
+R|Husch Blackwell, LLP|U|Lobbying firm or registrant|||1i|8c.d.0.9
+R|Gilliland & Mckinney International Counsellors (d/b/a Gmi Counsel)|U|Lobbying firm or registrant|||1i|82.6.0.1
+R|Tusk Strategies, LLC|U|Lobbying firm or registrant|||1i|7u.7.0.4
+R|Greentech Minerals Holdings LLC (fka Greenmet Consulting)|U|Lobbying firm or registrant|||1i|7n.5.0.1
+R|The Advocacy Group|U|Lobbying firm or registrant|||1h|6o.1.0.1
+R|Paul Hastings LLP|U|Lobbying firm or registrant|||1g|5a.g.0.9
+R|The Policy Agency, LLC, Formerly Anne Smith|U|Lobbying firm or registrant|||1g|4q.2.0.1
+R|Tom Luce Consulting|U|Lobbying firm|||1f|46.1.1.0
+R|Patriot Strategies, LLC|U|Lobbying firm or registrant|||1f|42.7.0.2
+R|Western Hemisphere Strategies, LLC|U|Lobbying firm or registrant|||1f|3x.2.0.3
+R|Freeman Mathis Decisions|U|Lobbying firm or registrant|||1e|3h.3.0.1
+R|Modern Cartographers LLC|U|Lobbying firm|||1e|3d.2.0.0
+R|Sovereign Global Solutions, LLC|U|Lobbying firm or registrant|||1e|36.1.0.1
+R|Berliner Corcoran & Rowe|U|Lobbying firm or registrant|||1d|2i.1.0.c
+R|Washington & Madison, LLC|U|Lobbying firm or registrant|||1c|26.3.0.5
+R|Asg Corp.|U|Lobbying firm or registrant|||1c|1y.2.0.2
+R|Lighthouse Strategies LLC|U|Lobbying firm or registrant|||1c|1y.2.0.1
+R|Sweeney & Associates LLC LLC|U|Lobbying firm or registrant|||1c|1y.1.0.1
+R|Adomi Advisory Group PLLC|U|Lobbying firm or registrant|||1c|1t.2.0.1
+R|Fragomen, Del Rey, Bernsen, & Loewy LLP|U|Lobbying firm or registrant|||1a|1e.4.0.1
+R|Cleary Gottlieb Steen & Hamilton LLP|U|Lobbying firm or registrant|||1a|1e.2.0.y
+R|Ao Development Company LLC|U|Lobbying firm or registrant|||1a|1b.1.0.1
+R|Ambessa Solutions LLC|U|Lobbying firm or registrant|||19|12.2.0.1
+R|Skookum Educational Programs (fka Tessera)|U|Lobbying firm|||18|v.1.0.0
+R|Access Partnership Corp|U|Lobbying firm or registrant|||18|u.1.0.3
+R|Allied For Progress|U|Lobbying firm|||18|u.3.0.0
+R|Quinn Emanuel Urquhart & Sullivan, LLP|U|Lobbying firm or registrant|||18|u.2.0.4
+R|Impact Management Group|U|Lobbying firm or registrant|||17|p.3.0.2
+R|Ambrose Partners|U|Lobbying firm or registrant|||14|b.1.0.1
+R|Woolf Strategic Solutions Group|U|Lobbying firm|||11|5.4.0.0
+R|Sic Group Usa LLC|U|Lobbying firm or registrant|||0|0.2.0.1
+R|Ambassador Hugo Llorens And Global Partners LLC|U|Lobbying firm or registrant|||0|0.1.0.1
+R|The Strategy Group, Inc.|U|Lobbying firm|||0|0.1.0.0
+R|Association Of Assistive Technology Act Program|U|Lobbying firm|||0|0.1.0.0
+R|Center For African Progress, Inc|U|Lobbying firm|||0|0.1.0.0
+R|Manatos & Manatos|U|Lobbying firm or registrant|||0|0.e.0.9
+R|Georgetown University|U|Lobbying firm|||0|0.1.1.0
+R|Ohio Chamber Of Commerce|U|Lobbying firm|||0|0.1.1.0
+R|Veterans And Military Families For Progress|U|Lobbying firm|||0|0.1.0.0
+R|Harencak Consulting|U|Lobbying firm|||0|0.1.1.0
+R|The Estopinan Group, LLC|U|Lobbying firm or registrant|||0|0.1.0.1
+R|Professional Photographers Of America / Alliance Of Visual Artists|U|Lobbying firm|||0|0.1.0.0
+L|Brian Ballard|R|Ballard Partners|jf|bx|27|0.0.0.0.0.1rak
+L|Sylvester Lukis|R|Ballard Partners|lc|5z|21|0.0.0.0.0.hba
+L|Charles Mcdowell|R|Checkmate Government Relations|mz|d4|20|0.0.0.0.0.emc
+L|Daniel Mcfaul|R|Ballard Partners|is|4w|20|0.0.0.0.0.elw
+L|Bryan Lanza|R|Mercury Public Affairs, LLC|p8|8r|20|0.0.0.0.0.drv
+L|Jessica Mandel|R|Miller Strategies, LLC|k1|fd|1z|0.0.0.0.0.c0e
+L|Mathew Lapinski|R|Crossroads Strategies, LLC|j1|43|1z|0.0.0.0.0.b1b
+L|Darren Willcox|R|W Strategies, LLC|pq|c3|1z|0.0.0.0.0.ams
+L|Jeffery Green|R|J.a. Green And Company|it|9p|1y|0.0.0.0.0.9fd
+L|Hamilton Bloom|R|Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)|oj|a2|1y|0.0.0.0.0.9b8
+L|Hunter Morgen|R|Ballard Partners|kt|dz|1y|0.0.0.0.0.90a
+L|Jessica Tocco|R|A10 Associates, LLC|lr|3y|1y|0.0.0.0.0.8ww
+L|Bryan Cunningham|R|Polaris Government Relations, LLC|ol|cy|1y|0.0.0.0.0.8ss
+L|Ashley Gunn|R|Miller Strategies, LLC|ix|e3|1y|0.0.0.0.0.8qy
+L|Bill Viney|R|Bgr Government Affairs|mc|3m|1y|0.0.0.0.0.8oo
+L|Geoff Verhoff|R|Akin Gump Strauss Hauer & Feld|l9|cg|1y|0.0.0.0.0.8b2
+L|Ryan Thompson|R|Akin Gump Strauss Hauer & Feld|ja|8s|1y|0.0.0.0.0.851
+L|Jeff Mcmillen|R|Akin Gump Strauss Hauer & Feld|mi|7t|1y|0.0.0.0.0.7ys
+L|George Caram|R|Miller Strategies, LLC|l0|cz|1x|0.0.0.0.0.7dx
+L|Daniel Gans|R|Polaris Government Relations, LLC|je|6u|1x|0.0.0.0.0.7cz
+L|Jonathan Slemrod|R|Harbinger Strategies, LLC|o2|c6|1x|0.0.0.0.0.7av
+L|Alexander Angelson|R|Michael Best Strategies LLC|ib|ch|1x|0.0.0.0.0.70a
+L|Robert Wood|R|Bgr Government Affairs|ly|4j|1x|0.0.0.0.0.6xk
+L|Stephen Ruppel|R|Miller Strategies, LLC|lo|g1|1x|0.0.0.0.0.6xd
+L|Zachary Price|R|The Washington Tax & Public Policy Group|gs|7t|1x|0.0.0.0.0.6x2
+L|John Mcmanus|R|The Mcmanus Group|na|aw|1x|0.0.0.0.0.6wm
+L|Adam Nordstrom|R|Viking Navigation LLC|im|b4|1x|0.0.0.0.0.6uv
+L|Gregory Nickerson|R|The Washington Tax & Public Policy Group|kc|6o|1x|0.0.0.0.0.6p0
+L|Susan Hirschmann|R|Williams And Jensen, PLLC|ni|bh|1x|0.0.0.0.0.6nn
+L|Benjamin Howard|R|The Duberstein Group Inc.|i6|at|1x|0.0.0.0.0.6ma
+L|Steven Pfrang|R|Bgr Government Affairs|mz|5p|1x|0.0.0.0.0.6ec
+L|Anthony Lazarski|R|Cornerstone Government Affairs, Inc.|lr|ez|1x|0.0.0.0.0.6bl
+L|James Grimm|R|Miller Strategies, LLC|ht|65|1x|0.0.0.0.0.66x
+L|Carl Kime|R|Innovative Federal Strategies, LLC|||1x|0.0.0.0.0.655
+L|Jennifer Young|R|Tarplin, Downs & Young, LLC|||1w|0.0.0.0.0.63e
+L|Letitia White|R|Innovative Federal Strategies, LLC|||1w|0.0.0.0.0.635
+L|Monica Popp|R|Marshall & Popp, LLC|pn|97|1w|0.0.0.0.0.60y
+L|Alejandro Garcia|R|Continental Strategy, LLC|||1w|0.0.0.0.0.5yx
+L|Randall Russell|R|The Russell Group, Inc.|||1w|0.0.0.0.0.5yr
+L|Robert Hobart|R|Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)|||1w|0.0.0.0.0.5vt
+L|Husein Cumber|R|H.a. Cumber & Company, Inc.|im|8c|1w|0.0.0.0.0.5v9
+L|John Scofield|R|S-3 Group|||1w|0.0.0.0.0.5u7
+L|David Schiappa|R|The Duberstein Group Inc.|||1w|0.0.0.0.0.5tw
+L|Justin Daly|R|Daly Consulting Group|l4|70|1w|0.0.0.0.0.5oq
+L|Justin Sayfie|R|Ballard Partners|mo|c4|1w|0.0.0.0.0.5oi
+L|Robert Chamberlin|R|Elevate Government Affairs, LLC|||1w|0.0.0.0.0.5mk
+L|Joseph Fawkner|R|Akin Gump Strauss Hauer & Feld|||1w|0.0.0.0.0.5i4
+L|Daniel Todd|R|Todd Strategy Group|||1w|0.0.0.0.0.5fl
+L|Aaron Cutler|R|Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp)|||1w|0.0.0.0.0.5f1
+L|David Schnittger|R|Squire Patton Boggs|||1w|0.0.0.0.0.5dt
+L|Chris Brown|R|Mindset Advocacy, LLC|||1w|0.0.0.0.0.5dn
+L|Michael Brody|R|Brody Group L.l.c. Public Affairs|ig|9e|1w|0.0.0.0.0.5ci
+L|Jon Gans|R|Polaris Government Relations, LLC|||1w|0.0.0.0.0.5bg
+L|Muhammad Rahim|R|Checkmate Government Relations|||1w|0.0.0.0.0.5bc
+L|Charlie Schreiber|R|Mindset Advocacy, LLC|||1w|0.0.0.0.0.59c
+L|Robb Walton|R|Bgr Government Affairs|||1w|0.0.0.0.0.57p
+L|Alexander Vogel|R|The Vogel Group|||1w|0.0.0.0.0.57g
+L|Michael Higdon|R|A1.9 Strategies LLC|kr|ce|1w|0.0.0.0.0.57b
+L|Lawrence Spivey|R|Alpine Group Partners, Llc.|||1w|0.0.0.0.0.55d
+L|Manus Cooney|R|Acg Advocacy|||1w|0.0.0.0.0.52s
+L|Mike Ahern|R|Sternhell Group|ki|eg|1w|0.0.0.0.0.520
+L|Stacy Mcbride|R|Hb Strategies|||1w|0.0.0.0.0.51y
+L|James Richards|R|Cornerstone Government Affairs, Inc.|||1w|0.0.0.0.0.50x
+L|Pete Landrum|R|Bgr Government Affairs|||1w|0.0.0.0.0.500
+L|Dan Greenwood|R|Bgr Government Affairs|||1w|0.0.0.0.0.4yk
+L|Bruce Mehlman|R|Mehlman Consulting, Inc.|||1w|0.0.0.0.0.4yh
+L|Charles Thomas|R|Thorn Run Partners|||1w|0.0.0.0.0.4xr
+L|Allen Freemyer|R|Freemyer & Associates P.c.|j3|58|1w|0.0.0.0.0.4xo
+L|Christopher Hatcher|R|Williams And Jensen, PLLC|||1w|0.0.0.0.0.4x5
+L|Susan Sweat|R|Cornerstone Government Affairs, Inc.|||1w|0.0.0.0.0.4ws
+L|Cornell Teague|R|Alpine Group Partners, Llc.|||1w|0.0.0.0.0.4wp
+L|Justin Rzepka|R|Bgr Government Affairs|||1w|0.0.0.0.0.4we
+L|Justin Lilley|R|Telemedia Policy Corp.|kg|cu|1w|0.0.0.0.0.4vd
+L|William Lamond|R|Thorn Run Partners|||1v|0.0.0.0.0.4ts
+L|Martin Delgado|R|S-3 Group|||1v|0.0.0.0.0.4ri
+L|Hunter Moorhead|R|Crossroads Strategies, LLC|||1v|0.0.0.0.0.4rh
+L|Evan Knisely|R|Tides Group, LLC|je|7l|1v|0.0.0.0.0.4qz
+L|David Vitter|R|Mercury Public Affairs, LLC|||1v|0.0.0.0.0.4qo
+L|Nicolas Muzin|R|Stonington Global|mt|3a|1v|0.0.0.0.0.4qf
+L|Tyson Redpath|R|The Russell Group, Inc.|||1v|0.0.0.0.0.4pn
+L|Raissa Downs|R|Tarplin, Downs & Young, LLC|||1v|0.0.0.0.0.4oq
+L|Alexandra Campau|R|Cozen O'connor Public Strategies|||1v|0.0.0.0.0.4nq
+L|David Carmen|R|Carmen Group Incorporated|lu|c9|1v|0.0.0.0.0.4n4
+L|Warren Payne|R|Mayer Brown LLP|j1|8c|1v|0.0.0.0.0.4li
+L|Whitaker Askew|R|Avoq, LLC|||1v|0.0.0.0.0.4l3
+L|William Mueller|R|Mindset Advocacy, LLC|||1v|0.0.0.0.0.4ki
+L|Megan Marshall|R|Red+blue Strategies|no|8m|1v|0.0.0.0.0.4j1
+L|John Stone|R|Bgr Government Affairs|||1v|0.0.0.0.0.4gu
+L|Tj Petrizzo|R|The Petrizzo Group, Inc.|hf|b0|1v|0.0.0.0.0.4gk
+L|Brent Brooks|R|Adams And Reese, LLP|ke|51|1v|0.0.0.0.0.4fh
+L|Christian Lee|R|Cornerstone Government Affairs, Inc.|||1v|0.0.0.0.0.4e4
+L|William Blalock|R|Fierce Government Relations|||1v|0.0.0.0.0.4dx
+L|Michael Chappell|R|Fierce Government Relations|||1v|0.0.0.0.0.4cx
+L|Jeffrey Markey|R|Elevate Government Affairs, LLC|||1v|0.0.0.0.0.4cj
+L|Martin Reiser|R|S-3 Group|||1v|0.0.0.0.0.4c7
+L|Katherine Cotton|R|Todd Strategy Group|||1v|0.0.0.0.0.4bz
+L|Greta Joynes|R|Brownstein Hyatt Farber Schreck, LLP|||1v|0.0.0.0.0.49u
+L|Nicholas Uehlecke|R|Todd Strategy Group|||1v|0.0.0.0.0.485
+L|Jeff Miller|R|Ballard Partners|jx|ge|1v|0.0.0.0.0.484
+L|Thomas Shipman|R|Cornerstone Government Affairs, Inc.|||1v|0.0.0.0.0.47y
+L|Loren Monroe|R|Bgr Government Affairs|||1v|0.0.0.0.0.476
+L|Lucas Wallwork|R|Miller Strategies, LLC|||1v|0.0.0.0.0.46m
+L|Andrew Harker|R|The Russell Group, Inc.|||1v|0.0.0.0.0.46a
+L|Jacob Triolo|R|Capitol Tax Partners, LLP|||1v|0.0.0.0.0.461
+L|Jared Sawyer|R|Rich Feuer Anderson|||1v|0.0.0.0.0.45v
+L|Daniel Murphy|R|Bgr Government Affairs|||1v|0.0.0.0.0.45u
+L|William Smith|R|Cornerstone Government Affairs, Inc.|||1v|0.0.0.0.0.45n
+L|Sage Eastman|R|Mehlman Consulting, Inc.|||1v|0.0.0.0.0.454
+L|Christopher Goode|R|The Roosevelt Group|||1v|0.0.0.0.0.44g
+L|David Urban|R|Bgr Government Affairs|||1v|0.0.0.0.0.44c
+L|Geoffrey Gray|R|Geoffrey P. Gray|gz|ag|1v|0.0.0.0.0.44c
+L|John Dearborn|R|Cassidy & Associates, Inc.|||1v|0.0.0.0.0.43w
+L|Jason Thielman|R|S2r, LLC|o2|4w|1v|0.0.0.0.0.43s
+L|Thomas Keller|R|Keller Partners & Company|la|gl|1v|0.0.0.0.0.43b
+L|Barry Rhoads|R|Cassidy & Associates, Inc.|||1v|0.0.0.0.0.42z
+L|Patrick Kilcur|R|Ballard Partners|md|5t|1v|0.0.0.0.0.42v
+L|R Johnsen|R|Jones Walker, LLP|kt|f1|1v|0.0.0.0.0.42u
+L|Brent Merchant|R|Merchant Mcintyre & Associates, LLC|||1v|0.0.0.0.0.42o
+L|Leah Dempsey|R|Brownstein Hyatt Farber Schreck, LLP|||1v|0.0.0.0.0.42e
+L|Thomas Stapleton|R|Stapleton & Associates, LLC|j1|c4|1v|0.0.0.0.0.429
+L|Josh Holly|R|Holly Strategies Incorporated|lj|5h|1v|0.0.0.0.0.3zr
+L|Peter Freeman|R|Fs Vector LLC|n2|do|1v|0.0.0.0.0.3zj
+L|Andrew Forbes|R|Cassidy & Associates, Inc.|||1v|0.0.0.0.0.3z9
+L|Steven Irizarry|R|Roberti Global (f/k/a Roberti White, Llc)|kf|2x|1v|0.0.0.0.0.3yv
+L|Greg Lankler|R|Thorn Run Partners|||1v|0.0.0.0.0.3yn
+L|Eric Bergren|R|Todd Strategy Group|||1v|0.0.0.0.0.3y5
+L|Ryan Bernstein|R|Mcguirewoods Consulting (a Subsidiary Of Mcguirewoods Llp)|pu|bn|1v|0.0.0.0.0.3xw
+L|Carolyn Coda|R|Invariant LLC|||1v|0.0.0.0.0.3xq
+L|Lester Munson|R|Bgr Government Affairs|||1v|0.0.0.0.0.3xf
+L|David Stewart|R|Squire Patton Boggs|||1v|0.0.0.0.0.3xd
+L|David Wilkins|R|Nelson Mullins Riley & Scarborough|iv|6u|1v|0.0.0.0.0.3wt
+L|Geoffrey Burr|R|Brownstein Hyatt Farber Schreck, LLP|||1v|0.0.0.0.0.3w5
+L|Wesley Welch|R|Forbes-tate|||1v|0.0.0.0.0.3vv
+L|David Lesstrang|R|Squire Patton Boggs|||1v|0.0.0.0.0.3vl
+L|Martin Obst|R|Mo Strategies, Inc.|j3|3h|1v|0.0.0.0.0.3vk
+L|Frederick Vaughan|R|Checkmate Government Relations|||1v|0.0.0.0.0.3vk
+L|Chris Fish|R|Thorn Run Partners|||1v|0.0.0.0.0.3vb
+L|Stephen Replogle|R|Capitol Consulting Group LLC (dc)|m3|d8|1u|0.0.0.0.0.3v6
+L|Christopher Hodgson|R|Cornerstone Government Affairs, Inc.|||1u|0.0.0.0.0.3tp
+L|Oswaldo Palomo|R|Chartwell Strategy Group LLC|||1u|0.0.0.0.0.3tm
+L|Robert Talley|R|Mr. Robert Talley|||1u|0.0.0.0.0.3ti
+L|Andrew King|R|Neale Creek, LLC|||1u|0.0.0.0.0.3sy
+L|James Paluskiewicz|R|Alston & Bird LLP|||1u|0.0.0.0.0.3sl
+L|Donald Kent|R|The Nickles Group, LLC|||1u|0.0.0.0.0.3sf
+L|Robert Lehman|R|Wilmer Cutler Pickering Hale And Dorr LLP|||1u|0.0.0.0.0.3s4
+L|Wally Burnett|R|Crossroads Strategies, LLC|||1u|0.0.0.0.0.3rs
+L|Brent Del Monte|R|Bgr Government Affairs|||1u|0.0.0.0.0.3r6
+L|Matthew Hoekstra|R|Williams And Jensen, PLLC|||1u|0.0.0.0.0.3qr
+L|Adam Buckalew|R|Alb Solutions|||1u|0.0.0.0.0.3qq
+L|Pete Kirkham|R|Red Maple Consulting, LLC|||1u|0.0.0.0.0.3qb
+L|Jeff Choudhry|R|The Nickles Group, LLC|||1u|0.0.0.0.0.3py
+L|Ja'ron Smith|R|Cgcn Group, LLC|||1u|0.0.0.0.0.3pm
+L|Todd Weiss|R|Crossroads Strategies, LLC|||1u|0.0.0.0.0.3pe
+L|Jordan Bernstein|R|Cassidy & Associates, Inc.|||1u|0.0.0.0.0.3p7
+L|Paul Sass|R|Cassidy & Associates, Inc.|||1u|0.0.0.0.0.3p0
+L|David Bockorny|R|Bockorny Group, Inc.|||1u|0.0.0.0.0.3ou
+L|William Davis|R|Capitol Tax Partners, LLP|||1u|0.0.0.0.0.3of
+L|Omar Franco|R|Becker & Poliakoff, P.a.|||1u|0.0.0.0.0.3nw
+L|Jennifer Lukawski|R|Bgr Government Affairs|||1u|0.0.0.0.0.3nu
+L|Michael Friedberg|R|Holland & Knight LLP|||1u|0.0.0.0.0.3n8
+L|David Planning|R|Cornerstone Government Affairs, Inc.|||1u|0.0.0.0.0.3my
+L|Matthew Mcginley|R|Advanced Policy Consulting, LLC|||1u|0.0.0.0.0.3mk
+L|Bryce Harlow|R|Avoq, LLC|||1u|0.0.0.0.0.3mh
+L|Dimitrios Karakitsos|R|Holland & Knight LLP|||1u|0.0.0.0.0.3md
+L|Daryl Owen|R|Owen Evans Ingols|||1u|0.0.0.0.0.3ma
+L|Britton Clarke|R|Bc Consulting, LLC|||1u|0.0.0.0.0.3lq
+L|Christopher Corley|R|Corley Consulting, LLC|||1u|0.0.0.0.0.3lq
+L|Walker Roberts|R|Bgr Government Affairs|||1u|0.0.0.0.0.3lp
+L|Patrick Ames|R|Bgr Government Affairs|||1u|0.0.0.0.0.3ld
+L|Charles Sydnor|R|Cassidy & Associates, Inc.|||1u|0.0.0.0.0.3l2
+L|Caitlin Koury|R|Checkmate Government Relations|||1u|0.0.0.0.0.3kk
+L|Michael Bell|R|Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp)|||1u|0.0.0.0.0.3jx
+L|Charles Brittingham|R|Cassidy & Associates, Inc.|||1u|0.0.0.0.0.3ja
+L|Stephen Cote|R|Mehlman Consulting, Inc.|||1u|0.0.0.0.0.3il
+L|Katie Schoettler|R|Foley & Lardner LLP|||1u|0.0.0.0.0.3il
+L|Mitch Butler|R|Natural Resource Results LLC|||1u|0.0.0.0.0.3if
+L|Shawn Smeallie|R|Acg Advocacy|||1u|0.0.0.0.0.3hw
+L|Susan Zook|R|Mason Street Consulting, LLC|||1u|0.0.0.0.0.3hu
+L|Scott Wagner|R|Ballard Partners|ix|at|1u|0.0.0.0.0.3hs
+L|John Barsa|R|Continental Strategy, LLC|||1u|0.0.0.0.0.3hh
+L|Greg Walden|R|Alpine Advisors|||1u|0.0.0.0.0.3hh
+L|Thomas Hawks|R|Monument Advocacy|||1u|0.0.0.0.0.3ha
+L|Micah Ketchel|R|Ballard Partners|ow|ac|1u|0.0.0.0.0.3h8
+L|Harry Glenn|R|Van Scoyoc Associates|||1u|0.0.0.0.0.3h7
+L|Rachel Jones Hensler|R|The Nickles Group, LLC|||1u|0.0.0.0.0.3h4
+L|Christopher Minakowski|R|J.a. Green And Company|||1u|0.0.0.0.0.3gy
+L|William Piper|R|Fierce Government Relations|||1u|0.0.0.0.0.3gh
+L|Andrew Palmer|R|Rich Feuer Anderson|||1u|0.0.0.0.0.3g5
+L|Christopher Javens|R|Capitol Tax Partners, LLP|||1u|0.0.0.0.0.3ew
+L|Martha Roby|R|Bradley Arant Boult Cummings LLP|||1u|0.0.0.0.0.3ev
+L|Elise Finley Pickering|R|Mehlman Consulting, Inc.|||1u|0.0.0.0.0.3er
+L|Preston Hill|R|Michael Best Strategies LLC|||1u|0.0.0.0.0.3ec
+L|David Stewart|R|Bradley Arant Boult Cummings LLP|||1u|0.0.0.0.0.3eb
+L|Patrick Large|R|American Defense International|||1u|0.0.0.0.0.3e4
+L|Louie Perry|R|Cornerstone Government Affairs, Inc.|||1u|0.0.0.0.0.3cv
+L|Alison Graab|R|Alpine Group Partners, Llc.|||1u|0.0.0.0.0.3cg
+L|Harriet Melvin|R|Thorn Run Partners|||1u|0.0.0.0.0.3cg
+L|Joseph Corrigan|R|Corrigan & Ussery LLC|||1u|0.0.0.0.0.3cb
+L|Matthew Mowers|R|Valcour LLC|||1u|0.0.0.0.0.3bc
+L|Bruce Evans|R|Owen Evans Ingols|||1u|0.0.0.0.0.3bb
+L|John Kingston|R|Squire Patton Boggs|||1u|0.0.0.0.0.3as
+L|Michael Haywood|R|Alpine Group Partners, Llc.|||1u|0.0.0.0.0.3ai
+L|Haley Barbour|R|Bgr Government Affairs|||1u|0.0.0.0.0.39n
+L|Chris Jones|R|Baker & Hostetler LLP|||1u|0.0.0.0.0.39m
+L|Eugene Moran|R|Capitol Integration|||1u|0.0.0.0.0.398
+L|Paul Doerrer|R|The Doerrer Group LLC|||1u|0.0.0.0.0.398
+L|Catherine Finley|R|Thorn Run Partners|||1u|0.0.0.0.0.38t
+L|Emily Felder|R|Brownstein Hyatt Farber Schreck, LLP|||1u|0.0.0.0.0.38g
+L|Steven Kupka|R|King & Spalding LLP|||1u|0.0.0.0.0.38b
+L|Ryan Costello|R|Ryan Costello Strategies|||1u|0.0.0.0.0.384
+L|Eric Snelgrove|R|Revere Federal Strategies|||1u|0.0.0.0.0.37p
+L|Conrad Lass|R|Ogr|||1u|0.0.0.0.0.37p
+L|Paul Calkins|R|Continental Strategy, LLC|||1u|0.0.0.0.0.37i
+L|Lucas Holland|R|The Nickles Group, LLC|||1u|0.0.0.0.0.36y
+L|Brett Baker|R|The Nickles Group, LLC|||1u|0.0.0.0.0.36m
+L|Adam Ingols|R|Owen Evans Ingols|||1u|0.0.0.0.0.36l
+L|Casey Higgins|R|Akin Gump Strauss Hauer & Feld|||1u|0.0.0.0.0.36h
+L|Alberto Martinez|R|Continental Strategy, LLC|||1u|0.0.0.0.0.36c
+L|Alex Delpizzo|R|Thorn Run Partners|||1u|0.0.0.0.0.367
+L|Drew Cantor|R|Tiber Creek Group|||1u|0.0.0.0.0.366
+L|Jennifer Forrest|R|Alpine Group Partners, Llc.|||1u|0.0.0.0.0.365
+L|Alexis Oberg|R|Atlas Crossing LLC|||1u|0.0.0.0.0.363
+L|Christopher Eddowes|R|Atlas Crossing LLC|||1u|0.0.0.0.0.363
+L|Brendan Kretzschmar|R|C2 Strategies|||1u|0.0.0.0.0.35i
+L|Ana Cruz|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Stephanie Zauder|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Gerald John O'hanlon|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Stephen Passacantilli|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Jordan Elsbury|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Matthew Bryza|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Adam Goodman|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Joe Buscaino|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Leonard Curry|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Dane Eagle|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Jenny Busby|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Michael Larosa|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Stephen Klopp|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Adrian Lukis|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Jasmine Zaki|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Mat Forrest|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Alison Anway|U|Ballard Partners|||3|0.0.0.0.0.0
+L|William Russell|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Abby Vail|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Bridget Nocco|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Brad Burleson|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Monica Rodriguez|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Thomas Boodry|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Aaron Sampson|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Lobbyist 151456|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Michael Rubino|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Grace Newcombe Colvin|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Tucker Knott|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Richard Haselwood|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Amaryllis Fox Kennedy|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Jimmy Sapp|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Robert Wexler|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Pamela Bondi|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Jan Gorrie|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Jose Diaz|U|Ballard Partners|||3|0.0.0.0.0.0
+L|Eugene O'flaherty|U|Ballard Partners|||3|0.0.0.0.0.0
+K|Tiktok Inc.|U|Client||||0
+K|Truckers Integral To Our Economy Inc (tie)|U|Client||||0
+K|Alabama-coushatta Tribe Of Texas|U|Client||||0
+K|United States Steel Corporation|U|Client||||0
+K|Korea Zinc Company, Ltd.|U|Client||||0
+K|Chris Kise & Associates, P.a. On Behalf Of Bancredito Holding Corporation|U|Client||||0
+K|Gunvor Usa, LLC|U|Client||||0
+K|Tiger Biosciences|U|Client||||0
+K|Chris Kise & Associates, P.a. On Behalf Of Roger Ver|U|Client||||0
+K|Rai Services Company (fka- Raisc)|U|Client||||0
+K|U.s Sugar Corporation|U|Client||||0
+K|The Mcentee Group, LLC|U|Client||||0
+K|Safe Port Terminals, LLC|U|Client||||0
+K|Balkan Energy Dmcc|U|Client||||0
+K|Biostar Medical LLC|U|Client||||0
+K|Revelle Aesthetics, Inc.|U|Client||||0
+K|Neoprime Capital Partners|U|Client||||0
+K|Southern Glazer's Wine And Spirits, LLC|U|Client||||0
+K|Akin Gump Strauss Hauer & Field LLP On Behalf Of Tp-link Systems, Inc.|U|Client||||0
+K|Renewable Energy Aggregators, Inc.|U|Client||||0
+K|Standard Industries|U|Client||||0
+K|United Healthcare Services, Inc.|U|Client||||0
+K|Ril Usa|U|Client||||0
+K|Totalenergies Ep Mozambique Area 1|U|Client||||0
+K|Blue Cross Blue Shield Association|U|Client||||0
+K|Neurocrine Biosciences, Inc.|U|Client||||0
+K|Sarepta Therapeutics|U|Client||||0
+K|Healthcare Distribution Alliance (healthcare Distribution Managment Assn.)|U|Client||||0
+K|Alzheimer's Association|U|Client||||0
+K|Csx Corporation|U|Client||||0
+K|Hasbro Inc|U|Client||||0
+K|Caterpillar Inc|U|Client||||0
+K|Major League Baseball|U|Client||||0
+K|Duke Energy Business Services LLC|U|Client||||0
+K|Grupo Elektra S.a.b. De C.v.|U|Client||||0
+K|Geo Group|U|Client||||0
+K|Target Hospitality|U|Client||||0
+K|Atlantida Global Services, Inc|U|Client||||0
+K|Iem International Inc.|U|Client||||0
+K|National Public Radio|U|Client||||0
+K|Johnson & Johnson Services, Inc|U|Client||||0
+K|Buildstrong America, Inc.|U|Client||||0
+K|Pala Band Of Mission Indians|U|Client||||0
+K|Reform Government Surveillance|U|Client||||0
+K|Shell Oil Company|U|Client||||0
+K|Panasonic Corporation Of North America|U|Client||||0
+K|Fred Hutchinson Cancer Center (formerly Known As Seattle Cancer Care Alliance)|U|Client||||0
+K|Sites Project Authority|U|Client||||0
+K|Natat (national Assn Of Towns And Townships|U|Client||||0
+K|San Joaquin County Flood Control And Water Conservation District|U|Client||||0
+K|Southern California Public Power Authority (scppa)|U|Client||||0
+K|Apple|U|Client||||0
+K|Large Public Power Council|U|Client||||0
+K|American Investment Council|U|Client||||0
+K|Amazon.com|U|Client||||0
+K|Apollo Global Management|U|Client||||0
+K|Athene Holding|U|Client||||0
+K|Lifepoint Health|U|Client||||0
+K|Tencent America, LLC|U|Client||||0
+K|21st Century Privacy Coalition|U|Client||||0
+K|Community Oncology Alliance|U|Client||||0
+K|Gilead Sciences Inc.|U|Client||||0
+K|National Cable And Telecommunications Association|U|Client||||0
+K|Food And Agriculture Climate Alliance|U|Client||||0
+K|Bayer Corporation|U|Client||||0
+K|Cargill Inc|U|Client||||0
+K|Zoetis|U|Client||||0
+K|Growth Energy|U|Client||||0
+K|Atlantic Coast Conference|U|Client||||0
+K|Boston Dynamics, Inc.|U|Client||||0
+K|Viasat, Inc.|U|Client||||0
+K|Bluehalo Corporation|U|Client||||0
+K|Pindrop Security, Inc.|U|Client||||0
+K|Gotion, Inc.|U|Client||||0
+K|Dr. Kocho Angjushev|U|Client||||0
+K|Camel Energy Inc.|U|Client||||0
+K|Aiteo Group|U|Client||||0
+K|Medical Countermeasures Coalition|U|Client||||0
+K|Pharmaceutical Research And Manufacturers Of America|U|Client||||0
+K|Siemens Medical Solutions Usa, Inc.|U|Client||||0
+K|Kidney Care Partners|U|Client||||0
+K|Large Urology Group Practice Association (lugpa)|U|Client||||0
+K|American Public Transportation Association|U|Client||||0
+K|Computer & Communications Industry Association|U|Client||||0
+K|Federal Bar Association|U|Client||||0
+K|Wild Landscapes, Inc.|U|Client||||0
+K|Children's Healthcare Of Atlanta|U|Client||||0
+K|Oracle Corporation|U|Client||||0
+K|Koch Government Affairs, LLC|U|Client||||0
+K|Management Health Systems, LLC (d/b/a Medpro)|U|Client||||0
+K|Privacy For America|U|Client||||0
+K|Enterprise Holdings, Inc. Dba Enterprise Mobility|U|Client||||0
+K|Autonomous Vehicle Industry Association|U|Client||||0
+K|W. L. Gore & Associates, Inc.|U|Client||||0
+K|Goldman Sachs Group Inc|U|Client||||0
+K|Bloomberg Philanthropies|U|Client||||0
+K|Aca Connects - America's Communication Association|U|Client||||0
+K|Silverlining|U|Client||||0
+K|Tallgrass Energy Partners, LP|U|Client||||0
+K|Vistra Corporate Services Company|U|Client||||0
+K|Palantir Technologies, Inc.|U|Client||||0
+K|Archer Aviation Inc.|U|Client||||0
+K|American Beverage Association|U|Client||||0
+K|Community Foundation Awareness Initiative (informal Coalition)|U|Client||||0
+K|Coalition Of Epscor States|U|Client||||0
+K|Nmdp|U|Client||||0
+K|Lmi Consulting, LLC|U|Client||||0
+K|Ava Labs Inc.|U|Client||||0
+K|Hanwha Q Cells America Inc.|U|Client||||0
+K|Fervo Energy|U|Client||||0
+K|Antora Energy|U|Client||||0
+K|American Council For An Energy-efficient Economy|U|Client||||0
+K|Swift Solar|U|Client||||0
+K|The Battery Advocacy For Technology Transformation (batt) Coalition|U|Client||||0
+K|Fincantieri Marine Group LLC|U|Client||||0
+K|Poplicus Inc. D/b/a Air (formerly D/b/a Govini)|U|Client||||0
+K|The Chemours Company|U|Client||||0
+K|New Balance Athletic Shoe, Inc.|U|Client||||0
+K|Electronic Payments Coalition|U|Client||||0
+K|Transcanada Pipelines Usa LTD|U|Client||||0
+K|Aicpa|U|Client||||0
+K|Mastercard Worldwide|U|Client||||0
+K|Venture Global Lng, Inc.|U|Client||||0
+K|Fenix International, Ltd.|U|Client||||0
+K|Corecivic|U|Client||||0
+K|Li Ning (china) Sports Goods Co., Ltd.|U|Client||||0
+K|Delos Living, LLC|U|Client||||0
+K|At&t Services, Inc.|U|Client||||0
+K|Pmi Us Corporate Services Inc.|U|Client||||0
+K|Asml Us, LLC|U|Client||||0
+K|The Sherwin-williams Company|U|Client||||0
+K|Denka Performance Elastomer LLC|U|Client||||0
+K|Energy Forward|U|Client||||0
+K|Air Liquide Usa LLC|U|Client||||0
+K|Air Conditioning Heating & Refrigeration Institute (fka Air Conditioning And R)|U|Client||||0
+K|Online Lenders Alliance|U|Client||||0
+K|Cigna Corporation|U|Client||||0
+K|1-800 Contacts, Inc.|U|Client||||0
+K|Revenue Based Finance Coalition|U|Client||||0
+K|Qualcomm Incorporated|U|Client||||0
+K|American Health Care Association|U|Client||||0
+K|Verizon Communications Inc|U|Client||||0
+K|New Indy Catawba LLC|U|Client||||0
+K|Select Medical Corporation|U|Client||||0
+K|Options Clearing Corporation (occ)|U|Client||||0
+K|General Atomics|U|Client||||0
+K|Blackstone Administrative Services Partnership L.p.|U|Client||||0
+K|Freedom Mortgage Corporation|U|Client||||0
+K|Ant Group Co., Ltd.|U|Client||||0
+K|Blackrock Funds Services Group LLC (formerly Blackrock Capital Management Inc.)|U|Client||||0
+K|Swift, Inc.|U|Client||||0
+K|Spacex|U|Client||||0
+K|Rtx Corporation (fka Raytheon Technologies Corporation)|U|Client||||0
+K|Mp Materials|U|Client||||0
+K|Consortium Management Group|U|Client||||0
+K|Wacker Polysilicon North America LLC|U|Client||||0
+K|Las Vegas Sands Corporation|U|Client||||0
+K|Council Of Insurance Agents And Brokers|U|Client||||0
+K|Renco Manufacturing|U|Client||||0
+K|Starkist Co|U|Client||||0
+K|City Of Oakland|U|Client||||0
+K|City Of Palo Alto|U|Client||||0
+K|County Of Orange|U|Client||||0
+K|City Of Buena Park|U|Client||||0
+K|Hcbs Advocacy, LLC|U|Client||||0
+K|Kroll Bond Rating Agency, Inc.|U|Client||||0
+K|Municipal Securities Rulemaking Board|U|Client||||0
+K|Shell Usa, Inc.|U|Client||||0
+K|Allstate Insurance Company|U|Client||||0
+K|Central Puget Sound Regional Transit|U|Client||||0
+K|Babcock & Wilcox Enterprises, Inc.|U|Client||||0
+K|Charter Communications Operating, LLC|U|Client||||0
+K|International Warehouse Logistics Association|U|Client||||0
+K|American Society Of Composers, Authors And Publishers (ascap)|U|Client||||0
+K|The Biosimilars Forum|U|Client||||0
+K|Interdigital, Inc.|U|Client||||0
+K|Roper St. Francis Healthcare|U|Client||||0
+K|Ccc Intelligent Solutions Inc.|U|Client||||0
+K|American Maritime Partnership|U|Client||||0
+K|Lake Carriers Association|U|Client||||0
+K|Pitney Bowes|U|Client||||0
+K|Matson Navigation|U|Client||||0
+K|Church Alliance|U|Client||||0
+K|Google Client Services, LLC|U|Client||||0
+K|Mckinsey & Company|U|Client||||0
+K|Pet Food Institute|U|Client||||0
+K|Advanced Thermoplastic Composites|U|Client||||0
+K|America's Health Insurance Plans (ahip)|U|Client||||0
+K|Kinder Morgan, Inc.|U|Client||||0
+K|Optimum Communications (formerly Reporting As Altice Usa, Inc.)|U|Client||||0
+K|Philips North America LLC (formerly Reporting As Philips Healthcare/holding)|U|Client||||0
+K|Pinterest Inc.|U|Client||||0
+K|University Health System, Inc. Dba University Of Tennessee Medical Center|U|Client||||0
+K|Los Rios Community College District|U|Client||||0
+K|Texas Health Resources|U|Client||||0
+K|Hologic, Inc.|U|Client||||0
+K|Future Of Pharmacy Coalition LLC|U|Client||||0
+K|Redwood Holdings, LLC Fka Redwood Capital Investments|U|Client||||0
+K|American Clinical Laboratory Association|U|Client||||0
+K|Five Rivers Conservation Group LLC|U|Client||||0
+K|National Children's Alliance|U|Client||||0
+K|Bayer U.s. LLC|U|Client||||0
+K|Can Manufacturers Institute|U|Client||||0
+K|Nissan North America|U|Client||||0
+K|Anschutz Entertainment Group Inc.|U|Client||||0
+K|Aig|U|Client||||0
+K|City Of Atlanta|U|Client||||0
+K|Stride Inc|U|Client||||0
+K|Dell Technologies|U|Client||||0
+K|The Blackstone Group|U|Client||||0
+K|Northwestern University|U|Client||||0
+K|Hsbc Technology & Services Usa, Inc.|U|Client||||0
+K|Foretrex, Inc. LTD (formerly Packers Sanitation Services, Inc., Ltd.)|U|Client||||0
+K|Blackstone Administrative Services Partnerships L.p.|U|Client||||0
+K|Foris Dax, Inc. D/b/a Crypto.com|U|Client||||0
+K|Wellhive|U|Client||||0
+K|Carnival Corporation|U|Client||||0
+K|Dci Group, L.l.c. On Behalf Of Scm Consulting Limited|U|Client||||0
+K|Smithfield Foods, Inc.|U|Client||||0
+K|Financial Oversight & Management Board Of Puerto Rico|U|Client||||0
+K|Innovas Indiana LLC|U|Client||||0
+K|Ouster, Inc.|U|Client||||0
+K|Senior Care Pharmacy Coalition|U|Client||||0
+K|Marc Coalition|U|Client||||0
+K|Kidney Transplant Collaborative|U|Client||||0
+K|Puerto Rico Fiscal Agency And Financial Advisory Authority (aafaf)|U|Client||||0
+K|Embraer Empresa Brasileira De Aeronautica S.a.|U|Client||||0
+K|Trimble Inc|U|Client||||0
+K|Moog, Inc.|U|Client||||0
+K|Stratolaunch|U|Client||||0
+K|Interos Inc.|U|Client||||0
+K|Thales Defense & Security, Inc.|U|Client||||0
+K|Fuels America|U|Client||||0
+K|Fluor Corporation|U|Client||||0
+K|Alliant Energy Corporation|U|Client||||0
+K|National Football League|U|Client||||0
+K|Lenovo Group (prev Reported As Fgs Global (asia) Limited (o/b/o Lenovo Group)|U|Client||||0
+K|University Of Illinois|U|Client||||0
+K|California Institute Of Technology|U|Client||||0
+K|The Regents Of The University Of Colorado|U|Client||||0
+K|Association Of Public And Land-grant Universities|U|Client||||0
+K|Association Of Independent Research Institutes|U|Client||||0
+K|Shein Technology LLC|U|Client||||0
+K|Liv Golf, Inc|U|Client||||0
+K|Keep Us Posted|U|Client||||0
+K|Nutrien Us LLC|U|Client||||0
+K|American Association For Justice|U|Client||||0
+K|Accendra Health Inc.|U|Client||||0
+K|Policylink|U|Client||||0
+K|Intellectual Keystone Technology LLC|U|Client||||0
+K|Dine Brands Global Inc.|U|Client||||0
+K|John Hancock Life Insurance Company (usa) (fka John Hancock Fin. Services, Inc.)|U|Client||||0
+K|Pharmaceutical Research And Manufacturers Of America (phrma)|U|Client||||0
+K|Endeavors|U|Client||||0
+K|Blue Owl Capital Holdings LLC|U|Client||||0
+K|Childrens Health System Of Texas|U|Client||||0
+K|Fwc2026 Us, Inc.|U|Client||||0
+K|World Dog Alliance|U|Client||||0
+K|Astranis Space Technologies, Inc.|U|Client||||0
+K|Tohono O'odham Nation|U|Client||||0
+K|Repsol S.a.|U|Client||||0
+K|Ripple Labs Inc.|U|Client||||0
+K|Nacco Industries, Inc.|U|Client||||0
+K|Schott North America Inc And Affiliate (formerly Schott North America Inc)|U|Client||||0
+K|T-mobile Us Inc.|U|Client||||0
+K|Hyster-yale Materials Handling, Inc.|U|Client||||0
+K|Delta Airlines, Inc.|U|Client||||0
+K|Charter Communications, Inc.|U|Client||||0
+K|Hampton Roads Military And Federal Facilities Alliance|U|Client||||0
+K|Google Public Sector (fka Google Cloud)|U|Client||||0
+K|Massdevelopment|U|Client||||0
+K|Balfour Beatty Communities|U|Client||||0
+K|Src Inc.|U|Client||||0
+K|Affordable Housing Developers Council|U|Client||||0
+K|Committee For Education Funding|U|Client||||0
+K|Soundexchange|U|Client||||0
+K|Centinel Public Partnerships, LLC|U|Client||||0
+K|Employee-owned S Corporations Of America|U|Client||||0
+K|Thrivent Financial For Lutherans|U|Client||||0
+K|Battery Materials And Technology Coalition|U|Client||||0
+K|Wabtec Corporation|U|Client||||0
+K|Rail Security Alliance|U|Client||||0
+K|Hunt Development Group LLC|U|Client||||0
+K|Cobank|U|Client||||0
+K|The Cherokee Nation|U|Client||||0
+K|The University Of Texas System|U|Client||||0
+K|Allison Transmission, Inc.|U|Client||||0
+K|Neste Us, Inc.|U|Client||||0
+K|Ricoh Usa, Inc.|U|Client||||0
+K|Vanteo (formerly Known As Bdv Solutions)|U|Client||||0
+K|Gila River Indian Community|U|Client||||0
+K|Partnership To Address Global Emissions, Inc.|U|Client||||0
+K|Nippon Steel Corporation|U|Client||||0
+K|Argentem Creek Partners LP|U|Client||||0
+K|Mars Incorporated|U|Client||||0
+K|Government Of U.s. Virgin Islands|U|Client||||0
+K|Jbs Usa Food Company|U|Client||||0
+K|Cintas Corporation|U|Client||||0
+K|Sk Americas, Inc.|U|Client||||0
+K|Tom James Company|U|Client||||0
+K|Oge Energy Corp|U|Client||||0
+K|Federation Of Exchange Accomodators, Inc.|U|Client||||0
+K|California State Teachers' Retirement System|U|Client||||0
+K|Dell Inc|U|Client||||0
+K|Materion Brush Inc.|U|Client||||0
+K|Shield Ai|U|Client||||0
+K|Modern Technology Solutions, Inc.|U|Client||||0
+K|World Fuel (fka World Fuel Services)|U|Client||||0
+K|Caci International Inc.|U|Client||||0
+K|Sunrun, Inc.|U|Client||||0
+K|Calpine Corporation|U|Client||||0
+K|Clearpath Action Fund For Conservative Clean Energy, Inc.|U|Client||||0
+K|Port Of Corpus Christi Authority|U|Client||||0
+K|Barrick Gold Of North America Inc.|U|Client||||0
+K|Discovery Communications, LLC|U|Client||||0
+K|Ickes & Enright Group (northwell Health Fka North Shore-lij)|U|Client||||0
+K|Cigna Corporation And Subsidiaries|U|Client||||0
+K|Hsbc Latin America Holdings (uk) Limited|U|Client||||0
+K|Associated Energy Group, LLC (aeg)|U|Client||||0
+K|Wenona Investments L.l.c.|U|Client||||0
+K|Binance Holdings Ltd.|U|Client||||0
+K|Noosheen Hashemi|U|Client||||0
+K|Coalition For Green Capital|U|Client||||0
+K|Sports Betting Alliance|U|Client||||0
+K|Ashbritt, Inc.|U|Client||||0
+K|Allied Universal (f/k/a Allied Barton Security Services)|U|Client||||0
+K|Bitcoin Association For Bsv|U|Client||||0
+K|Cleaning Coalition Of America|U|Client||||0
+K|Hapag-lloyd (america) LLC|U|Client||||0
+K|Safety And Advocacy For Empowerment (safe) (f/k/a Coalition Of Ignition Interloc|U|Client||||0
+K|The Advertising Coalition|U|Client||||0
+K|State Fund Congressional Action Group (sfcag)|U|Client||||0
+K|Daimler Trucks North America|U|Client||||0
+K|Planned Parenthood Federation Of America, Inc|U|Client||||0
+K|Technology Ceo Council|U|Client||||0
+K|America's Health Insurance Plans|U|Client||||0
+K|Humana|U|Client||||0
+F|XRG P.J.S.C.|U|UNITED ARAB EMIRATES||||0
+F|Promotora de Comercio Exterior de Costa Rica (PROCOMER) for the benefi|U|COSTA RICA||||0
+F|State Secretariat for Economic Affairs (SECO)|U|SWITZERLAND||||0
+F|Ministry of Foreign Affairs of the Republic of Uzbekistan|U|UZBEKISTAN||||0
+F|Ministry of Foreign Affairs and Diaspora of the Republic of Kosovo|U|KOSOVA||||0
+F|Republic of Türkiye Ministry of National Defense|U|TURKEY||||0
+F|Republic of Liberia|U|LIBERIA||||0
+F|General Command of the Libyan Armed Forces|U|LIBYA||||0
+F|Joint Stock Company Uzbekneftegaz|U|UZBEKISTAN||||0
+F|Taipei Economic and Cultural Representative Office in the United State|U|TAIWAN||||0
+F|Kurdistan Development Association on behalf of the Patriotic Union of |U|IRAQ||||0
+F|Taqadum Party|U|IRAQ||||0
+F|Embassy of the Kingdom of Saudi Arabia|U|SAUDI ARABIA||||0
+F|Embassy of the Republic of Sudan|U|SUDAN||||0
+F|Embassy of Japan|U|JAPAN||||0
+F|Government of Liberia|U|LIBERIA||||0
+F|Ministry of Communication and Medias of the Democratic Republic of Con|U|CONGO, DEMOCRATIC REPUBLIC OF THE||||0
+F|Government of Guatemala|U|GUATEMALA||||0
+F|Minister of Foreign Affairs of the Republic of Zimbabwe|U|ZIMBABWE||||0
+F|People's Democratic Party of Nigeria|U|NIGERIA||||0
+F|Government of Mali|U|MALI||||0
+F|Embassy of the Republic of Azerbaijan|U|AZERBAIJAN||||0
+F|Maldives Marketing and Public Relations Corporation|U|MALDIVES||||0
+F|Republic of Kosovo|U|KOSOVA||||0
+F|The Group of Seven (G7)|U|CONGO, REPUBLIC OF THE||||0
+F|Turkiye Halk Bankasi Anonim Sirketi (Halkbank, Inc.)|U|TURKEY||||0
+F|Republic of Turkey|U|TURKEY||||0
+F|Socialist Party of Albania|U|ALBANIA||||0
+F|Government of the Dominican Republic|U|DOMINICAN REPUBLIC||||0
+F|The Ministry of Trade, Industry and Energy of the Republic of Korea|U|KOREA, SOUTH||||0
+F|Dubai Aluimnium PDSC|U|UNITED ARAB EMIRATES||||0
+F|Yayasan Berbakti Semangat Indonesia|U|INDONESIA||||0
+F|Embassy of the Federal Republic of Germany|U|GERMANY||||0
+F|Taipei Economic and Cultural Representative office (TECRO)|U|TAIWAN||||0
+F|Emirates Global Aluminium|U|UNITED ARAB EMIRATES||||0
+F|Okinawa Prefecture|U|JAPAN||||0
+F|Embassy of the State of Kuwait in Washington, DC|U|KUWAIT||||0
+F|Croatian Democratic Union of Bosnia and Herzegovina|U|BOSNIA & HERZEGOVINA||||0
+F|Misgav Institute for National Security and Zionist Strategy|U|ISRAEL||||0
+F|Ministry of Foreign Affairs and Expatriates Republic of Yemen (Yemen)|U|YEMEN||||0
+F|The Government of Kazakhstan through PSA LLC|U|KAZAKHSTAN||||0
+F|Palestine Monetary Authority|U|PALESTINE||||0
+F|The Islamic Republic of Pakistan|U|PAKISTAN||||0
+F|Republic of Srpska|U|BOSNIA & HERZEGOVINA||||0
+F|Government of the Republic of Kazakhstan|U|KAZAKHSTAN||||0
+F|Embassy of the Kingdom of Bahrain|U|BAHRAIN||||0
+F|Office of Commercial Affairs, Royal Thai Embassy on behalf of the Mini|U|THAILAND||||0
+F|Cámara Nacional de las Industrias Azucarera y Alcoholera (CNIAA)|U|MEXICO||||0
+F|Ministry of Justice of  the Republic of Kazakhstan|U|KAZAKHSTAN||||0
+F|Korea Ocean Business Corporation|U|KOREA, SOUTH||||0
+F|Ministry of Oceans and Fisheries of the Republic of Korea|U|KOREA, SOUTH||||0
+F|Panstarline Dot Com., Ltd.|U|KOREA, SOUTH||||0
+F|Embassy of Uzbekistan|U|UZBEKISTAN||||0
+F|Korea Nuclear Association for International Cooperation|U|KOREA, SOUTH||||0
+F|Drift Advisors, SL on behalf of United Republic of Tanzania|U|TANZANIA||||0
+F|Government of Nigeria|U|NIGERIA||||0
+F|Republic of Guinea|U|GUINEA||||0
+F|Petróleos de Venezuela, S.A.|U|VENEZUELA||||0
+F|Bolivarian Republic of Venezuela|U|VENEZUELA||||0
+F|Government of Ukraine|U|UKRAINE||||0
+F|Government of Ontario, Ministry of Economic Development, Job Creation |U|CANADA||||0
+F|The Embassy of the Kingdom of Morocco|U|MOROCCO||||0
+F|Government of Iceland|U|ICELAND||||0
+F|The Republic of Mozambique|U|MOZAMBIQUE||||0
+F|Global AI Corporation|U|BANGLADESH||||0
+F|FS Italian Railways USA Inc. (through consulting agreement with James |U|ITALY||||0
+F|Taipei Economic and Cultural Representative Office|U|TAIWAN||||0
+F|Republic of Uzbekistan|U|UZBEKISTAN||||0
+F|Republic of Panama|U|PANAMA||||0
+F|Agora Center for Democracy|U|ROMANIA||||0
+F|Qatar Foundation for Education, Science and Community Development|U|QATAR||||0
+F|Kili/Bikini/Ejit Local Government Council|U|MARSHALL ISLANDS||||0
+F|Hong Kong Trade Development Council|U|HONG KONG||||0
+F|Mr. Alexander Morgulchik|U|ISRAEL||||0
+F|Ministry of Foreign Affairs of the Government of Japan|U|JAPAN||||0
+F|Korea International Trade Association, Inc.|U|KOREA, SOUTH||||0
+F|UAE Ministry of Investment|U|UNITED ARAB EMIRATES||||0
+F|Co-operative Republic of Guyana|U|GUYANA||||0
+F|Government of Barbados|U|BARBADOS||||0
+F|Government of Bermuda|U|BERMUDA||||0
+F|Mustafa Cankat Aytek|U|TURKEY||||0
+F|National Democratic Alliance of Armenia|U|ARMENIA||||0
+F|Ministry of Foreign Affairs, Government of the Republic of Iraq|U|IRAQ||||0
+F|Orlando Salvador Jorge Villegas|U|DOMINICAN REPUBLIC||||0
+F|Embassy of Italy|U|ITALY||||0
+F|Libyan Parliament|U|LIBYA||||0
+F|Republique de Cote d'Ivoire|U|COTE D'IVOIRE (IVORY COAST)||||0
+F|Ministry of Economy of the Argentine Republic - Legal and Administrati|U|ARGENTINA||||0
+F|Bahrain Economic Development Board|U|BAHRAIN||||0
+F|Public Investment Fund|U|SAUDI ARABIA||||0
+F|The Government of the Turks & Caicos Islands|U|TURKS AND CAICOS ISLANDS||||0
+F|The Coordination of the Campaign of Sidi Ould Tah through the Ministry|U|MAURITANIA||||0
+F|Kingdom of Bahrain|U|BAHRAIN||||0
+F|Botswana Oil Limited|U|BOTSWANA||||0
+F|Liberian International Ship and Corporate Registry (LISCR, LLC)|U|LIBERIA||||0
+F|International Merchants LLC|U|INDONESIA||||0
+F|Embassy of Kazakhstan|U|KAZAKHSTAN||||0
+F|Millennium Team d.o.o.|U|SERBIA||||0
+F|Ministry of Industry and Trade of the Socialist Republic of Viet Nam|U|VIETNAM||||0
+F|Economic and Trade Mission at The Embassy of Israel|U|ISRAEL||||0
+F|'His Majesty's Treasury'|U|UNITED KINGDOM||||0
+F|Government of Ontario (Canada) - Ministry of Intergovernmental Affairs|U|CANADA||||0
+F|Government of Alberta (Canada)|U|CANADA||||0
+F|China-United States Exchange Foundation|U|CHINA||||0
+F|Ad Hoc Board of Petróleos de Venezuela S.A through Vinson & Elkins|U|VENEZUELA||||0
+F|Administrative Ministry of the Presidency, Dominican Republic|U|DOMINICAN REPUBLIC||||0
+F|Embassy of Japan in the United States of America|U|JAPAN||||0
+F|Venable LLP on behalf of the Embassy of the State of Qatar|U|QATAR||||0
+F|Committee on National Security, Defence and Intelligence Verkhovna Rad|U|UKRAINE||||0
+F|Esther Kitimbo Kisaakye|U|UGANDA||||0
+F|SCM Consulting Limited|U|UKRAINE||||0
+F|OCP S.A.|U|MOROCCO||||0
+F|Cayman Islands Monetary Authority|U|CAYMAN ISLANDS||||0
+F|Government of the Commonwealth of The Bahamas|U|BAHAMAS||||0
+F|Libyan Asset Recovery and Management Office|U|LIBYA||||0
+F|Cayman Islands Government|U|CAYMAN ISLANDS||||0
+F|SCM Consulting Limited through DCI Group; AZ L.L.C.|U|UKRAINE||||0
+F|America-Georgia Economic Cooperation Foundation|U|GEORGIA||||0
+F|The Honorable Moise Katumbi Chapwe|U|CONGO, DEMOCRATIC REPUBLIC OF THE||||0
+F|Ministry of Energy of the Kingdom of Saudi Arabia|U|SAUDI ARABIA||||0
+F|Embassy of the United Arab Emirates via Akin Gump Strauss Hauer & Feld|U|UNITED ARAB EMIRATES||||0

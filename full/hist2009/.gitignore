@@ -1,0 +1,9 @@
+ld2/raw/*.jsonl.gz
+ld2/raw/*.next
+ld203/raw/*.jsonl.gz
+ld203/raw/*.next
+fara/raw/
+wh/raw/
+travel/raw/
+indiv_stream/
+*.part

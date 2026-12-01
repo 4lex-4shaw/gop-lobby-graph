@@ -1,0 +1,22 @@
+{
+  "computed_at": "2026-12-01T14:11:08-05:00",
+  "old_nodes": 1663,
+  "new_nodes": 1167,
+  "total_nodes": 2830,
+  "old_E": 7740,
+  "new_E": 251,
+  "old_X": 4964,
+  "new_X": 894,
+  "firm_draw": 80,
+  "firm_index_ids": 381,
+  "new_L": 260,
+  "new_L_drawn": 65,
+  "new_K": 367,
+  "new_F": 121,
+  "n49": 484,
+  "n50": 400,
+  "n17": 261,
+  "ballard_index": 1663,
+  "ballard_id": "R7070",
+  "brian_index": 2112
+}

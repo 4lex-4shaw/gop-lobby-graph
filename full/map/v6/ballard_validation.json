@@ -1,0 +1,589 @@
+{
+  "registrant_id": "401104288",
+  "name": "BALLARD PARTNERS",
+  "income_by_year": {
+    "2023": 17520000.0,
+    "2024": 19340000.0,
+    "2025": 88120000.0,
+    "2026": 98140000.0
+  },
+  "income_total": 223120000.0,
+  "n_clients": 534,
+  "top_clients": [
+    {
+      "client_id": "68411",
+      "client": "KOREA ZINC COMPANY, LTD.",
+      "income": 3000000.0
+    },
+    {
+      "client_id": "70135",
+      "client": "CHRIS KISE & ASSOCIATES, P.A. ON BEHALF OF BANCREDITO HOLDING CORPORATION",
+      "income": 2520000.0
+    },
+    {
+      "client_id": "70300",
+      "client": "GUNVOR USA, LLC",
+      "income": 2350000.0
+    },
+    {
+      "client_id": "59374",
+      "client": "TIGER BIOSCIENCES",
+      "income": 2130000.0
+    },
+    {
+      "client_id": "68611",
+      "client": "CHRIS KISE & ASSOCIATES, P.A. ON BEHALF OF ROGER VER",
+      "income": 2100000.0
+    },
+    {
+      "client_id": "201184",
+      "client": "RAI SERVICES COMPANY (FKA- RAISC)",
+      "income": 2070000.0
+    },
+    {
+      "client_id": "201186",
+      "client": "U.S SUGAR CORPORATION",
+      "income": 1800000.0
+    },
+    {
+      "client_id": "66651",
+      "client": "THE MCENTEE GROUP, LLC",
+      "income": 1800000.0
+    },
+    {
+      "client_id": "212900",
+      "client": "SAFE PORT TERMINALS, LLC",
+      "income": 1760000.0
+    },
+    {
+      "client_id": "65669",
+      "client": "BALKAN ENERGY DMCC",
+      "income": 1710000.0
+    },
+    {
+      "client_id": "66884",
+      "client": "BIOSTAR MEDICAL LLC",
+      "income": 1700000.0
+    },
+    {
+      "client_id": "66885",
+      "client": "REVELLE AESTHETICS, INC.",
+      "income": 1700000.0
+    },
+    {
+      "client_id": "71496",
+      "client": "NEOPRIME CAPITAL PARTNERS",
+      "income": 1600000.0
+    },
+    {
+      "client_id": "206701",
+      "client": "SOUTHERN GLAZER'S WINE AND SPIRITS, LLC",
+      "income": 1480000.0
+    },
+    {
+      "client_id": "68460",
+      "client": "AKIN GUMP STRAUSS HAUER & FIELD LLP ON BEHALF OF TP-LINK SYSTEMS, INC.",
+      "income": 1460000.0
+    },
+    {
+      "client_id": "210567",
+      "client": "RENEWABLE ENERGY AGGREGATORS, INC.",
+      "income": 1430000.0
+    },
+    {
+      "client_id": "205373",
+      "client": "STANDARD INDUSTRIES",
+      "income": 1350000.0
+    },
+    {
+      "client_id": "61339",
+      "client": "UNITED HEALTHCARE SERVICES, INC.",
+      "income": 1300000.0
+    },
+    {
+      "client_id": "201296",
+      "client": "RIL USA",
+      "income": 1280000.0
+    },
+    {
+      "client_id": "64458",
+      "client": "TOTALENERGIES EP MOZAMBIQUE AREA 1",
+      "income": 1280000.0
+    },
+    {
+      "client_id": "60648",
+      "client": "MHP FOOD TRADING LLC",
+      "income": 1220000.0
+    },
+    {
+      "client_id": "68669",
+      "client": "NEW ERA FUND",
+      "income": 1200000.0
+    },
+    {
+      "client_id": "63414",
+      "client": "DIABETIC WOUND AWARENESS PAC",
+      "income": 1140000.0
+    },
+    {
+      "client_id": "63587",
+      "client": "NAHIGIAN STRATEGIES ON BEHALF OF CLARIOS",
+      "income": 1120000.0
+    },
+    {
+      "client_id": "201206",
+      "client": "THE MOSAIC COMPANY",
+      "income": 1110000.0
+    }
+  ],
+  "roster": [
+    {
+      "lda_lobbyist_id": "65360",
+      "name": "BRIAN BALLARD",
+      "n_filings": 4067
+    },
+    {
+      "lda_lobbyist_id": "65984",
+      "name": "DANIEL MCFAUL",
+      "n_filings": 1455
+    },
+    {
+      "lda_lobbyist_id": "65365",
+      "name": "SYLVESTER LUKIS",
+      "n_filings": 1092
+    },
+    {
+      "lda_lobbyist_id": "93936",
+      "name": "HUNTER MORGEN",
+      "n_filings": 667
+    },
+    {
+      "lda_lobbyist_id": "93678",
+      "name": "TOLA THOMPSON",
+      "n_filings": 405
+    },
+    {
+      "lda_lobbyist_id": "141688",
+      "name": "JEFF MILLER",
+      "n_filings": 317
+    },
+    {
+      "lda_lobbyist_id": "67634",
+      "name": "JUSTIN SAYFIE",
+      "n_filings": 308
+    },
+    {
+      "lda_lobbyist_id": "148281",
+      "name": "PATRICK KILCUR",
+      "n_filings": 296
+    },
+    {
+      "lda_lobbyist_id": "107293",
+      "name": "GERALD JOHN O'HANLON",
+      "n_filings": 229
+    },
+    {
+      "lda_lobbyist_id": "149049",
+      "name": "TRACIE POUGH",
+      "n_filings": 192
+    },
+    {
+      "lda_lobbyist_id": "95983",
+      "name": "EUGENE O'FLAHERTY",
+      "n_filings": 159
+    },
+    {
+      "lda_lobbyist_id": "100486",
+      "name": "ANA CRUZ",
+      "n_filings": 143
+    },
+    {
+      "lda_lobbyist_id": "152961",
+      "name": "GRACE NEWCOMBE COLVIN",
+      "n_filings": 121
+    },
+    {
+      "lda_lobbyist_id": "148105",
+      "name": "ADRIAN LUKIS",
+      "n_filings": 117
+    },
+    {
+      "lda_lobbyist_id": "149209",
+      "name": "WILLIAM RUSSELL",
+      "n_filings": 117
+    },
+    {
+      "lda_lobbyist_id": "145094",
+      "name": "MICHAEL LAROSA",
+      "n_filings": 113
+    },
+    {
+      "lda_lobbyist_id": "152173",
+      "name": "MICAH KETCHEL",
+      "n_filings": 102
+    },
+    {
+      "lda_lobbyist_id": "149096",
+      "name": "SCOTT WAGNER",
+      "n_filings": 101
+    },
+    {
+      "lda_lobbyist_id": "150461",
+      "name": "THOMAS BOODRY",
+      "n_filings": 96
+    },
+    {
+      "lda_lobbyist_id": "147361",
+      "name": "STEPHEN KLOPP",
+      "n_filings": 95
+    },
+    {
+      "lda_lobbyist_id": "139200",
+      "name": "JORDAN ELSBURY",
+      "n_filings": 91
+    },
+    {
+      "lda_lobbyist_id": "79405",
+      "name": "JOSE DIAZ",
+      "n_filings": 90
+    },
+    {
+      "lda_lobbyist_id": "148820",
+      "name": "ALISON ANWAY",
+      "n_filings": 62
+    },
+    {
+      "lda_lobbyist_id": "79403",
+      "name": "JAN GORRIE",
+      "n_filings": 50
+    },
+    {
+      "lda_lobbyist_id": "144956",
+      "name": "JENNY BUSBY",
+      "n_filings": 48
+    },
+    {
+      "lda_lobbyist_id": "144066",
+      "name": "LEONARD CURRY",
+      "n_filings": 45
+    },
+    {
+      "lda_lobbyist_id": "141805",
+      "name": "JOE BUSCAINO",
+      "n_filings": 40
+    },
+    {
+      "lda_lobbyist_id": "151418",
+      "name": "AARON SAMPSON",
+      "n_filings": 32
+    },
+    {
+      "lda_lobbyist_id": "153908",
+      "name": "RICHARD HASELWOOD",
+      "n_filings": 27
+    },
+    {
+      "lda_lobbyist_id": "69955",
+      "name": "PAMELA BONDI",
+      "n_filings": 25
+    },
+    {
+      "lda_lobbyist_id": "139492",
+      "name": "ADAM GOODMAN",
+      "n_filings": 22
+    },
+    {
+      "lda_lobbyist_id": "153083",
+      "name": "TUCKER KNOTT",
+      "n_filings": 22
+    },
+    {
+      "lda_lobbyist_id": "148727",
+      "name": "JASMINE ZAKI",
+      "n_filings": 21
+    },
+    {
+      "lda_lobbyist_id": "144681",
+      "name": "DANE EAGLE",
+      "n_filings": 19
+    },
+    {
+      "lda_lobbyist_id": "152177",
+      "name": "MICHAEL RUBINO",
+      "n_filings": 16
+    },
+    {
+      "lda_lobbyist_id": "148775",
+      "name": "MAT FORREST",
+      "n_filings": 15
+    },
+    {
+      "lda_lobbyist_id": "155100",
+      "name": "AMARYLLIS FOX KENNEDY",
+      "n_filings": 15
+    },
+    {
+      "lda_lobbyist_id": "149526",
+      "name": "BRIDGET NOCCO",
+      "n_filings": 14
+    },
+    {
+      "lda_lobbyist_id": "150097",
+      "name": "BRAD BURLESON",
+      "n_filings": 13
+    },
+    {
+      "lda_lobbyist_id": "115900",
+      "name": "STEPHEN PASSACANTILLI",
+      "n_filings": 8
+    },
+    {
+      "lda_lobbyist_id": "149364",
+      "name": "ABBY VAIL",
+      "n_filings": 4
+    },
+    {
+      "lda_lobbyist_id": "139491",
+      "name": "MATTHEW BRYZA",
+      "n_filings": 3
+    },
+    {
+      "lda_lobbyist_id": "67706",
+      "name": "ROBERT WEXLER",
+      "n_filings": 3
+    },
+    {
+      "lda_lobbyist_id": "102415",
+      "name": "STEPHANIE ZAUDER",
+      "n_filings": 2
+    },
+    {
+      "lda_lobbyist_id": "150279",
+      "name": "MONICA RODRIGUEZ",
+      "n_filings": 2
+    },
+    {
+      "lda_lobbyist_id": "155282",
+      "name": "JIMMY SAPP",
+      "n_filings": 2
+    }
+  ],
+  "n_roster": 46,
+  "map_index": 1663,
+  "map_id": "R7070",
+  "roster_on_map": 47,
+  "roster_drawn": 11,
+  "brian_on_map": true,
+  "brian_index": 2112,
+  "fara_principals": [
+    {
+      "name": "Ministry of Foreign Affairs and Diaspora of the Republic of Kosovo",
+      "country": "KOSOVA",
+      "date": "2026-11-13"
+    },
+    {
+      "name": "Republic of T\u00fcrkiye Ministry of National Defense",
+      "country": "TURKEY",
+      "date": "2026-08-21"
+    },
+    {
+      "name": "Republic of Liberia",
+      "country": "LIBERIA",
+      "date": "2026-05-29"
+    },
+    {
+      "name": "General Command of the Libyan Armed Forces",
+      "country": "LIBYA",
+      "date": "2026-03-13"
+    },
+    {
+      "name": "Joint Stock Company Uzbekneftegaz",
+      "country": "UZBEKISTAN",
+      "date": "2025-11-14"
+    },
+    {
+      "name": "Taipei Economic and Cultural Representative Office in the United States",
+      "country": "TAIWAN",
+      "date": "2025-05-17"
+    },
+    {
+      "name": "Kurdistan Development Association on behalf of the Patriotic Union of Kurdistan PUK",
+      "country": "IRAQ",
+      "date": "2025-04-27"
+    },
+    {
+      "name": "Taqadum Party",
+      "country": "IRAQ",
+      "date": "2025-04-13"
+    },
+    {
+      "name": "Embassy of the Kingdom of Saudi Arabia",
+      "country": "SAUDI ARABIA",
+      "date": "2025-04-04"
+    },
+    {
+      "name": "Embassy of the Republic of Sudan",
+      "country": "SUDAN",
+      "date": "2024-10-30"
+    },
+    {
+      "name": "Embassy of Japan",
+      "country": "JAPAN",
+      "date": "2023-04-14"
+    },
+    {
+      "name": "Government of Liberia",
+      "country": "LIBERIA",
+      "date": "2022-06-27"
+    },
+    {
+      "name": "Ministry of Communication and Medias of the Democratic Republic of Congo",
+      "country": "CONGO, DEMOCRATIC REPUBLIC OF THE",
+      "date": "2022-03-18"
+    },
+    {
+      "name": "Government of Guatemala",
+      "country": "GUATEMALA",
+      "date": "2022-01-13"
+    },
+    {
+      "name": "Minister of Foreign Affairs of the Republic of Zimbabwe",
+      "country": "ZIMBABWE",
+      "date": "2019-03-01"
+    },
+    {
+      "name": "People's Democratic Party of Nigeria",
+      "country": "NIGERIA",
+      "date": "2018-09-25"
+    },
+    {
+      "name": "Government of Mali",
+      "country": "MALI",
+      "date": "2018-06-27"
+    },
+    {
+      "name": "Embassy of the Republic of Azerbaijan",
+      "country": "AZERBAIJAN",
+      "date": "2018-04-24"
+    },
+    {
+      "name": "Embassy of the State of Qatar",
+      "country": "QATAR",
+      "date": "2018-04-02"
+    },
+    {
+      "name": "Maldives Marketing and Public Relations Corporation",
+      "country": "MALDIVES",
+      "date": "2018-02-21"
+    },
+    {
+      "name": "Republic of Kosovo",
+      "country": "KOSOVA",
+      "date": "2017-12-22"
+    },
+    {
+      "name": "The Group of Seven (G7)",
+      "country": "CONGO, REPUBLIC OF THE",
+      "date": "2017-10-03"
+    },
+    {
+      "name": "Turkiye Halk Bankasi Anonim Sirketi (Halkbank, Inc.)",
+      "country": "TURKEY",
+      "date": "2017-08-28"
+    },
+    {
+      "name": "Republic of Turkey",
+      "country": "TURKEY",
+      "date": "2017-05-19"
+    },
+    {
+      "name": "Socialist Party of Albania",
+      "country": "ALBANIA",
+      "date": "2017-04-13"
+    },
+    {
+      "name": "Government of the Dominican Republic",
+      "country": "DOMINICAN REPUBLIC",
+      "date": "2017-04-05"
+    }
+  ],
+  "n_fara": 26,
+  "pac": "No connected PAC found in FEC committee master (Ballard Spahr LLP PAC is a different law firm).",
+  "top_clients_mapped": [
+    {
+      "client": "KOREA ZINC COMPANY, LTD.",
+      "income": 3000000.0,
+      "on_map": true
+    },
+    {
+      "client": "CHRIS KISE & ASSOCIATES, P.A. ON BEHALF OF BANCREDITO HOLDING CORPORATION",
+      "income": 2520000.0,
+      "on_map": true
+    },
+    {
+      "client": "GUNVOR USA, LLC",
+      "income": 2350000.0,
+      "on_map": true
+    },
+    {
+      "client": "TIGER BIOSCIENCES",
+      "income": 2130000.0,
+      "on_map": true
+    },
+    {
+      "client": "CHRIS KISE & ASSOCIATES, P.A. ON BEHALF OF ROGER VER",
+      "income": 2100000.0,
+      "on_map": true
+    },
+    {
+      "client": "RAI SERVICES COMPANY (FKA- RAISC)",
+      "income": 2070000.0,
+      "on_map": true
+    },
+    {
+      "client": "U.S SUGAR CORPORATION",
+      "income": 1800000.0,
+      "on_map": true
+    },
+    {
+      "client": "THE MCENTEE GROUP, LLC",
+      "income": 1800000.0,
+      "on_map": true
+    },
+    {
+      "client": "SAFE PORT TERMINALS, LLC",
+      "income": 1760000.0,
+      "on_map": true
+    },
+    {
+      "client": "BALKAN ENERGY DMCC",
+      "income": 1710000.0,
+      "on_map": true
+    },
+    {
+      "client": "BIOSTAR MEDICAL LLC",
+      "income": 1700000.0,
+      "on_map": true
+    },
+    {
+      "client": "REVELLE AESTHETICS, INC.",
+      "income": 1700000.0,
+      "on_map": true
+    },
+    {
+      "client": "NEOPRIME CAPITAL PARTNERS",
+      "income": 1600000.0,
+      "on_map": true
+    },
+    {
+      "client": "SOUTHERN GLAZER'S WINE AND SPIRITS, LLC",
+      "income": 1480000.0,
+      "on_map": true
+    },
+    {
+      "client": "AKIN GUMP STRAUSS HAUER & FIELD LLP ON BEHALF OF TP-LINK SYSTEMS, INC.",
+      "income": 1460000.0,
+      "on_map": true
+    }
+  ]
+}
