@@ -1,0 +1,32 @@
+{
+  "computed_at": "2026-12-01T14:54:54-05:00",
+  "stats": {
+    "name_hit": 1306230,
+    "high_employer_matches_registrant": 133943,
+    "off_map": 157105,
+    "ambiguous": 27680,
+    "low_dc_area_professional": 47096,
+    "on_map": 42233,
+    "medium_lobbying_occupation": 18299,
+    "pre2009": 6
+  },
+  "rejected": {
+    "no_employer_or_occupation_evidence": 1067092,
+    "nonpositive": 12114
+  },
+  "rows": 199338,
+  "on_map": 42233,
+  "off_map": 157105,
+  "people": 6854,
+  "map_people": 456,
+  "ambiguous_rows": 27680,
+  "cycles": [
+    "10",
+    "12",
+    "14",
+    "16",
+    "18",
+    "20",
+    "22"
+  ]
+}
