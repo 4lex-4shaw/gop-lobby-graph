@@ -1,0 +1,447 @@
+{
+  "computed_at": "2026-12-01T13:44:43-05:00",
+  "n_rows": 1663,
+  "n_old": 1294,
+  "n_new_members": 369,
+  "n_new_drawn": 105,
+  "n_edges": 7740,
+  "n_xed": 4964,
+  "ie_updated": 144,
+  "ie_added": 2257,
+  "via": 6029,
+  "transfers": [
+    {
+      "from_id": "C00484642",
+      "to_id": "C00865444",
+      "usd": 418970000.0,
+      "name": "WINSENATE"
+    },
+    {
+      "from_id": "C00835959",
+      "to_id": "C00836221",
+      "usd": 116050000.0,
+      "name": "DEFEND AMERICAN JOBS"
+    },
+    {
+      "from_id": "C00835959",
+      "to_id": "C00848440",
+      "usd": 64700000.0,
+      "name": "PROTECT PROGRESS"
+    },
+    {
+      "from_id": "C00487470",
+      "to_id": "C00844613",
+      "usd": 52182500.0,
+      "name": "WIN IT BACK PAC"
+    },
+    {
+      "from_id": "C00484642",
+      "to_id": "C00961276",
+      "usd": 23000000.0,
+      "name": "LOWER COSTS NOW"
+    },
+    {
+      "from_id": "C00693382",
+      "to_id": "C00484642",
+      "usd": 20500000.0,
+      "name": "SMP"
+    },
+    {
+      "from_id": "C00490847",
+      "to_id": "C00495028",
+      "usd": 18000000.0,
+      "name": "HOUSE MAJORITY PAC"
+    },
+    {
+      "from_id": "C00490847",
+      "to_id": "C00484642",
+      "usd": 17000000.0,
+      "name": "SMP"
+    },
+    {
+      "from_id": "C00693382",
+      "to_id": "C00609388",
+      "usd": 15000000.0,
+      "name": "BLACKPAC"
+    },
+    {
+      "from_id": "C00669259",
+      "to_id": "C00961276",
+      "usd": 15000000.0,
+      "name": "LOWER COSTS NOW"
+    },
+    {
+      "from_id": "C00486845",
+      "to_id": "C00669259",
+      "usd": 14660000.0,
+      "name": "FF PAC"
+    },
+    {
+      "from_id": "C00825851",
+      "to_id": "C00892471",
+      "usd": 10562090.0,
+      "name": "MAGA INC."
+    },
+    {
+      "from_id": "C00693382",
+      "to_id": "C00669259",
+      "usd": 10000000.0,
+      "name": "FF PAC"
+    },
+    {
+      "from_id": "C00817536",
+      "to_id": "C00669259",
+      "usd": 9940000.0,
+      "name": "FF PAC"
+    },
+    {
+      "from_id": "C00693382",
+      "to_id": "C00495028",
+      "usd": 8000000.0,
+      "name": "HMP"
+    },
+    {
+      "from_id": "C00693382",
+      "to_id": "C00492140",
+      "usd": 6900000.0,
+      "name": "AB PAC"
+    },
+    {
+      "from_id": "C00488742",
+      "to_id": "C00571703",
+      "usd": 6750000.0,
+      "name": "SLF PAC"
+    },
+    {
+      "from_id": "C00707844",
+      "to_id": "C00669259",
+      "usd": 5900000.0,
+      "name": "FF PAC"
+    },
+    {
+      "from_id": "C00488742",
+      "to_id": "C00504530",
+      "usd": 5500000.0,
+      "name": "CLF"
+    },
+    {
+      "from_id": "C00490847",
+      "to_id": "C00669259",
+      "usd": 5000000.0,
+      "name": "FF PAC"
+    },
+    {
+      "from_id": "C00624817",
+      "to_id": "C00484642",
+      "usd": 4675000.0,
+      "name": "SENATE MAJORITY PAC"
+    },
+    {
+      "from_id": "C00488742",
+      "to_id": "C00495028",
+      "usd": 4500000.0,
+      "name": "HMP"
+    },
+    {
+      "from_id": "C00752048",
+      "to_id": "C00669259",
+      "usd": 4000000.0,
+      "name": "FF PAC"
+    },
+    {
+      "from_id": "C00624817",
+      "to_id": "C00495028",
+      "usd": 2775000.0,
+      "name": "HOUSE MAJORITY PAC"
+    },
+    {
+      "from_id": "C00488486",
+      "to_id": "C00484642",
+      "usd": 2550000.0,
+      "name": "SENATE MAJORITY PAC"
+    },
+    {
+      "from_id": "C00876409",
+      "to_id": "C00571703",
+      "usd": 2550000.0,
+      "name": "SENATE LEADERSHIP FUND"
+    },
+    {
+      "from_id": "C00495028",
+      "to_id": "C00418897",
+      "usd": 2546000.0,
+      "name": "VOTEVETS"
+    },
+    {
+      "from_id": "C00486845",
+      "to_id": "C00802389",
+      "usd": 2250799.0,
+      "name": "GIVEGREEN UNITED ACTION"
+    },
+    {
+      "from_id": "C00624817",
+      "to_id": "C00669259",
+      "usd": 2250000.0,
+      "name": "FF PAC"
+    },
+    {
+      "from_id": "C00752048",
+      "to_id": "C00484642",
+      "usd": 1750000.0,
+      "name": "SMP"
+    },
+    {
+      "from_id": "C00571703",
+      "to_id": "C00882555",
+      "usd": 1500000.0,
+      "name": "FC PAC"
+    },
+    {
+      "from_id": "C00488742",
+      "to_id": "C00484642",
+      "usd": 1500000.0,
+      "name": "SMP"
+    },
+    {
+      "from_id": "C00488486",
+      "to_id": "C00495028",
+      "usd": 1490000.0,
+      "name": "HOUSE MAJORITY PAC"
+    },
+    {
+      "from_id": "C00488486",
+      "to_id": "C00686832",
+      "usd": 1375000.0,
+      "name": "WAY TO LEAD PAC"
+    },
+    {
+      "from_id": "C00693382",
+      "to_id": "C00763409",
+      "usd": 1300000.0,
+      "name": "ORGANIZING EMPOWERMENT PAC"
+    },
+    {
+      "from_id": "C00488486",
+      "to_id": "C00669259",
+      "usd": 1250000.0,
+      "name": "FF PAC"
+    },
+    {
+      "from_id": "C00876409",
+      "to_id": "C00870592",
+      "usd": 1250000.0,
+      "name": "FIX WASHINGTON PAC"
+    },
+    {
+      "from_id": "C00752048",
+      "to_id": "C00495028",
+      "usd": 1200000.0,
+      "name": "HMP"
+    },
+    {
+      "from_id": "C00865444",
+      "to_id": "C00484642",
+      "usd": 1125000.0,
+      "name": "SMP"
+    },
+    {
+      "from_id": "C00693382",
+      "to_id": "C00486845",
+      "usd": 1000000.0,
+      "name": "LCV VICTORY FUND"
+    },
+    {
+      "from_id": "C00707844",
+      "to_id": "C00484642",
+      "usd": 1000000.0,
+      "name": "SENATE MAJORITY PAC"
+    },
+    {
+      "from_id": "C00486845",
+      "to_id": "C00609388",
+      "usd": 750000.0,
+      "name": "BLACKPAC"
+    },
+    {
+      "from_id": "C00849729",
+      "to_id": "C00484642",
+      "usd": 673995.0,
+      "name": "SMP"
+    },
+    {
+      "from_id": "C00488742",
+      "to_id": "C00876409",
+      "usd": 650000.0,
+      "name": "NHA ACTION"
+    },
+    {
+      "from_id": "C00484642",
+      "to_id": "C00418897",
+      "usd": 550000.0,
+      "name": "VOTEVETS"
+    },
+    {
+      "from_id": "C00844613",
+      "to_id": "C00487470",
+      "usd": 324529.0,
+      "name": "CLUB FOR GROWTH ACTION"
+    },
+    {
+      "from_id": "C00688655",
+      "to_id": "C00495028",
+      "usd": 317000.0,
+      "name": "HMP"
+    },
+    {
+      "from_id": "C00042366",
+      "to_id": "C00000935",
+      "usd": 258460.0,
+      "name": "DCCC"
+    },
+    {
+      "from_id": "C00027466",
+      "to_id": "C00075820",
+      "usd": 250000.0,
+      "name": "NRCC"
+    },
+    {
+      "from_id": "C00624817",
+      "to_id": "C00418897",
+      "usd": 250000.0,
+      "name": "VOTEVETS"
+    },
+    {
+      "from_id": "C00490847",
+      "to_id": "C00886614",
+      "usd": 250000.0,
+      "name": "YOUR COMMUNITY PAC"
+    },
+    {
+      "from_id": "C00550970",
+      "to_id": "C00000935",
+      "usd": 230000.0,
+      "name": "DEMOCRATIC CONGRESSIONAL CAMPAIGN COMMITTEE"
+    },
+    {
+      "from_id": "C00486845",
+      "to_id": "C00492140",
+      "usd": 200000.0,
+      "name": "AB PAC"
+    },
+    {
+      "from_id": "C00486845",
+      "to_id": "C00886614",
+      "usd": 200000.0,
+      "name": "YOUR COMMUNITY PAC"
+    },
+    {
+      "from_id": "C00865444",
+      "to_id": "C00957522",
+      "usd": 200000.0,
+      "name": "NORTH STAR"
+    },
+    {
+      "from_id": "C00669259",
+      "to_id": "C00686832",
+      "usd": 150000.0,
+      "name": "WAY TO LEAD PAC"
+    },
+    {
+      "from_id": "C00000935",
+      "to_id": "C00000935",
+      "usd": 147044.0,
+      "name": "DCCC"
+    },
+    {
+      "from_id": "C00418897",
+      "to_id": "C00495028",
+      "usd": 130396.0,
+      "name": "HMP"
+    },
+    {
+      "from_id": "C00484642",
+      "to_id": "C00609388",
+      "usd": 123338.0,
+      "name": "BLACK PAC"
+    },
+    {
+      "from_id": "C00817536",
+      "to_id": "C00486845",
+      "usd": 120000.0,
+      "name": "LCV VICTORY FUND"
+    },
+    {
+      "from_id": "C00486845",
+      "to_id": "C00495028",
+      "usd": 110000.0,
+      "name": "TAVERN RESEARCH"
+    },
+    {
+      "from_id": "C00707844",
+      "to_id": "C00486845",
+      "usd": 50000.0,
+      "name": "LCV VICTORY FUND"
+    },
+    {
+      "from_id": "C00488486",
+      "to_id": "C00418897",
+      "usd": 50000.0,
+      "name": "VOTEVETS PAC"
+    },
+    {
+      "from_id": "C00495028",
+      "to_id": "C00486845",
+      "usd": 50000.0,
+      "name": "LCV VICTORY FUND"
+    },
+    {
+      "from_id": "C00418897",
+      "to_id": "C00000935",
+      "usd": 50000.0,
+      "name": "DCCC"
+    },
+    {
+      "from_id": "C00504530",
+      "to_id": "C00075820",
+      "usd": 45000.0,
+      "name": "NRCC"
+    },
+    {
+      "from_id": "C00865444",
+      "to_id": "C00418897",
+      "usd": 42257.0,
+      "name": "MAGNUS PEARSON MEDIA"
+    },
+    {
+      "from_id": "C00550970",
+      "to_id": "C00495028",
+      "usd": 25000.0,
+      "name": "HMP"
+    },
+    {
+      "from_id": "C00886614",
+      "to_id": "C00492140",
+      "usd": 10000.0,
+      "name": "AB PAC"
+    },
+    {
+      "from_id": "C00707844",
+      "to_id": "C00495028",
+      "usd": 10000.0,
+      "name": "HMP"
+    },
+    {
+      "from_id": "C00000935",
+      "to_id": "C00550970",
+      "usd": 1000.0,
+      "name": "EQUALITY PAC"
+    }
+  ],
+  "porter": 1303,
+  "brown": 1296,
+  "fairshake": 667,
+  "daj": 657,
+  "pp": 660,
+  "gallego": 27,
+  "moreno": 113
+}

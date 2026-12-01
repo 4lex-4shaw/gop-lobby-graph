@@ -1,0 +1,237 @@
+{
+  "computed_at": "2026-12-01T13:35:34-05:00",
+  "family": {
+    "C00835959": "Fairshake",
+    "C00836221": "Defend American Jobs",
+    "C00848440": "Protect Progress"
+  },
+  "cases": {
+    "Gallego": {
+      "expected": {
+        "bio": "G000574",
+        "fecs": [
+          "S4AZ00139",
+          "H4AZ07043"
+        ],
+        "want": "support"
+      },
+      "rows": [
+        {
+          "spender": "Protect Progress",
+          "spender_id": "C00848440",
+          "support_oppose": "support",
+          "cycle": "2024",
+          "usd": 10039655.0,
+          "n": 5,
+          "first": "2024-08-28",
+          "last": "2024-09-18"
+        }
+      ],
+      "total_usd": 10039655.0
+    },
+    "Porter": {
+      "expected": {
+        "bio": "P000618",
+        "fecs": [
+          "S4CA00522",
+          "H8CA45130"
+        ],
+        "want": "oppose"
+      },
+      "rows": [
+        {
+          "spender": "Fairshake",
+          "spender_id": "C00835959",
+          "support_oppose": "oppose",
+          "cycle": "2024",
+          "usd": 10044813.01,
+          "n": 8,
+          "first": "2024-02-08",
+          "last": "2024-03-02"
+        }
+      ],
+      "total_usd": 10044813.01
+    },
+    "Brown": {
+      "expected": {
+        "bio": "B000944",
+        "fecs": [
+          "S6OH00163",
+          "H2OH13033"
+        ],
+        "want": "oppose"
+      },
+      "rows": [
+        {
+          "spender": "Defend American Jobs",
+          "spender_id": "C00836221",
+          "support_oppose": "oppose",
+          "cycle": "2026",
+          "usd": 19706265.13,
+          "n": 7,
+          "first": "2026-09-21",
+          "last": "2026-10-20"
+        }
+      ],
+      "total_usd": 19706265.13
+    },
+    "Moreno": {
+      "expected": {
+        "bio": "M001242",
+        "fecs": [
+          "S4OH00192"
+        ],
+        "want": "support"
+      },
+      "rows": [
+        {
+          "spender": "Defend American Jobs",
+          "spender_id": "C00836221",
+          "support_oppose": "support",
+          "cycle": "2024",
+          "usd": 40134929.71,
+          "n": 10,
+          "first": "2024-08-13",
+          "last": "2024-09-23"
+        }
+      ],
+      "total_usd": 40134929.71
+    }
+  },
+  "transfers": [
+    {
+      "from_id": "C00835959",
+      "to_id": "C00836221",
+      "to_name": "DEFEND AMERICAN JOBS",
+      "tps": "24G",
+      "usd": 116050000.0,
+      "n": 15,
+      "first_date": "2023-08-25",
+      "last_date": "2026-09-23",
+      "months_json": "{\"175\": 150000.0, \"181\": 5000000.0, \"184\": 5000000.0, \"185\": 4900000.0, \"186\": 4500000.0, \"187\": 20000000.0, \"188\": 15000000.0, \"192\": 1000000.0, \"205\": 8000000.0, \"207\": 7000000.0, \"208\": 12000000.0, \"210\": 9000000.0, \"212\": 24500000.0}",
+      "computed_at": "2026-12-01T13:35:34-05:00"
+    },
+    {
+      "from_id": "C00835959",
+      "to_id": "C00848440",
+      "to_name": "PROTECT PROGRESS",
+      "tps": "24G",
+      "usd": 64700000.0,
+      "n": 13,
+      "first_date": "2023-08-25",
+      "last_date": "2026-08-07",
+      "months_json": "{\"175\": 300000.0, \"181\": 5000000.0, \"185\": 4900000.0, \"186\": 4500000.0, \"187\": 10000000.0, \"188\": 5000000.0, \"189\": 2000000.0, \"205\": 4000000.0, \"207\": 7000000.0, \"208\": 12000000.0, \"210\": 5000000.0, \"211\": 5000000.0}",
+      "computed_at": "2026-12-01T13:35:34-05:00"
+    },
+    {
+      "from_id": "C00848440",
+      "to_id": "C00774463",
+      "to_name": "DEMOCRATS SERVE",
+      "tps": "24K",
+      "usd": 25000.0,
+      "n": 1,
+      "first_date": "2023-11-02",
+      "last_date": "2023-11-02",
+      "months_json": "{\"178\": 25000.0}",
+      "computed_at": "2026-12-01T13:35:34-05:00"
+    },
+    {
+      "from_id": "C00925958",
+      "to_id": "C00836221",
+      "to_name": "DEFEND AMERICAN JOBS",
+      "tps": "24K",
+      "usd": 25000.0,
+      "n": 1,
+      "first_date": "2026-08-04",
+      "last_date": "2026-08-04",
+      "months_json": "{\"211\": 25000.0}",
+      "computed_at": "2026-12-01T13:35:34-05:00"
+    },
+    {
+      "from_id": "C00848440",
+      "to_id": "C00476978",
+      "to_name": "LGBTQ VICTORY FUND FEDERAL PAC",
+      "tps": "24K",
+      "usd": 10000.0,
+      "n": 1,
+      "first_date": "2024-03-26",
+      "last_date": "2024-03-26",
+      "months_json": "{\"182\": 10000.0}",
+      "computed_at": "2026-12-01T13:35:34-05:00"
+    }
+  ],
+  "webk_family": {
+    "C00835959 2024": {
+      "name": "FAIRSHAKE",
+      "tp": "O",
+      "receipts": 260070709.37,
+      "trans_from_aff": 0.0,
+      "disb": 195826511.43,
+      "trans_to_aff": 86250000.0,
+      "contrib_to_other": 0.0,
+      "ind_exp": 40661820.61,
+      "covg_end": "12/31/2024",
+      "source": "webk24.txt"
+    },
+    "C00835959 2026": {
+      "name": "FAIRSHAKE",
+      "tp": "O",
+      "receipts": 138243957.16,
+      "trans_from_aff": 0.0,
+      "disb": 169511723.22,
+      "trans_to_aff": 139000000.0,
+      "contrib_to_other": 0.0,
+      "ind_exp": 19412478.15,
+      "covg_end": "10/14/2026",
+      "source": "webk26.txt"
+    },
+    "C00836221 2024": {
+      "name": "DEFEND AMERICAN JOBS",
+      "tp": "O",
+      "receipts": 60325000.01,
+      "trans_from_aff": 54400000.0,
+      "disb": 59022671.4,
+      "trans_to_aff": 0.0,
+      "contrib_to_other": 0.0,
+      "ind_exp": 57809173.64,
+      "covg_end": "12/31/2024",
+      "source": "webk24.txt"
+    },
+    "C00836221 2026": {
+      "name": "DEFEND AMERICAN JOBS",
+      "tp": "O",
+      "receipts": 107294280.07,
+      "trans_from_aff": 106000000.0,
+      "disb": 90060061.31,
+      "trans_to_aff": 0.0,
+      "contrib_to_other": 0.0,
+      "ind_exp": 88319033.78,
+      "covg_end": "10/14/2026",
+      "source": "webk26.txt"
+    },
+    "C00848440 2024": {
+      "name": "PROTECT PROGRESS",
+      "tp": "O",
+      "receipts": 38036003.06,
+      "trans_from_aff": 31700000.0,
+      "disb": 36139145.85,
+      "trans_to_aff": 0.0,
+      "contrib_to_other": 35000.0,
+      "ind_exp": 34535912.31,
+      "covg_end": "12/31/2024",
+      "source": "webk24.txt"
+    },
+    "C00848440 2026": {
+      "name": "PROTECT PROGRESS",
+      "tp": "O",
+      "receipts": 33824895.64,
+      "trans_from_aff": 33000000.0,
+      "disb": 31248781.55,
+      "trans_to_aff": 0.0,
+      "contrib_to_other": 0.0,
+      "ind_exp": 29197271.83,
+      "covg_end": "10/14/2026",
+      "source": "webk26.txt"
+    }
+  }
+}

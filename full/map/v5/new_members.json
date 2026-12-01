@@ -1,0 +1,3323 @@
+[
+  {
+    "idx": 1294,
+    "bio": "H001075",
+    "name": "Kamala D. Harris",
+    "party": "D",
+    "usd": 829908794.2800001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1295,
+    "bio": "B000444",
+    "name": "Joseph Biden",
+    "party": "D",
+    "usd": 140196009.15,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1296,
+    "bio": "B000944",
+    "name": "Sherrod Brown",
+    "party": "D",
+    "usd": 95495932.83000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1297,
+    "bio": "P000619",
+    "name": "Mary Sattler Peltola",
+    "party": "D",
+    "usd": 24825723.19999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1298,
+    "bio": "A000376",
+    "name": "Colin Z. Allred",
+    "party": "D",
+    "usd": 20056796.14,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1299,
+    "bio": "C001134",
+    "name": "Yadira Caraveo",
+    "party": "D",
+    "usd": 16878731.88,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1300,
+    "bio": "T000464",
+    "name": "Jon Tester",
+    "party": "D",
+    "usd": 16310226.399999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1301,
+    "bio": "C001070",
+    "name": "Robert P. Casey, Jr.",
+    "party": "D",
+    "usd": 15165130.089999996,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1302,
+    "bio": "W000826",
+    "name": "Susan Wild",
+    "party": "D",
+    "usd": 14306703.36,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1303,
+    "bio": "P000618",
+    "name": "Katie Porter",
+    "party": "D",
+    "usd": 13930314.21,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1304,
+    "bio": "C001090",
+    "name": "Matt Cartwright",
+    "party": "D",
+    "usd": 13320280.259999998,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1305,
+    "bio": "D000607",
+    "name": "Joe Donnelly",
+    "party": "D",
+    "usd": 13300532.299999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1306,
+    "bio": "J000306",
+    "name": "Mondaire Jones",
+    "party": "D",
+    "usd": 12467241.640000002,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1307,
+    "bio": "M001207",
+    "name": "Debbie Mucarsel-Powell",
+    "party": "D",
+    "usd": 12156212.649999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1308,
+    "bio": "L000591",
+    "name": "Elaine G. Luria",
+    "party": "D",
+    "usd": 12132532.450000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1309,
+    "bio": "B001223",
+    "name": "Jamaal Bowman",
+    "party": "D",
+    "usd": 12076593.7,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1310,
+    "bio": "S001209",
+    "name": "Abigail Davis Spanberger",
+    "party": "D",
+    "usd": 10596741.969999997,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1311,
+    "bio": "N000127",
+    "name": "Richard M. Nolan",
+    "party": "D",
+    "usd": 10098126.03,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1312,
+    "bio": "B001224",
+    "name": "Cori Bush",
+    "party": "D",
+    "usd": 9229907.4,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1313,
+    "bio": "G000573",
+    "name": "Joe Garcia",
+    "party": "D",
+    "usd": 9228223.239999998,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1314,
+    "bio": "K000368",
+    "name": "Ann Kirkpatrick",
+    "party": "D",
+    "usd": 8711390.360000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1315,
+    "bio": "C001041",
+    "name": "Hillary Clinton",
+    "party": "D",
+    "usd": 8638393.219999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1316,
+    "bio": "N000032",
+    "name": "Bill Nelson",
+    "party": "D",
+    "usd": 8103166.16,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1317,
+    "bio": "P000258",
+    "name": "Collin C. Peterson",
+    "party": "D",
+    "usd": 7988958.269999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1318,
+    "bio": "H001049",
+    "name": "Kay R. Hagan",
+    "party": "D",
+    "usd": 7947172.95,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1319,
+    "bio": "K000390",
+    "name": "Ruben J. Kihuen",
+    "party": "D",
+    "usd": 7463506.819999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1320,
+    "bio": "H001069",
+    "name": "Heidi Heitkamp",
+    "party": "D",
+    "usd": 7420140.88,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1321,
+    "bio": "B001259",
+    "name": "Bruce L. Braley",
+    "party": "D",
+    "usd": 6923034.970000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1322,
+    "bio": "B001308",
+    "name": "Anthony Brindisi",
+    "party": "D",
+    "usd": 6540828.96,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1323,
+    "bio": "T000484",
+    "name": "Xochitl Torres Small",
+    "party": "D",
+    "usd": 6475182.369999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1324,
+    "bio": "M001203",
+    "name": "Tom Malinowski",
+    "party": "D",
+    "usd": 6441060.010000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1325,
+    "bio": "G000572",
+    "name": "Pete P. Gallego",
+    "party": "D",
+    "usd": 5945383.970000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1326,
+    "bio": "M001170",
+    "name": "Claire McCaskill",
+    "party": "D",
+    "usd": 5742224.159999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1327,
+    "bio": "S001004",
+    "name": "Ted Strickland",
+    "party": "D",
+    "usd": 5600206.78,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1328,
+    "bio": "C001124",
+    "name": "TJ Cox",
+    "party": "D",
+    "usd": 5410720.2700000005,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1329,
+    "bio": "A000373",
+    "name": "Brad Ashford",
+    "party": "D",
+    "usd": 5329134.98,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1330,
+    "bio": "W000825",
+    "name": "Jennifer Wexton",
+    "party": "D",
+    "usd": 5047068.14,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1331,
+    "bio": "E000290",
+    "name": "Donna F. Edwards",
+    "party": "D",
+    "usd": 4909261.14,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1332,
+    "bio": "S001170",
+    "name": "Carol Shea-Porter",
+    "party": "D",
+    "usd": 4895673.950000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1333,
+    "bio": "P000590",
+    "name": "Mark L. Pryor",
+    "party": "D",
+    "usd": 4892476.56,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1334,
+    "bio": "E000292",
+    "name": "William L. Enyart",
+    "party": "D",
+    "usd": 4835243.29,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1335,
+    "bio": "R000613",
+    "name": "Max Rose",
+    "party": "D",
+    "usd": 4668272.890000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1336,
+    "bio": "B001252",
+    "name": "John Barrow",
+    "party": "D",
+    "usd": 4649124.649999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1337,
+    "bio": "M001202",
+    "name": "Stephanie N. Murphy",
+    "party": "D",
+    "usd": 4550202.46,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1338,
+    "bio": "C001081",
+    "name": "Mark S. Critz",
+    "party": "D",
+    "usd": 4528094.06,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1339,
+    "bio": "R000011",
+    "name": "Nick J. Rahall II",
+    "party": "D",
+    "usd": 4504453.57,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1340,
+    "bio": "U000038",
+    "name": "Mark Udall",
+    "party": "D",
+    "usd": 4024211.7999999993,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1341,
+    "bio": "B001279",
+    "name": "Ron Barber",
+    "party": "D",
+    "usd": 3563508.0400000014,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1342,
+    "bio": "N000194",
+    "name": "Wiley Nickel",
+    "party": "D",
+    "usd": 3525110.099999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1343,
+    "bio": "B001265",
+    "name": "Mark Begich",
+    "party": "D",
+    "usd": 3458211.5900000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1344,
+    "bio": "M001185",
+    "name": "Sean Patrick Maloney",
+    "party": "D",
+    "usd": 3425421.8199999994,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1345,
+    "bio": "O000171",
+    "name": "Tom O\u2019Halleran",
+    "party": "D",
+    "usd": 3359422.65,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1346,
+    "bio": "B001233",
+    "name": "Evan Bayh",
+    "party": "D",
+    "usd": 3218264.479999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1347,
+    "bio": "A000214",
+    "name": "Douglas Applegate",
+    "party": "D",
+    "usd": 3099289.47,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1348,
+    "bio": "F000061",
+    "name": "Russell Feingold",
+    "party": "D",
+    "usd": 3059744.98,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1349,
+    "bio": "K000382",
+    "name": "Ann M. Kuster",
+    "party": "D",
+    "usd": 3056606.0500000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1350,
+    "bio": "B001242",
+    "name": "Timothy H. Bishop",
+    "party": "D",
+    "usd": 3030425.6599999997,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1351,
+    "bio": "A000378",
+    "name": "Cynthia Axne",
+    "party": "D",
+    "usd": 3026730.0699999994,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1352,
+    "bio": "K000380",
+    "name": "Daniel T. Kildee",
+    "party": "D",
+    "usd": 3016174.08,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1353,
+    "bio": "M001171",
+    "name": "Daniel B. Maffei",
+    "party": "D",
+    "usd": 2967772.1999999997,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1354,
+    "bio": "M001166",
+    "name": "Jerry McNerney",
+    "party": "D",
+    "usd": 2881773.3099999996,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1355,
+    "bio": "C001122",
+    "name": "Joe Cunningham",
+    "party": "D",
+    "usd": 2814917.2300000004,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1356,
+    "bio": "B000711",
+    "name": "Barbara Boxer",
+    "party": "D",
+    "usd": 2809987.62,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1357,
+    "bio": "M001209",
+    "name": "Ben McAdams",
+    "party": "D",
+    "usd": 2649871.25,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1358,
+    "bio": "R000577",
+    "name": "Tim Ryan",
+    "party": "D",
+    "usd": 2521389.61,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1359,
+    "bio": "S001169",
+    "name": "Joe Sestak",
+    "party": "D",
+    "usd": 2466119.23,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1360,
+    "bio": "D000630",
+    "name": "Antonio Delgado",
+    "party": "D",
+    "usd": 2302185.64,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1361,
+    "bio": "O000169",
+    "name": "William L. Owens",
+    "party": "D",
+    "usd": 2281947.3200000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1362,
+    "bio": "J000300",
+    "name": "Doug Jones",
+    "party": "D",
+    "usd": 2239814.47,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1363,
+    "bio": "L000588",
+    "name": "Conor Lamb",
+    "party": "D",
+    "usd": 2220998.6300000004,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1364,
+    "bio": "P000616",
+    "name": "Dean Phillips",
+    "party": "D",
+    "usd": 2220469.63,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1365,
+    "bio": "M000485",
+    "name": "Mike McIntyre",
+    "party": "D",
+    "usd": 2153648.18,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1366,
+    "bio": "B001286",
+    "name": "Cheri Bustos",
+    "party": "D",
+    "usd": 2153128.8400000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1367,
+    "bio": "G000575",
+    "name": "Gwen Graham",
+    "party": "D",
+    "usd": 1971859.12,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1368,
+    "bio": "H001083",
+    "name": "Kendra S. Horn",
+    "party": "D",
+    "usd": 1902647.1199999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1369,
+    "bio": "M001178",
+    "name": "Scott Murphy",
+    "party": "D",
+    "usd": 1876901.8199999998,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1370,
+    "bio": "B001312",
+    "name": "Carolyn Bourdeaux",
+    "party": "D",
+    "usd": 1848981.0900000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1371,
+    "bio": "M001142",
+    "name": "Jim Matheson",
+    "party": "D",
+    "usd": 1842900.81,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1372,
+    "bio": "S001174",
+    "name": "Betty Sutton",
+    "party": "D",
+    "usd": 1750820.9499999997,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1373,
+    "bio": "L000565",
+    "name": "David Loebsack",
+    "party": "D",
+    "usd": 1716190.0299999998,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1374,
+    "bio": "J000135",
+    "name": "Harold Johnson",
+    "party": "D",
+    "usd": 1705390.9300000002,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1375,
+    "bio": "M001191",
+    "name": "Patrick Murphy",
+    "party": "D",
+    "usd": 1692779.58,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1376,
+    "bio": "P000600",
+    "name": "Thomas Perriello",
+    "party": "D",
+    "usd": 1687016.5699999998,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1377,
+    "bio": "C001058",
+    "name": "Ben Chandler",
+    "party": "D",
+    "usd": 1659561.4900000005,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1378,
+    "bio": "T000266",
+    "name": "John F. Tierney",
+    "party": "D",
+    "usd": 1551107.5599999998,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1379,
+    "bio": "S001206",
+    "name": "Donna E. Shalala",
+    "party": "D",
+    "usd": 1527184.1600000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1380,
+    "bio": "S001178",
+    "name": "Mark Schauer",
+    "party": "D",
+    "usd": 1468368.9799999997,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1381,
+    "bio": "F000467",
+    "name": "Abby Finkenauer",
+    "party": "D",
+    "usd": 1418854.94,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1382,
+    "bio": "L000550",
+    "name": "Mary L. Landrieu",
+    "party": "D",
+    "usd": 1335879.71,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1383,
+    "bio": "B001263",
+    "name": "John Boccieri",
+    "party": "D",
+    "usd": 1262311.0799999998,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1384,
+    "bio": "W000801",
+    "name": "Charles Wilson",
+    "party": "D",
+    "usd": 1259801.9700000002,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1385,
+    "bio": "H001064",
+    "name": "Denny Heck",
+    "party": "D",
+    "usd": 1245269.79,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1386,
+    "bio": "S000465",
+    "name": "Ike Skelton",
+    "party": "D",
+    "usd": 1234362.1600000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1387,
+    "bio": "M001167",
+    "name": "Harry Mitchell",
+    "party": "D",
+    "usd": 1145282.64,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1388,
+    "bio": "S001173",
+    "name": "Zachary Space",
+    "party": "D",
+    "usd": 1124970.1999999997,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1389,
+    "bio": "M001135",
+    "name": "Kathy E. Manning",
+    "party": "D",
+    "usd": 1051703.44,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1390,
+    "bio": "B001264",
+    "name": "Bobby Bright",
+    "party": "D",
+    "usd": 1036947.5900000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1391,
+    "bio": "S000749",
+    "name": "John Spratt",
+    "party": "D",
+    "usd": 1007843.1900000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1392,
+    "bio": "P000422",
+    "name": "Earl Pomeroy",
+    "party": "D",
+    "usd": 992623.5800000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1393,
+    "bio": "K000369",
+    "name": "Larry Kissell",
+    "party": "D",
+    "usd": 954651.35,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1394,
+    "bio": "H001040",
+    "name": "Phil Hare",
+    "party": "D",
+    "usd": 935350.0900000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1395,
+    "bio": "P000593",
+    "name": "Ed Perlmutter",
+    "party": "D",
+    "usd": 920328.25,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1396,
+    "bio": "K000008",
+    "name": "Paul Kanjorski",
+    "party": "D",
+    "usd": 901831.3200000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1397,
+    "bio": "C001074",
+    "name": "Travis Childers",
+    "party": "D",
+    "usd": 883315.2800000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1398,
+    "bio": "H001030",
+    "name": "Baron Hill",
+    "party": "D",
+    "usd": 851111.58,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1399,
+    "bio": "M001172",
+    "name": "Betsy Markey",
+    "party": "D",
+    "usd": 840396.2,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1400,
+    "bio": "K000371",
+    "name": "Frank Kratovil",
+    "party": "D",
+    "usd": 839714.8199999998,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1401,
+    "bio": "S001180",
+    "name": "Kurt Schrader",
+    "party": "D",
+    "usd": 821728.79,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1402,
+    "bio": "H001062",
+    "name": "Kathleen C. Hochul",
+    "party": "D",
+    "usd": 794036.37,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1403,
+    "bio": "C001036",
+    "name": "Lois Capps",
+    "party": "D",
+    "usd": 791511.8,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1404,
+    "bio": "S001158",
+    "name": "John Salazar",
+    "party": "D",
+    "usd": 763073.31,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1405,
+    "bio": "C001065",
+    "name": "Christopher Carney",
+    "party": "D",
+    "usd": 749907.3,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1406,
+    "bio": "H001037",
+    "name": "Stephanie Herseth Sandlin",
+    "party": "D",
+    "usd": 726769.7000000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1407,
+    "bio": "B000657",
+    "name": "Frederick Boucher",
+    "party": "D",
+    "usd": 720050.75,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1408,
+    "bio": "B000716",
+    "name": "Allen Boyd",
+    "party": "D",
+    "usd": 698576.56,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1409,
+    "bio": "B000652",
+    "name": "Leonard L. Boswell",
+    "party": "D",
+    "usd": 696490.23,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1410,
+    "bio": "R000616",
+    "name": "Harley Rouda",
+    "party": "D",
+    "usd": 694149.46,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1411,
+    "bio": "R000146",
+    "name": "Harry Reid",
+    "party": "D",
+    "usd": 666444.61,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1412,
+    "bio": "M000639",
+    "name": "Robert Menendez",
+    "party": "D",
+    "usd": 617389.52,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1413,
+    "bio": "T000466",
+    "name": "Harry Teague",
+    "party": "D",
+    "usd": 609596.21,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1414,
+    "bio": "E000066",
+    "name": "Edward Edwards",
+    "party": "D",
+    "usd": 604142.1699999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1415,
+    "bio": "G000556",
+    "name": "Alan Grayson",
+    "party": "D",
+    "usd": 593229.86,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1416,
+    "bio": "K000370",
+    "name": "Suzanne Kosmas",
+    "party": "D",
+    "usd": 588989.37,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1417,
+    "bio": "O000167",
+    "name": "Barack Obama",
+    "party": "D",
+    "usd": 581231.45,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1418,
+    "bio": "B001253",
+    "name": "Melissa Bean",
+    "party": "D",
+    "usd": 557012.44,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1419,
+    "bio": "D000599",
+    "name": "Lincoln Davis",
+    "party": "D",
+    "usd": 532940.6699999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1420,
+    "bio": "W000799",
+    "name": "Timothy J. Walz",
+    "party": "D",
+    "usd": 527312.23,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1421,
+    "bio": "R000568",
+    "name": "Ciro Rodriguez",
+    "party": "D",
+    "usd": 511542.48,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1422,
+    "bio": "D000608",
+    "name": "Kathleen Dahlkemper",
+    "party": "D",
+    "usd": 446804.92,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1423,
+    "bio": "W000072",
+    "name": "James Wall",
+    "party": "D",
+    "usd": 444844.89,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1424,
+    "bio": "H000107",
+    "name": "Daniel Hamilton",
+    "party": "D",
+    "usd": 440936.65,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1425,
+    "bio": "A000363",
+    "name": "Michael Arcuri",
+    "party": "D",
+    "usd": 438320.54,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1426,
+    "bio": "N000183",
+    "name": "Glenn Nye",
+    "party": "D",
+    "usd": 424659.57,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1427,
+    "bio": "K000365",
+    "name": "Steve Kagen",
+    "party": "D",
+    "usd": 410601.65,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1428,
+    "bio": "N000180",
+    "name": "Ben Nelson",
+    "party": "D",
+    "usd": 406344.4,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1429,
+    "bio": "E000063",
+    "name": "Thomas Edwards",
+    "party": "D",
+    "usd": 401438.6,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1430,
+    "bio": "M001146",
+    "name": "James Marshall",
+    "party": "D",
+    "usd": 392921.61,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1431,
+    "bio": "S001153",
+    "name": "Hilda Solis",
+    "party": "D",
+    "usd": 367531.33,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1432,
+    "bio": "H001050",
+    "name": "Colleen Hanabusa",
+    "party": "D",
+    "usd": 348434.25999999995,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1433,
+    "bio": "T000074",
+    "name": "Gene Taylor",
+    "party": "D",
+    "usd": 341817.09,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1434,
+    "bio": "L000592",
+    "name": "Andy Levin",
+    "party": "D",
+    "usd": 341792.98,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1435,
+    "bio": "M001168",
+    "name": "Patrick Murphy",
+    "party": "D",
+    "usd": 311270.37,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1436,
+    "bio": "M000743",
+    "name": "Joseph Miller",
+    "party": "D",
+    "usd": 310321.82,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1437,
+    "bio": "C001084",
+    "name": "David N. Cicilline",
+    "party": "D",
+    "usd": 294837.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1438,
+    "bio": "S001207",
+    "name": "Mikie Sherrill",
+    "party": "D",
+    "usd": 286972.15,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1439,
+    "bio": "C001037",
+    "name": "Michael E. Capuano",
+    "party": "D",
+    "usd": 282945.36,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1440,
+    "bio": "C001111",
+    "name": "Charlie Crist",
+    "party": "D",
+    "usd": 281404.43000000005,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1441,
+    "bio": "H001044",
+    "name": "Deborah Halvorson",
+    "party": "D",
+    "usd": 237398.24000000002,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1442,
+    "bio": "H001087",
+    "name": "Katie Hill",
+    "party": "D",
+    "usd": 236287.95999999996,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1443,
+    "bio": "L000586",
+    "name": "Al Lawson, Jr.",
+    "party": "D",
+    "usd": 236193.85,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1444,
+    "bio": "A000364",
+    "name": "John Adler",
+    "party": "D",
+    "usd": 222583.49,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1445,
+    "bio": "C001050",
+    "name": "Dennis Cardoza",
+    "party": "D",
+    "usd": 205400.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1446,
+    "bio": "K000188",
+    "name": "Ron Kind",
+    "party": "D",
+    "usd": 182287.38,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1447,
+    "bio": "T000204",
+    "name": "James Thompson",
+    "party": "D",
+    "usd": 65000.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1448,
+    "bio": "G000462",
+    "name": "John Griffin",
+    "party": "D",
+    "usd": 60173.64,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1449,
+    "bio": "S001157",
+    "name": "David Scott",
+    "party": "D",
+    "usd": 56045.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1450,
+    "bio": "M001175",
+    "name": "Walter Minnick",
+    "party": "D",
+    "usd": 48139.08,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1451,
+    "bio": "G000410",
+    "name": "Gene Green",
+    "party": "D",
+    "usd": 40955.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1452,
+    "bio": "C000705",
+    "name": "Kent Conrad",
+    "party": "D",
+    "usd": 32444.86,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1453,
+    "bio": "B001258",
+    "name": "Nancy Boyda",
+    "party": "D",
+    "usd": 31875.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1454,
+    "bio": "D000500",
+    "name": "Daniel Driscoll",
+    "party": "D",
+    "usd": 31500.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1455,
+    "bio": "I000057",
+    "name": "Steve Israel",
+    "party": "D",
+    "usd": 25021.92,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1456,
+    "bio": "R000602",
+    "name": "Kathleen M. Rice",
+    "party": "D",
+    "usd": 25000.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1457,
+    "bio": "S000770",
+    "name": "Debbie Stabenow",
+    "party": "D",
+    "usd": 22844.62,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1458,
+    "bio": "D000627",
+    "name": "Val Butler Demings",
+    "party": "D",
+    "usd": 13275.06,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1459,
+    "bio": "B001231",
+    "name": "Shelley Berkley",
+    "party": "D",
+    "usd": 10174.739999999998,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1460,
+    "bio": "D000482",
+    "name": "Michael F. Doyle",
+    "party": "D",
+    "usd": 4437.650000000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1461,
+    "bio": "M001148",
+    "name": "Kendrick Meek",
+    "party": "D",
+    "usd": 1571.58,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1462,
+    "bio": "R000572",
+    "name": "Mike Rogers",
+    "party": "R",
+    "usd": 108965008.43999998,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1463,
+    "bio": "P000612",
+    "name": "David Perdue",
+    "party": "R",
+    "usd": 65438175.879999995,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1464,
+    "bio": "M001197",
+    "name": "Martha McSally",
+    "party": "R",
+    "usd": 35305105.18,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1465,
+    "bio": "H001041",
+    "name": "Dean Heller",
+    "party": "R",
+    "usd": 30978928.849999998,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1466,
+    "bio": "S001078",
+    "name": "John Sununu",
+    "party": "R",
+    "usd": 28806398.199999996,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1467,
+    "bio": "S001135",
+    "name": "Michelle Steel",
+    "party": "R",
+    "usd": 25536659.32,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1468,
+    "bio": "T000461",
+    "name": "Patrick J. Toomey",
+    "party": "R",
+    "usd": 24346867.51,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1469,
+    "bio": "D000621",
+    "name": "Ron DeSantis",
+    "party": "R",
+    "usd": 23158489.03,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1470,
+    "bio": "H001084",
+    "name": "Yvette Herrell",
+    "party": "R",
+    "usd": 22332365.730000008,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1471,
+    "bio": "G000562",
+    "name": "Cory Gardner",
+    "party": "R",
+    "usd": 21749282.040000003,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1472,
+    "bio": "B001310",
+    "name": "Mike Braun",
+    "party": "R",
+    "usd": 21346687.229999997,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1473,
+    "bio": "G000061",
+    "name": "Mike Garcia",
+    "party": "R",
+    "usd": 20702660.450000007,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1474,
+    "bio": "H001055",
+    "name": "Joseph J. Heck",
+    "party": "R",
+    "usd": 19967512.74,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1475,
+    "bio": "D000633",
+    "name": "John S. Duarte",
+    "party": "R",
+    "usd": 19038278.730000004,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1476,
+    "bio": "M001221",
+    "name": "Marcus J. Molinaro",
+    "party": "R",
+    "usd": 17909382.439999998,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1477,
+    "bio": "A000368",
+    "name": "Kelly Ayotte",
+    "party": "R",
+    "usd": 17905205.53,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1478,
+    "bio": "C001077",
+    "name": "Mike Coffman",
+    "party": "R",
+    "usd": 16794250.470000003,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1479,
+    "bio": "P000611",
+    "name": "Bruce Poliquin",
+    "party": "R",
+    "usd": 13641027.849999998,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1480,
+    "bio": "D000619",
+    "name": "Rodney Davis",
+    "party": "R",
+    "usd": 13105629.1,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1481,
+    "bio": "D000632",
+    "name": "Anthony D\u2019Esposito",
+    "party": "R",
+    "usd": 12629834.3,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1482,
+    "bio": "Y000066",
+    "name": "David Young",
+    "party": "R",
+    "usd": 12465594.75,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1483,
+    "bio": "R000103",
+    "name": "Matthew M. Rosendale, Sr.",
+    "party": "R",
+    "usd": 12370940.649999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1484,
+    "bio": "C000266",
+    "name": "Steve Chabot",
+    "party": "R",
+    "usd": 11526299.820000002,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1485,
+    "bio": "L000594",
+    "name": "Kelly Loeffler",
+    "party": "R",
+    "usd": 11387753.42,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1486,
+    "bio": "H001078",
+    "name": "Karen C. Handel",
+    "party": "R",
+    "usd": 11105089.540000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1487,
+    "bio": "C001135",
+    "name": "Lori Chavez-DeRemer",
+    "party": "R",
+    "usd": 11076410.570000002,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1488,
+    "bio": "D000613",
+    "name": "Robert J. Dold",
+    "party": "R",
+    "usd": 10670811.929999998,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1489,
+    "bio": "C001107",
+    "name": "Carlos Curbelo",
+    "party": "R",
+    "usd": 10401486.909999998,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1490,
+    "bio": "K000386",
+    "name": "John Katko",
+    "party": "R",
+    "usd": 10189559.36,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1491,
+    "bio": "C001105",
+    "name": "Barbara Comstock",
+    "party": "R",
+    "usd": 9812158.199999997,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1492,
+    "bio": "B001135",
+    "name": "Richard Burr",
+    "party": "R",
+    "usd": 9448572.11,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1493,
+    "bio": "H001088",
+    "name": "Jim Hagedorn",
+    "party": "R",
+    "usd": 9324532.71,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1494,
+    "bio": "D000612",
+    "name": "Jeff Denham",
+    "party": "R",
+    "usd": 9256836.31,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1495,
+    "bio": "W000828",
+    "name": "Brandon Williams",
+    "party": "R",
+    "usd": 8887317.850000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1496,
+    "bio": "P000449",
+    "name": "Rob Portman",
+    "party": "R",
+    "usd": 8734320.01,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1497,
+    "bio": "B000575",
+    "name": "Roy Blunt",
+    "party": "R",
+    "usd": 7855697.500000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1498,
+    "bio": "F000464",
+    "name": "John J. Faso",
+    "party": "R",
+    "usd": 7617774.75,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1499,
+    "bio": "K000387",
+    "name": "Stephen Knight",
+    "party": "R",
+    "usd": 7172046.399999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1500,
+    "bio": "F000473",
+    "name": "Mayra Flores",
+    "party": "R",
+    "usd": 6914883.459999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1501,
+    "bio": "H001073",
+    "name": "Will Hurd",
+    "party": "R",
+    "usd": 6911287.529999998,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1502,
+    "bio": "L000401",
+    "name": "George Logan",
+    "party": "R",
+    "usd": 6534718.36,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1503,
+    "bio": "G000359",
+    "name": "Lindsey Graham",
+    "party": "R",
+    "usd": 6505986.53,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1504,
+    "bio": "F000444",
+    "name": "Jeff Flake",
+    "party": "R",
+    "usd": 6503070.29,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1505,
+    "bio": "J000297",
+    "name": "Evan H. Jenkins",
+    "party": "R",
+    "usd": 6417078.42,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1506,
+    "bio": "R000571",
+    "name": "Denny Rehberg",
+    "party": "R",
+    "usd": 6354055.67,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1507,
+    "bio": "H001070",
+    "name": "Cresent Hardy",
+    "party": "R",
+    "usd": 6146141.46,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1508,
+    "bio": "J000296",
+    "name": "David W. Jolly",
+    "party": "R",
+    "usd": 6114217.470000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1509,
+    "bio": "G000570",
+    "name": "Frank C. Guinta",
+    "party": "R",
+    "usd": 6031183.75,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1510,
+    "bio": "P000594",
+    "name": "Erik Paulsen",
+    "party": "R",
+    "usd": 6020386.11,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1511,
+    "bio": "M001193",
+    "name": "Thomas MacArthur",
+    "party": "R",
+    "usd": 6002670.2200000025,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1512,
+    "bio": "Z000017",
+    "name": "Lee M. Zeldin",
+    "party": "R",
+    "usd": 5969151.04,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1513,
+    "bio": "L000587",
+    "name": "Jason Lewis",
+    "party": "R",
+    "usd": 5872178.789999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1514,
+    "bio": "O000164",
+    "name": "Doug Ose",
+    "party": "R",
+    "usd": 5747864.859999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1515,
+    "bio": "S001182",
+    "name": "Robert T. Schilling",
+    "party": "R",
+    "usd": 5696432.38,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1516,
+    "bio": "G000594",
+    "name": "Tony Gonzales",
+    "party": "R",
+    "usd": 5469695.1,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1517,
+    "bio": "S001186",
+    "name": "Steve Southerland II",
+    "party": "R",
+    "usd": 5337036.980000001,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1518,
+    "bio": "R000409",
+    "name": "Dana Rohrabacher",
+    "party": "R",
+    "usd": 5179657.12,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1519,
+    "bio": "R000580",
+    "name": "Peter J. Roskam",
+    "party": "R",
+    "usd": 5130418.75,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1520,
+    "bio": "A000121",
+    "name": "George Allen",
+    "party": "R",
+    "usd": 5045657.649999999,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1521,
+    "bio": "V000137",
+    "name": "J.D. Vance",
+    "party": "R",
+    "usd": 4861450.2700000005,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1522,
+    "bio": "P000256",
+    "name": "Samuel Peters",
+    "party": "R",
+    "usd": 4505687.54,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1523,
+    "bio": "T000477",
+    "name": "Scott Taylor",
+    "party": "R",
+    "usd": 4257705.850000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1524,
+    "bio": "R000586",
+    "name": "James B. Renacci",
+    "party": "R",
+    "usd": 4095874.4700000007,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1525,
+    "bio": "B001272",
+    "name": "Rick Berg",
+    "party": "R",
+    "usd": 4035702.4899999998,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1526,
+    "bio": "L000567",
+    "name": "Leonard Lance",
+    "party": "R",
+    "usd": 4003537.3600000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1527,
+    "bio": "G000548",
+    "name": "Scott Garrett",
+    "party": "R",
+    "usd": 3801737.41,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1528,
+    "bio": "B001268",
+    "name": "Scott P. Brown",
+    "party": "R",
+    "usd": 3767949.9499999993,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1529,
+    "bio": "B001294",
+    "name": "Rod Blum",
+    "party": "R",
+    "usd": 3733345.999999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1530,
+    "bio": "M001186",
+    "name": "Peter Meijer",
+    "party": "R",
+    "usd": 3703427.99,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1531,
+    "bio": "C001082",
+    "name": "Francisco \"Quico\" Canseco",
+    "party": "R",
+    "usd": 3689586.3499999996,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1532,
+    "bio": "H001054",
+    "name": "Nan A. S. Hayworth",
+    "party": "R",
+    "usd": 3628273.2199999997,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1533,
+    "bio": "G000569",
+    "name": "Michael G. Grimm",
+    "party": "R",
+    "usd": 3590454.1799999997,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1534,
+    "bio": "B000220",
+    "name": "Charles F. Bass",
+    "party": "R",
+    "usd": 3519005.39,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1535,
+    "bio": "C001086",
+    "name": "Chip Cravaack",
+    "party": "R",
+    "usd": 3412646.76,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1536,
+    "bio": "Y000063",
+    "name": "Kevin Yoder",
+    "party": "R",
+    "usd": 3378081.5900000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1537,
+    "bio": "C000567",
+    "name": "Thad Cochran",
+    "party": "R",
+    "usd": 3373831.6699999995,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1538,
+    "bio": "W000807",
+    "name": "Allen B. West",
+    "party": "R",
+    "usd": 3280589.459999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1539,
+    "bio": "B001271",
+    "name": "Dan Benishek",
+    "party": "R",
+    "usd": 3274315.540000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1540,
+    "bio": "C001048",
+    "name": "John Abney Culberson",
+    "party": "R",
+    "usd": 3126297.71,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1541,
+    "bio": "W000824",
+    "name": "Steve Watkins",
+    "party": "R",
+    "usd": 3121302.07,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1542,
+    "bio": "H001059",
+    "name": "Randy Hultgren",
+    "party": "R",
+    "usd": 3085986.6800000006,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1543,
+    "bio": "J000292",
+    "name": "Bill Johnson",
+    "party": "R",
+    "usd": 3082128.9699999997,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1544,
+    "bio": "T000470",
+    "name": "Scott R. Tipton",
+    "party": "R",
+    "usd": 3079374.14,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1545,
+    "bio": "D000614",
+    "name": "Sean P. Duffy",
+    "party": "R",
+    "usd": 3040815.0300000007,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1546,
+    "bio": "B001293",
+    "name": "Mike Bishop",
+    "party": "R",
+    "usd": 3022588.74,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1547,
+    "bio": "W000820",
+    "name": "Mimi Walters",
+    "party": "R",
+    "usd": 2945361.5100000007,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1548,
+    "bio": "B000461",
+    "name": "Brian P. Bilbray",
+    "party": "R",
+    "usd": 2884631.5599999996,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1549,
+    "bio": "R000595",
+    "name": "Marco Rubio",
+    "party": "R",
+    "usd": 2858063.82,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1550,
+    "bio": "H001056",
+    "name": "Jaime Herrera Beutler",
+    "party": "R",
+    "usd": 2674443.62,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1551,
+    "bio": "R000598",
+    "name": "Keith J. Rothfus",
+    "party": "R",
+    "usd": 2657330.02,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1552,
+    "bio": "G000564",
+    "name": "Christopher P. Gibson",
+    "party": "R",
+    "usd": 2535292.18,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1553,
+    "bio": "B001232",
+    "name": "Judy Biggert",
+    "party": "R",
+    "usd": 2433036.69,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1554,
+    "bio": "G000595",
+    "name": "Bob Good",
+    "party": "R",
+    "usd": 2405174.56,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1555,
+    "bio": "L000111",
+    "name": "Tom Latham",
+    "party": "R",
+    "usd": 2309990.35,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1556,
+    "bio": "L000517",
+    "name": "Daniel E. Lungren",
+    "party": "R",
+    "usd": 2301391.62,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1557,
+    "bio": "L000584",
+    "name": "Mia B. Love",
+    "party": "R",
+    "usd": 2219518.62,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1558,
+    "bio": "C001092",
+    "name": "Chris Collins",
+    "party": "R",
+    "usd": 2180072.87,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1559,
+    "bio": "S001222",
+    "name": "George Santos",
+    "party": "R",
+    "usd": 1925458.25,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1560,
+    "bio": "B001290",
+    "name": "Dave Brat",
+    "party": "R",
+    "usd": 1911282.2,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1561,
+    "bio": "H001074",
+    "name": "Trey Hollingsworth",
+    "party": "R",
+    "usd": 1885903.2200000002,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1562,
+    "bio": "I000055",
+    "name": "Johnny Isakson",
+    "party": "R",
+    "usd": 1814864.37,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1563,
+    "bio": "B001274",
+    "name": "Mo Brooks",
+    "party": "R",
+    "usd": 1764099.8800000004,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1564,
+    "bio": "M001180",
+    "name": "David B. McKinley",
+    "party": "R",
+    "usd": 1738305.8,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1565,
+    "bio": "Y000033",
+    "name": "Don Young",
+    "party": "R",
+    "usd": 1727598.02,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1566,
+    "bio": "G000563",
+    "name": "Bob Gibbs",
+    "party": "R",
+    "usd": 1720501.13,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1567,
+    "bio": "B001311",
+    "name": "Dan Bishop",
+    "party": "R",
+    "usd": 1703258.99,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1568,
+    "bio": "M000689",
+    "name": "John L. Mica",
+    "party": "R",
+    "usd": 1633044.8400000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1569,
+    "bio": "C001054",
+    "name": "Jerry L. Carl",
+    "party": "R",
+    "usd": 1613320.59,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1570,
+    "bio": "H000807",
+    "name": "John Hostettler",
+    "party": "R",
+    "usd": 1567918.7400000002,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1571,
+    "bio": "J000141",
+    "name": "Jacob Johnson",
+    "party": "R",
+    "usd": 1558883.77,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1572,
+    "bio": "R000591",
+    "name": "Martha Roby",
+    "party": "R",
+    "usd": 1483466.07,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1573,
+    "bio": "T000459",
+    "name": "Lee Terry",
+    "party": "R",
+    "usd": 1452873.5,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1574,
+    "bio": "R000590",
+    "name": "David Rivera",
+    "party": "R",
+    "usd": 1439293.46,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1575,
+    "bio": "B001228",
+    "name": "Mary Bono Mack",
+    "party": "R",
+    "usd": 1419336.41,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1576,
+    "bio": "B001276",
+    "name": "Ann Marie Buerkle",
+    "party": "R",
+    "usd": 1398960.1900000002,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1577,
+    "bio": "M001195",
+    "name": "Alexander X. Mooney",
+    "party": "R",
+    "usd": 1359577.1300000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1578,
+    "bio": "R000615",
+    "name": "Mitt Romney",
+    "party": "R",
+    "usd": 1335656.98,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1579,
+    "bio": "H001053",
+    "name": "Vicky Hartzler",
+    "party": "R",
+    "usd": 1309150.4900000002,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1580,
+    "bio": "K000360",
+    "name": "Mark Kirk",
+    "party": "R",
+    "usd": 1308792.69,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1581,
+    "bio": "D000611",
+    "name": "Charles Djou",
+    "party": "R",
+    "usd": 1304253.4000000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1582,
+    "bio": "W000813",
+    "name": "Jackie Walorski",
+    "party": "R",
+    "usd": 1283734.3299999998,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1583,
+    "bio": "W000819",
+    "name": "Mark Walker",
+    "party": "R",
+    "usd": 1205710.01,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1584,
+    "bio": "M001182",
+    "name": "Mick Mulvaney",
+    "party": "R",
+    "usd": 1124024.44,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1585,
+    "bio": "R000589",
+    "name": "E. Scott Rigell",
+    "party": "R",
+    "usd": 1062373.18,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1586,
+    "bio": "B001297",
+    "name": "Ken Buck",
+    "party": "R",
+    "usd": 1025862.77,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1587,
+    "bio": "R000585",
+    "name": "Tom Reed",
+    "party": "R",
+    "usd": 1023816.1699999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1588,
+    "bio": "G000377",
+    "name": "Kay Granger",
+    "party": "R",
+    "usd": 1014685.2600000002,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1589,
+    "bio": "H001051",
+    "name": "Richard L. Hanna",
+    "party": "R",
+    "usd": 1008038.2,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1590,
+    "bio": "L000504",
+    "name": "Richard G. Lugar",
+    "party": "R",
+    "usd": 970496.23,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1591,
+    "bio": "N000186",
+    "name": "Alan Nunnelee",
+    "party": "R",
+    "usd": 966806.58,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1592,
+    "bio": "M001181",
+    "name": "Patrick Meehan",
+    "party": "R",
+    "usd": 950105.0199999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1593,
+    "bio": "F000451",
+    "name": "Michael G. Fitzpatrick",
+    "party": "R",
+    "usd": 889252.95,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1594,
+    "bio": "S000051",
+    "name": "Mark Sanford",
+    "party": "R",
+    "usd": 885176.35,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1595,
+    "bio": "M001139",
+    "name": "Gary G. Miller",
+    "party": "R",
+    "usd": 794852.37,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1596,
+    "bio": "E000291",
+    "name": "Renee L. Ellmers",
+    "party": "R",
+    "usd": 787810.0499999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1597,
+    "bio": "K000362",
+    "name": "Steve King",
+    "party": "R",
+    "usd": 781809.72,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1598,
+    "bio": "C001106",
+    "name": "Ryan A. Costello",
+    "party": "R",
+    "usd": 778734.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1599,
+    "bio": "R000307",
+    "name": "Pat Roberts",
+    "party": "R",
+    "usd": 718309.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1600,
+    "bio": "S001210",
+    "name": "Ross Spano",
+    "party": "R",
+    "usd": 701608.85,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1601,
+    "bio": "B001269",
+    "name": "Lou Barletta",
+    "party": "R",
+    "usd": 670576.9600000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1602,
+    "bio": "U000031",
+    "name": "Fred Upton",
+    "party": "R",
+    "usd": 659480.9199999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1603,
+    "bio": "R000594",
+    "name": "Jon Runyan",
+    "party": "R",
+    "usd": 653865.4400000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1604,
+    "bio": "F000461",
+    "name": "Bill Flores",
+    "party": "R",
+    "usd": 627002.3800000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1605,
+    "bio": "M001179",
+    "name": "Tom Marino",
+    "party": "R",
+    "usd": 606070.2,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1606,
+    "bio": "H001060",
+    "name": "Robert Hurt",
+    "party": "R",
+    "usd": 593713.4099999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1607,
+    "bio": "S000170",
+    "name": "George Scott",
+    "party": "R",
+    "usd": 583817.11,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1608,
+    "bio": "G000579",
+    "name": "Mike Gallagher",
+    "party": "R",
+    "usd": 551075.05,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1609,
+    "bio": "B001275",
+    "name": "Larry Bucshon",
+    "party": "R",
+    "usd": 516482.1,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1610,
+    "bio": "W000823",
+    "name": "Michael Waltz",
+    "party": "R",
+    "usd": 499931.69999999995,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1611,
+    "bio": "P000588",
+    "name": "Stevan Pearce",
+    "party": "R",
+    "usd": 488496.43,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1612,
+    "bio": "K000016",
+    "name": "John Kasich",
+    "party": "R",
+    "usd": 467027.61000000004,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1613,
+    "bio": "N000054",
+    "name": "Mark Neumann",
+    "party": "R",
+    "usd": 458724.89,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1614,
+    "bio": "B001289",
+    "name": "Bradley Byrne",
+    "party": "R",
+    "usd": 421690.0999999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1615,
+    "bio": "T000471",
+    "name": "Robert L. Turner",
+    "party": "R",
+    "usd": 419779.38,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1616,
+    "bio": "N000184",
+    "name": "Kristi L. Noem",
+    "party": "R",
+    "usd": 402595.77,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1617,
+    "bio": "S001202",
+    "name": "Luther Strange",
+    "party": "R",
+    "usd": 400000.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1618,
+    "bio": "D000625",
+    "name": "Daniel M. Donovan, Jr.",
+    "party": "R",
+    "usd": 393486.65,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1619,
+    "bio": "F000465",
+    "name": "A. Drew Ferguson IV",
+    "party": "R",
+    "usd": 386642.4800000001,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1620,
+    "bio": "H001065",
+    "name": "George Holding",
+    "party": "R",
+    "usd": 379002.1,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1621,
+    "bio": "G000584",
+    "name": "Greg Gianforte",
+    "party": "R",
+    "usd": 340000.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1622,
+    "bio": "L000266",
+    "name": "Jake LaTurner",
+    "party": "R",
+    "usd": 317864.22000000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1623,
+    "bio": "S000364",
+    "name": "John Shimkus",
+    "party": "R",
+    "usd": 273489.72000000003,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1624,
+    "bio": "M001192",
+    "name": "Vance M. McAllister",
+    "party": "R",
+    "usd": 258373.72,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1625,
+    "bio": "M001144",
+    "name": "Jeff Miller",
+    "party": "R",
+    "usd": 231112.63,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1626,
+    "bio": "W000811",
+    "name": "Joe Walsh",
+    "party": "R",
+    "usd": 200743.33,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1627,
+    "bio": "R000587",
+    "name": "Reid J. Ribble",
+    "party": "R",
+    "usd": 197973.62,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1628,
+    "bio": "C001104",
+    "name": "Madison Cawthorn",
+    "party": "R",
+    "usd": 187798.97,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1629,
+    "bio": "P000601",
+    "name": "Steven M. Palazzo",
+    "party": "R",
+    "usd": 156326.93,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1630,
+    "bio": "H001048",
+    "name": "Duncan Hunter",
+    "party": "R",
+    "usd": 152000.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1631,
+    "bio": "M001156",
+    "name": "Patrick T. McHenry",
+    "party": "R",
+    "usd": 126626.0,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1632,
+    "bio": "K000363",
+    "name": "John Kline",
+    "party": "R",
+    "usd": 124520.04,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1633,
+    "bio": "T000462",
+    "name": "Patrick J. Tiberi",
+    "party": "R",
+    "usd": 113631.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1634,
+    "bio": "T000479",
+    "name": "Van Taylor",
+    "party": "R",
+    "usd": 112296.94000000002,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1635,
+    "bio": "W000827",
+    "name": "Ron Wright",
+    "party": "R",
+    "usd": 110243.31,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1636,
+    "bio": "A000358",
+    "name": "W. Todd Akin",
+    "party": "R",
+    "usd": 93295.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1637,
+    "bio": "R000601",
+    "name": "John Ratcliffe",
+    "party": "R",
+    "usd": 56244.850000000006,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1638,
+    "bio": "J000020",
+    "name": "Chris Jacobs",
+    "party": "R",
+    "usd": 55997.03,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1639,
+    "bio": "H001057",
+    "name": "Tim Huelskamp",
+    "party": "R",
+    "usd": 54830.28999999999,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1640,
+    "bio": "C001109",
+    "name": "Liz Cheney",
+    "party": "R",
+    "usd": 51084.47,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1641,
+    "bio": "S000320",
+    "name": "Richard C. Shelby",
+    "party": "R",
+    "usd": 32830.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1642,
+    "bio": "W000791",
+    "name": "Greg Walden",
+    "party": "R",
+    "usd": 29820.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1643,
+    "bio": "C001046",
+    "name": "Eric Cantor",
+    "party": "R",
+    "usd": 26125.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1644,
+    "bio": "S001187",
+    "name": "Steve Stivers",
+    "party": "R",
+    "usd": 20691.96,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1645,
+    "bio": "K000141",
+    "name": "Joseph Kerr",
+    "party": "R",
+    "usd": 17272.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1646,
+    "bio": "G000596",
+    "name": "Marjorie Taylor Greene",
+    "party": "R",
+    "usd": 10633.33,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1647,
+    "bio": "R000611",
+    "name": "Denver Riggleman",
+    "party": "R",
+    "usd": 10000.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1648,
+    "bio": "F000460",
+    "name": "Blake Farenthold",
+    "party": "R",
+    "usd": 7937.5,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1649,
+    "bio": "M001159",
+    "name": "Cathy McMorris Rodgers",
+    "party": "R",
+    "usd": 4168.82,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1650,
+    "bio": "W000789",
+    "name": "Heather Wilson",
+    "party": "R",
+    "usd": 1339.09,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1651,
+    "bio": "B000755",
+    "name": "Kevin Brady",
+    "party": "R",
+    "usd": 955.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1652,
+    "bio": "A000360",
+    "name": "Lamar Alexander",
+    "party": "R",
+    "usd": 850.0,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1653,
+    "bio": "S001197",
+    "name": "Ben Sasse",
+    "party": "R",
+    "usd": 777.32,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1654,
+    "bio": "K000220",
+    "name": "Jack Kingston",
+    "party": "R",
+    "usd": 206.97,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1655,
+    "bio": "B001053",
+    "name": "Stephen Bullock",
+    "party": "U",
+    "usd": 17216571.479999997,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1656,
+    "bio": "K000125",
+    "name": "Joseph Kent",
+    "party": "U",
+    "usd": 9206550.930000002,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1657,
+    "bio": "S001191",
+    "name": "Kyrsten Sinema",
+    "party": "I",
+    "usd": 8846222.17,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1658,
+    "bio": "M001183",
+    "name": "Joe Manchin, III",
+    "party": "I",
+    "usd": 7013933.65,
+    "draw": true,
+    "current": false
+  },
+  {
+    "idx": 1659,
+    "bio": "F000263",
+    "name": "James Ford",
+    "party": "U",
+    "usd": 1111666.58,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1660,
+    "bio": "B001129",
+    "name": "Robert Burns",
+    "party": "U",
+    "usd": 1095720.35,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1661,
+    "bio": "S000617",
+    "name": "Thomas Smith",
+    "party": "U",
+    "usd": 504948.38,
+    "draw": false,
+    "current": false
+  },
+  {
+    "idx": 1662,
+    "bio": "A000367",
+    "name": "Justin Amash",
+    "party": "U",
+    "usd": 68886.6,
+    "draw": false,
+    "current": false
+  }
+]

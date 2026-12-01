@@ -1,3 +1,9 @@
 raw/
 *.log
 ie_expenditures_dedup.csv
+# bulky 2024-26 committee transfer dumps (row-level 152MB, all-pair agg 35MB); map-only file is committed
+edges_committee_transfers_2024_2026.csv
+edges_committee_transfers_agg.csv
+# uncompressed working copies; committed as .csv.gz
+edges_ie_spender_to_member_2010_2026.csv
+edges_spender_to_candidate_contrib.csv

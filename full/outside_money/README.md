@@ -72,3 +72,5 @@ No FEC API calls were needed (key unused; never printed).
 
 ## Run log (append-only)
 - 2026-11-22 20:09-20:33 ET: first build. Run 1 included ActBlue/WinRed and was discarded before any outputs were committed (its log is kept as `superpac_match.run1_with_conduits.log`). Run 3 used the apostrophe-fixed org normalizer.
+
+- 2026-12-01 ET: completeness backfill. FEC `independent_expenditure_{2010-2026}.csv` downloaded to `raw/ie_hist/` (append-only; fetch timestamps in `raw/FETCH_MANIFEST.jsonl`). itoth 2024 and 2026 zips added to `money_all/raw/fec_bulk/` (git-ignored). `scripts/build_ie_complete.py` writes `ie_expenditures_dedup_2010_2026.csv.gz`, `edges_ie_spender_to_member_2010_2026.csv.gz` (current *and* historical members), `coverage_audit_map_spenders.csv`, `validation_fairshake.json`, and transfer extracts. Map update is `full/map/v5/`.

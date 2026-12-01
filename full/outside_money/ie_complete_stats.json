@@ -1,0 +1,30 @@
+{
+  "computed_at": "2026-12-01T13:35:34-05:00",
+  "raw_rows": 713839,
+  "raw_by_year": {
+    "2010": 48328,
+    "2012": 113386,
+    "2014": 68234,
+    "2016": 171405,
+    "2018": 45039,
+    "2020": 80766,
+    "2022": 61779,
+    "2024": 73449,
+    "2026": 51453
+  },
+  "dedup_rows": 609505,
+  "usd_all_ok": 16232138858,
+  "usd_to_members": 6405422126,
+  "members_matched": 1068,
+  "current_members": 512,
+  "former_members": 556,
+  "edges_member": 15906,
+  "map_spenders": 56,
+  "transfer_rows": 1123921,
+  "transfer_pairs": 246799,
+  "itoth_cycles": [
+    "2024",
+    "2026"
+  ],
+  "pas2_contrib_rows": 23523
+}
