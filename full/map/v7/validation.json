@@ -1,0 +1,56 @@
+{
+  "ballard_ld2_by_year": {
+    "2023": 17520000.0,
+    "2024": 19340000.0,
+    "2025": 88120000.0,
+    "2026": 98140000.0
+  },
+  "ballard_ld2_total": 223120000.0,
+  "ballard_roster_money_by_year": {
+    "2024": 83178.01999999999,
+    "2026": 113856.53,
+    "2025": 171937.09999999998,
+    "undated": 55322.389999999956,
+    "2023": 63830.0
+  },
+  "brian_money_by_year": {
+    "2023": 25100.0,
+    "2024": 41200.0,
+    "2026": 36000.0,
+    "2025": 93350.0,
+    "undated": 33187.449999999975
+  },
+  "ballard_roster_on_map": 47,
+  "fairshake_spent_ie": 232105013,
+  "fairshake": {
+    "spent_ie": 232105013,
+    "received": 93509995,
+    "xfer_out": 180750000
+  },
+  "qatar": {
+    "money": 0,
+    "fara_ties": 12
+  },
+  "nar": {
+    "KNATIONAL ASSOCIATION REALTORS": {
+      "name": "National Association Of Realtors",
+      "total": 32600000.0,
+      "by_cycle": {
+        "2024": 2000000.0,
+        "2026": 1750000.0
+      }
+    },
+    "SC00488742": {
+      "name": "National Association Of Realtors Congressional F",
+      "total": 1396682213.0,
+      "by_cycle": {
+        "2022": 1000000.0
+      }
+    },
+    "BNATIONAL ASSOCIATION REALTORS": {
+      "name": "National Association Of Realtors",
+      "total": 177500,
+      "by_cycle": {}
+    }
+  }
+}

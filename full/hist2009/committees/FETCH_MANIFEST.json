@@ -1,0 +1,23 @@
+[
+  {
+    "file": "committees-historical.yaml",
+    "bytes": 214181,
+    "sha256": "7ffa1a9845f7cba89f9d1dc1cb5b6311c01f5dc751036583054e06a5f02b53d2",
+    "source": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/committees-historical.yaml",
+    "fetched": "2026-12-01T13:54:31-05:00"
+  },
+  {
+    "file": "committee-membership-current.yaml",
+    "bytes": 293861,
+    "sha256": "b40a529e476547f250234a4f0b35dae3b9bbba6b4bff5589f97924370945a201",
+    "source": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/committee-membership-current.yaml",
+    "fetched": "2026-12-01T13:54:31-05:00"
+  },
+  {
+    "file": "committees-current.yaml",
+    "bytes": 63366,
+    "sha256": "3885591df90465f004695444aca47db88188471542cb35cf8a88f24c8649b4b4",
+    "source": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/committees-current.yaml",
+    "fetched": "2026-12-01T13:54:31-05:00"
+  }
+]

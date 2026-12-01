@@ -1,0 +1,79 @@
+[
+  {
+    "file": "110.xml",
+    "bytes": 336367,
+    "sha256": "e0687a74af6dd3f809ce3fc384dba8d3683a38d62616510aed7638037d747ede",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/110.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "111.xml",
+    "bytes": 254777,
+    "sha256": "14cbf0e85550cb5f494e4e828b2f848f9d8d569afdde9584b51263b1cc9506ce",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/111.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "112.xml",
+    "bytes": 137331,
+    "sha256": "9ae24084ea57f8f77586fab43d0d80772543ce81021ae1b5516cb6f141c4de6c",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/112.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "113.xml",
+    "bytes": 128162,
+    "sha256": "1ae85a18f7f7ec458226dd7ec651c643743fc10df31b60394c455fa11d5aeb2e",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/113.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "114.xml",
+    "bytes": 129010,
+    "sha256": "61704a31d25faf9ed583f5fcf2d691c418aec43db7e297cd80b49e711adffd45",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/114.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "115.xml",
+    "bytes": 131410,
+    "sha256": "d4b685818a22ff2a3ad23e8731fcc38ca12851ca2e0a685248332e51a161d2e6",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/115.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "116.xml",
+    "bytes": 132079,
+    "sha256": "76667794c0aad97a1d30eda73251b62ca95def2689b99d2a24996f574465af36",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/116.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "117.xml",
+    "bytes": 136712,
+    "sha256": "4853d526561043b6ee408eb825b56a1c5967121d5592c41ed59ff5ed2dcb800e",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/117.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "118.xml",
+    "bytes": 131456,
+    "sha256": "bbdb51d766bf08ee8bcbe89fac0e4a35d4ba035e3b01fcef4e27ffadeb824b62",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/118.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "119.xml",
+    "bytes": 133052,
+    "sha256": "8f66f205a63fd11142010ca712bebeeb616f618bbf8e7f92b69962b55a2fa347",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/119.xml",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  },
+  {
+    "file": "README.md",
+    "bytes": 267,
+    "sha256": "a26431d987b4c86e5a08a20b9c46424069d0a33bd3a2b7cd66409bf4c68a1f05",
+    "source": "https://raw.githubusercontent.com/govtrack/historical-committee-membership/main/README.md",
+    "fetched": "2026-12-01T13:55:22-05:00"
+  }
+]

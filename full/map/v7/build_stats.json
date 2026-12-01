@@ -1,0 +1,61 @@
+{
+  "contribs": {
+    "fec_rows": 24422,
+    "fec_usd": 28710053.0,
+    "ld203_rows": 13490,
+    "ld203_usd": 17094741.799999997,
+    "pac_rows": 5666,
+    "pac_usd": 9169743.409999996,
+    "jfc_usd": 2976572.2499999874,
+    "pacind_usd": 1874390.7799999712
+  },
+  "typ50": {
+    "new_K": 11755,
+    "q_rows": 115926,
+    "income": 5422589379.58,
+    "pairs": 14907
+  },
+  "lift": {
+    "typ4": 8283727.0,
+    "typ42": 2918.0
+  },
+  "committees": {
+    "bio_not_on_map": 2682,
+    "assign": 8989,
+    "subassign": 16796,
+    "chair": 526,
+    "new_H": 27,
+    "c111": 1,
+    "c112": 1,
+    "c113": 1,
+    "c114": 1,
+    "c115": 1,
+    "c116": 1,
+    "c117": 1,
+    "c118": 1,
+    "c119": 1
+  },
+  "pas2_oth": {
+    "pas2_usd": 2888067108.0,
+    "pas2_rows": 30535,
+    "oth_usd": 350666180.0,
+    "oth_rows": 697
+  },
+  "obama": {
+    "pool": 949,
+    "ambiguous_names": 6,
+    "rows_scanned": 6210115,
+    "matches": 62
+  },
+  "emit": {
+    "computed_at": "2026-12-01T14:38:39-05:00",
+    "nodes": 14612,
+    "n_E": 7375,
+    "n_X": 59221,
+    "n_DT": 41967,
+    "row_bytes": 695226,
+    "es_bytes": 96275,
+    "ixe_bytes": 798790,
+    "dt_bytes": 667209
+  }
+}
