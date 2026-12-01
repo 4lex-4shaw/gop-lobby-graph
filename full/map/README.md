@@ -43,3 +43,11 @@ boards/, legislative/, executive/, ethics/ and state_events/ on top of money_all
   regulations.gov comments are a sample; OpenSecrets / FollowTheMoney / Political Party Time unavailable, LegiStorm paywalled;
   990 donors redacted; FARA counts are mentions, not meetings; 990 former-member matches ~75–80% precise (indexed, not drawn);
   Jim Justice's Blackstone Energy holding excluded.
+
+## v3: multi-select spheres, indexed ties, unified colours (2026-12-01 ET) — `v3/`
+
+Same Page. Search results can be multi-selected (toggles, select all, chips, shift/Ctrl/⌘-click); the map highlights the union of
+the selections' ties and neighbours, marks shared neighbours, and a combined panel lists ties per selection with money per
+selection and a combined total that counts each tie once. 271 indexed-only entities now carry capped ties (`map_v3_indexed.json`)
+and are drawn beside their neighbours while selected. Node and tie colours now use one colour per layer family, with party
+colours only on people. Details, palette and test results in `v3/NOTES.md`.
