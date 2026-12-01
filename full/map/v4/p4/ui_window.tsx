@@ -1,0 +1,6 @@
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 12, alignItems: "flex-end" }}>
+          <div style={{ minWidth: 170 }}><Select label="Time window (ties and money)" value={wp} onChange={(v: string) => setPreset(v)} options={[{ value: "all", label: "All time" }, { value: "c24", label: "2024 cycle (2023–24)" }, { value: "c26", label: "2026 cycle (2025–26)" }, { value: "y23", label: "2023" }, { value: "y24", label: "2024" }, { value: "y25", label: "2025" }, { value: "y26", label: "2026" }, { value: "custom", label: "Custom months" }]} /></div>
+          <div style={{ minWidth: 120 }}><Select label="From" value={wFrom} onChange={(v: string) => { setWp("custom"); setWFrom(v); if (MONTHS.indexOf(v) > MONTHS.indexOf(wTo)) setWTo(v); }} options={MONTHS} /></div>
+          <div style={{ minWidth: 120 }}><Select label="To" value={wTo} onChange={(v: string) => { setWp("custom"); setWTo(v); if (MONTHS.indexOf(v) < MONTHS.indexOf(wFrom)) setWFrom(v); }} options={MONTHS} /></div>
+          <span style={{ color: theme.text.secondary, fontSize: 13, flex: "1 1 260px" }}>{allTime ? "All dated and undated ties are shown." : `Money and dated ties count only what falls in ${winLabel}; undated ties stay and are marked Undated.`}</span>
+        </div>

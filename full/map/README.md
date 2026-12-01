@@ -51,3 +51,10 @@ the selections' ties and neighbours, marks shared neighbours, and a combined pan
 selection and a combined total that counts each tie once. 271 indexed-only entities now carry capped ties (`map_v3_indexed.json`)
 and are drawn beside their neighbours while selected. Node and tie colours now use one colour per layer family, with party
 colours only on people. Details, palette and test results in `v3/NOTES.md`.
+
+## v4: drawn connections, selection money, partisan layout, time window (2026-12-01 ET) — `v4/`
+- Selecting entities draws their ties above the dimmed map, in each tie family's colour, with their neighbours lit. Ties below the confidence filter are added for the selection by default and drawn dashed and faded (the toggle turns this off). An empty selection view always comes with an explanation and buttons to widen it.
+- Money banner: the total for the selection (each tie counted once), a figure per selection, a breakdown by confidence, and notes on undated or out-of-window ties. It follows the filters and the time window.
+- Layout (`s9_layout.py` -> `map_v4_layout.json`): a Democratic bubble on the left, a Republican bubble on the right, and a middle band. Node size grows with log money. Nodes with more same-party ties sit closer to the bubble centre. Non-partisan entities are placed by the lean of their ties (|lean| >= 0.33), otherwise in the middle. Positions are precomputed and deterministic; the method is written up on the Page.
+- Time window (`s8_dated.py` -> `map_v4_dated.json`; `enc_dated.py` -> `dated_enc.txt`): monthly series per tie, from FEC/LD-203/LD-2/FARA/IE/990/travel/X dates, scaled to the tie's capped value ($7K cap and half weights are applied per item before bucketing). Undated ties stay in every window and are marked undated. Holdings (undated money) are left out of windowed totals except in "all time".
+- `page_v4.canvas.tsx` is the exact Page source (335,605 bytes). Tests are in `v4/NOTES.md`.
