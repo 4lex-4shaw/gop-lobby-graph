@@ -67,3 +67,8 @@
 {"collected_at":"2026-12-01T11:20:00-05:00","batch":14,"lobbyist":"ASHLEY GUNN","status":"no_match","handle":"","evidence":"search only, no tie; cand ashleyy_gunn, ashley.gunnn (unvisited)"}
 {"collected_at":"2026-12-01T11:20:00-05:00","batch":14,"lobbyist":"BENJAMIN HOWARD","status":"no_match","handle":"","evidence":"thebenhoward is film director, not him; cand howard.benjamin, benjaminthoward (unvisited)"}
 {"collected_at":"2026-12-01T11:20:00-05:00","batch":14,"lobbyist":"THOMAS SHIPMAN","status":"no_match","handle":"","evidence":"search only, no tie; cand thomas.shipman, thomasshipman (unvisited)"}
+{"collected_at":"2026-12-02T11:20:00-05:00","batch":15,"lobbyist":"JOHN O'NEILL","status":"no_match","handle":"","evidence":"common-name results only, none visited; cand jxhn.oneill, john__oneill"}
+{"collected_at":"2026-12-02T11:20:00-05:00","batch":15,"lobbyist":"WILLIAM MOSCHELLA","status":"no_match","handle":"","evidence":"moschella_william private, UGA rower, not him; cand william.strange.moschella, williammoschella (unvisited)"}
+{"collected_at":"2026-12-02T11:20:00-05:00","batch":15,"lobbyist":"ROBERT CHAMBERLIN","status":"no_match","handle":"","evidence":"bob_chamberlin private, no tie; cand bob_chamberlin, bob.chamberlin"}
+{"collected_at":"2026-12-02T11:20:00-05:00","batch":15,"lobbyist":"JON GANS","status":"no_match","handle":"","evidence":"jon_gans public 19 posts empty bio, no tie to Polaris/DC; posts unread; cand jon_gans, jon.gans"}
+{"collected_at":"2026-12-02T11:20:00-05:00","batch":15,"lobbyist":"DAVID SCHIAPPA","status":"no_match","handle":"","evidence":"david_schiappa private 0 posts no bio, no tie; cand david_schiappa, schiappadavid"}
