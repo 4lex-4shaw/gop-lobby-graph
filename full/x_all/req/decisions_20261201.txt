@@ -1,0 +1,77 @@
+1717521474053984643|154109|accept|shoutout|"podcast is live with Congressman Bob Good"; same person (former Rep. Bob Good, Bob Good LLC); podcast guest; text
+1667279704590790656|154109|accept|shoutout|"podcast is live with ... Rep. Bob Good (R-VA)"; same person (former Rep. Bob Good, Bob Good LLC); podcast guest; text
+1767189140112548148|139942|accept|shoutout|thanks "@TebowFoundation @TimTebow & Camille Cooper" for advocacy, plans legislation; likely same person (Tebow Foundation government affairs; LD-203 filer); policy advocacy; text
+1853214252183515550|153074|reject||namesake: First Lady Catherine Johnson of New Hope Missionary Baptist Church, not the Skookum Educational Programs lobbyist
+1801999562518773985|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1799111450889424996|154109|accept|mention|"Bob Good = based"; same person (former Rep. Bob Good, Bob Good LLC); praise; text
+1795656713863061544|154109|accept|shoutout|"I wholeheartedly support Bob Good"; same person (former Rep. Bob Good, Bob Good LLC); endorsement; text
+1770118605277131019|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1810730019246764490|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1810653261377970190|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1806096354638274577|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1806095806061047876|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1802796338247262427|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1958528197332545650|154109|accept|shoutout|"I enjoyed going on the Good for America podcast with Bob Good"; same person (former Rep. Bob Good, Bob Good LLC); podcast guest; text
+1782014766334001249|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1760500947233472563|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1750874579768062338|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1750545370826887346|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1750382196647411955|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1750243090068066462|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1749517931837297134|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1709992519885353361|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1774790063223656827|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1715415022724153844|154109|accept|not_relationship|same person (Rep./former Rep. Bob Good, Bob Good LLC) in primary attacks, satire or vote commentary; no relationship evidence
+1729900408892510718|139919|reject||namesake: Martin County Sheriff William Snyder, not the Leavitt Partners lobbyist
+2019207948162003306|142632|accept|shoutout|Speaker endorsement: "Mike LiPetri ... As a former Assemblyman and attorney"; likely same person (former NY Assemblyman, Park Strategies); endorsement; text
+2069599524369109033|142632|accept|mention|"Congratulations, Mike LiPetri! #NY03"; likely same person (former NY Assemblyman, Park Strategies); primary congratulations; text
+1813028255521259899|141803|reject||false match: "Bill Riley Talent" stage at Iowa fairs, not the lobbyist
+2113699546098254108|61413|reject||false match: insulin advocate Nicole Smith-Holt, not the Miller & Wenhold lobbyist
+2112585894095986808|61413|reject||false match: insulin advocate Nicole Smith-Holt, not the Miller & Wenhold lobbyist
+2112203184403882004|61413|reject||false match: insulin advocate Nicole Smith-Holt, not the Miller & Wenhold lobbyist
+2111928296564756901|61413|reject||false match: insulin advocate Nicole Smith-Holt, not the Miller & Wenhold lobbyist
+1891513638365659566|93655|150120|accept|not_relationship|same person (former Gov. Bob McDonnell, The McDonnell Group) cited in Jack Smith/DOJ commentary; no relationship evidence
+1713956290286743841|93655|150120|accept|not_relationship|same person (former Gov. Bob McDonnell, The McDonnell Group) cited in Jack Smith/DOJ commentary; no relationship evidence
+1687213929188261892|93655|150120|accept|not_relationship|same person (former Gov. Bob McDonnell, The McDonnell Group) cited in Jack Smith/DOJ commentary; no relationship evidence
+1687095374937219072|93655|150120|accept|not_relationship|same person (former Gov. Bob McDonnell, The McDonnell Group) cited in Jack Smith/DOJ commentary; no relationship evidence
+1643959693776232449|93655|150120|accept|not_relationship|same person (former Gov. Bob McDonnell, The McDonnell Group) cited in Jack Smith/DOJ commentary; no relationship evidence
+1597618607487213568|93655|150120|accept|not_relationship|same person (former Gov. Bob McDonnell, The McDonnell Group) cited in Jack Smith/DOJ commentary; no relationship evidence
+1597367253208420354|93655|150120|accept|not_relationship|same person (former Gov. Bob McDonnell, The McDonnell Group) cited in Jack Smith/DOJ commentary; no relationship evidence
+1894148099880141022|149388|reject||namesake: Col. Adam Carlson, 185th Air Refueling Wing commander, not shown to be the lobbyist
+1985543325462442061|93655|150120|accept|shoutout|"joined our entire Republican ticket, Governors Glenn Youngkin, Bob McDonnell"; same person (former Gov. Bob McDonnell, The McDonnell Group); joint campaign event; text
+1856160335276728470|93655|150120|accept|shoutout|"honored former Governor Bob McDonnell ... 72nd First Citizen of Virginia Beach"; same person (The McDonnell Group); event; text
+1744860139415298539|93655|150120|accept|shoutout|"honored to have the endorsement of former Governor Bob McDonnell"; same person (The McDonnell Group); endorsement; text
+1609263423904260097|148709|accept|mention|campaign hire "10 years ... with Rep GK Butterfield"; same person (former Rep. G.K. Butterfield, McGuireWoods Consulting), predecessor in NC-01; text
+1953087750598439293|153499|reject||namesake: Georgia State Rep. John Corbett, not the Capitol Counsel lobbyist
+1945982864710873517|143149|reject||false match: James Webb Space Telescope
+1811886583789814012|143149|reject||false match: James Webb Space Telescope
+1618978507564138498|143149|reject||false match: James Webb Space Telescope
+1780618032030888142|67872|148719|reject||namesake: federal prosecutor/U.S. Attorney nominee Ernest Gonzalez, not shown to be the EMC Strategy Group lobbyist
+1772428252667117969|67872|148719|reject||namesake: federal prosecutor/U.S. Attorney nominee Ernest Gonzalez, not shown to be the EMC Strategy Group lobbyist
+2073454063732052021|29160|accept|shoutout|remarks: "thank you to former Secretary of Transportation Rodney Slater for being here"; likely same person (LD-203 filer, D lean); event; text
+1783893178396926430|121660|reject||matched person is now a sitting member (Rep. Mike Haridopolos, FL-08); pre-Congress endorsement by future member, outside lobbyist-member scope
+1737092482821697596|65407|accept|shoutout|"my longtime good friend Chairman Anthony Simon and the entire @smartunionworks for their endorsement"; likely same person (SMART-TD; LD-203 filer); friend/endorsement; text
+1816853224856642032|65407|accept|shoutout|endorsement quote from SMART transportation workers chair (Anthony Simon); likely same person (SMART-TD; LD-203 filer); endorsement; text
+1683480452852490240|153893|35981|reject||namesake: segregationist Gov. George Wallace
+1660961243379761152|153893|35981|reject||namesake: segregationist Gov. George Wallace
+1785148480505188857|153893|35981|reject||namesake: segregationist Gov. George Wallace
+1979210086565224848|153893|35981|reject||namesake: segregationist Gov. George Wallace
+1882884533676331500|153893|35981|reject||namesake: segregationist Gov. George Wallace
+1673363809266745344|153893|35981|reject||namesake: segregationist Gov. George Wallace
+1660994798268960769|153893|35981|reject||namesake: segregationist Gov. George Wallace
+1696945486089871684|147575|reject||not shown to be same person: Warrick County GOP Chairman Michael Griffin
+2088314513871327318|140796|accept|shoutout|"Great to welcome @USTradeRep Jamieson Greer ... to the Iowa State Fair"; likely same person (former King & Spalding trade lobbyist, now USTR); joint event; text
+1894816220446097609|140796|accept|mention|"Jamieson Greer will be that advocate"; nomination support; likely same person (former King & Spalding, now USTR); text
+1861774153545662497|140796|accept|mention|"Jamieson Greer is an extraordinary choice" for USTR; nomination support; likely same person; text
+1910073195727560980|140796|accept|shoutout|Ways and Means hearing with USTR Jamieson Greer; likely same person (former King & Spalding); hearing witness; text
+1910072779577192875|140796|accept|shoutout|Ways and Means hearing with USTR Jamieson Greer (duplicate text post); likely same person; hearing witness; text
+2044888563142041893|140796|accept|shoutout|Appropriations hearing: "I asked U.S. Trade Representative Jamieson Greer"; likely same person; hearing witness; text
+2044871044180099075|140796|accept|shoutout|Appropriations hearing with USTR Jamieson Greer; likely same person; hearing witness; text
+1879639653260886052|140796|accept|shoutout|McConnell statement "on his meeting with Jamieson Greer", USTR nominee; likely same person; meeting; text
+1861788340984393858|140796|accept|mention|"Jamieson Greer will work diligently ... look forward to his quick confirmation"; nomination support; likely same person; text
+1983630170360525286|140796|accept|mention|praises investigation "led by @POTUS and @USTradeRep Jamieson Greer"; likely same person; text
+1684213231903178752|46877|reject||not shown to be same person: David Robbins of Upper Cumberland Federal Credit Union; no LD-2 link
+1894759527959925122|140796|accept|not_relationship|same person (Jamieson Greer) in confirmation-vote statement; no relationship evidence
+1921981895165784355|55816|reject||false match: "bill sells out", not a person name
+1689625924038279169|115415|accept|shoutout|"I applaud my friend Bryan Leib and CASEPAC"; likely same person (CASEPAC; LD-203 filer); friend; text
+1747871532968497523|115415|accept|shoutout|op-ed "by Abe Hamadeh and Bryan Leib"; likely same person (CASEPAC; LD-203 filer); co-authored op-ed; text
