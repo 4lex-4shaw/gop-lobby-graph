@@ -1,9 +1,294 @@
 import { Page, Section, Text, Callout, Metrics, Table, Grid, Bars, ColumnSeries, Rows, Properties, Segmented, Select, Toggle, Input, Button, TableOfContents, BulletList, useGrokTheme, useState, useRef, useEffect, useMemo } from "grok/canvas";
 import type { PointerEvent, ReactNode } from "grok/canvas";
 
-// Packed graph data (gzip+base64) and a small gunzip (fflate, MIT).
-const gunzipSync: (u: Uint8Array) => Uint8Array = (new Function("var f=Uint8Array,S=Uint16Array,gr=Int32Array,er=new f([0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0,0,0,0]),ir=new f([0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,0,0]),yr=new f([16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15]),ar=function(r,n){var t=new S(31);for(var o=0;o<31;++o)t[o]=n+=1<<r[o-1];var a=new gr(t[30]);for(var o=1;o<30;++o)for(var p=t[o];p<t[o+1];++p)a[p]=p-t[o]<<5|o;return{b:t,r:a}},or=ar(er,2),{b:sr,r:wr}=or;sr[28]=258,wr[258]=28;var fr=ar(ir,0),{b:mr,r:Zr}=fr,j=new S(32768);for(i=0;i<32768;++i)c=(i&43690)>>1|(i&21845)<<1,c=(c&52428)>>2|(c&13107)<<2,c=(c&61680)>>4|(c&3855)<<4,j[i]=((c&65280)>>8|(c&255)<<8)>>1;var c,i,I=function(r,n,t){var o=r.length,a=0,p=new S(n);for(;a<o;++a)if(r[a])++p[r[a]-1];var y=new S(n);for(a=1;a<n;++a)y[a]=y[a-1]+p[a-1]<<1;var g;if(t){g=new S(1<<n);var z=15-n;for(a=0;a<o;++a)if(r[a]){var U=a<<4|r[a],w=n-r[a],e=y[r[a]-1]++<<w;for(var s=e|(1<<w)-1;e<=s;++e)g[j[e]>>z]=U}}else{g=new S(o);for(a=0;a<o;++a)if(r[a])g[a]=j[y[r[a]-1]++]>>15-r[a]}return g},B=new f(288);for(i=0;i<144;++i)B[i]=8;var i;for(i=144;i<256;++i)B[i]=9;var i;for(i=256;i<280;++i)B[i]=7;var i;for(i=280;i<288;++i)B[i]=8;var i,hr=new f(32);for(i=0;i<32;++i)hr[i]=5;var i;var xr=I(B,9,1);var zr=I(hr,5,1),W=function(r){var n=r[0];for(var t=1;t<r.length;++t)if(r[t]>n)n=r[t];return n},u=function(r,n,t){var o=n/8|0;return(r[o]|r[o+1]<<8)>>(n&7)&t},Y=function(r,n){var t=n/8|0;return(r[t]|r[t+1]<<8|r[t+2]<<16)>>(n&7)},Ar=function(r){return(r+7)/8|0},Mr=function(r,n,t){if(n==null||n<0)n=0;if(t==null||t>r.length)t=r.length;return new f(r.subarray(n,t))};var Sr=[\"unexpected EOF\",\"invalid block type\",\"invalid length/literal\",\"invalid distance\",\"stream finished\",\"no stream handler\",,\"no callback\",\"invalid UTF-8 data\",\"extra field too long\",\"date not in range 1980-2099\",\"filename too long\",\"stream finishing\",\"invalid zip data\"],l=function(r,n,t){var o=Error(n||Sr[r]);if(o.code=r,Error.captureStackTrace)Error.captureStackTrace(o,l);if(!t)throw o;return o},Ur=function(r,n,t,o){var a=r.length,p=o?o.length:0;if(!a||n.f&&!n.l)return t||new f(0);var y=!t,g=y||n.i!=2,z=n.i;if(y)t=new f(a*3);var U=function(rr){var nr=t.length;if(rr>nr){var tr=new f(Math.max(nr*2,rr));tr.set(t),t=tr}},w=n.f||0,e=n.p||0,s=n.b||0,{l:x,d:Z,m:F,n:D}=n,G=a*8;do{if(!x){w=u(r,e,1);var O=u(r,e+1,3);if(e+=3,!O){var v=Ar(e)+4,q=r[v-4]|r[v-3]<<8,L=v+q;if(L>a){if(z)l(0);break}if(g)U(s+q);t.set(r.subarray(v,L),s),n.b=s+=q,n.p=e=L*8,n.f=w;continue}else if(O==1)x=xr,Z=zr,F=9,D=5;else if(O==2){var P=u(r,e,31)+257,J=u(r,e+10,15)+4,K=P+u(r,e+5,31)+1;e+=14;var T=new f(K),H=new f(19);for(var h=0;h<J;++h)H[yr[h]]=u(r,e+h*3,7);e+=J*3;var Q=W(H),ur=(1<<Q)-1,lr=I(H,Q,1);for(var h=0;h<K;){var X=lr[u(r,e,ur)];e+=X&15;var v=X>>4;if(v<16)T[h++]=v;else{var A=0,E=0;if(v==16)E=3+u(r,e,3),e+=2,A=T[h-1];else if(v==17)E=3+u(r,e,7),e+=3;else if(v==18)E=11+u(r,e,127),e+=7;while(E--)T[h++]=A}}var k=T.subarray(0,P),m=T.subarray(P);F=W(k),D=W(m),x=I(k,F,1),Z=I(m,D,1)}else l(1);if(e>G){if(z)l(0);break}}if(g)U(s+131072);var vr=(1<<F)-1,cr=(1<<D)-1,N=e;for(;;N=e){var A=x[Y(r,e)&vr],M=A>>4;if(e+=A&15,e>G){if(z)l(0);break}if(!A)l(2);if(M<256)t[s++]=M;else if(M==256){N=e,x=null;break}else{var d=M-254;if(M>264){var h=M-257,C=er[h];d=u(r,e,(1<<C)-1)+sr[h],e+=C}var R=Z[Y(r,e)&cr],V=R>>4;if(!R)l(3);e+=R&15;var m=mr[V];if(V>3){var C=ir[V];m+=Y(r,e)&(1<<C)-1,e+=C}if(e>G){if(z)l(0);break}if(g)U(s+131072);var b=s+d;if(s<m){var _=p-m,pr=Math.min(m,b);if(_+s<0)l(3);for(;s<pr;++s)t[s]=o[_+s]}for(;s<b;++s)t[s]=t[s-m]}}if(n.l=x,n.p=N,n.b=s,n.f=w,x)w=1,n.m=F,n.d=Z,n.n=D}while(!w);return s!=t.length&&y?Mr(t,0,s):t.subarray(0,s)};var Fr=new f(0);var Dr=function(r){if(r[0]!=31||r[1]!=139||r[2]!=8)l(6,\"invalid gzip data\");var n=r[3],t=10;if(n&4)t+=(r[10]|r[11]<<8)+2;for(var o=(n>>3&1)+(n>>4&1);o>0;o-=!r[t++]);return t+(n&2)},Tr=function(r){var n=r.length;return(r[n-4]|r[n-3]<<8|r[n-2]<<16|r[n-1]<<24)>>>0};function Cr(r,n){var t=Dr(r);if(t+8>r.length)l(6,\"invalid gzip data\");return Ur(r.subarray(t,-8),{i:2},n&&n.out||new f(Tr(r)),n&&n.dictionary)}var Ir=typeof TextDecoder < \"u\"&&new TextDecoder,Br=0;try{Ir.decode(Fr,{stream:!0}),Br=1}catch(r){}return Cr;") as () => (data: Uint8Array) => Uint8Array)();
-
+// Packed graph data (gzip+base64), decompressed with a synchronous inflate (no eval).
+const gunzipSync: (data: Uint8Array) => Uint8Array = (function (): (data: Uint8Array) => Uint8Array {
+  const U8 = Uint8Array;
+  const U16 = Uint16Array;
+  const I32 = Int32Array;
+  const flt = new U8([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]);
+  const fdt = new U8([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]);
+  const clc = new U8([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]);
+  const bits = (map: Uint8Array, start: number): { b: Uint16Array; r: Int32Array } => {
+    const b = new U16(31);
+    let n = start;
+    for (let i = 0; i < 31; ++i) {
+      const sh = i === 0 ? 0 : map[i - 1];
+      n += 1 << sh;
+      b[i] = n;
+    }
+    const r = new I32(b[30]);
+    for (let i = 1; i < 30; ++i) {
+      for (let p = b[i]; p < b[i + 1]; ++p) r[p] = ((p - b[i]) << 5) | i;
+    }
+    return { b, r };
+  };
+  const ln = bits(flt, 2);
+  const sl = ln.b;
+  const wr = ln.r;
+  sl[28] = 258;
+  wr[258] = 28;
+  const ds = bits(fdt, 0);
+  const mr = ds.b;
+  const Zr = ds.r;
+  const rev = new U16(32768);
+  for (let i = 0; i < 32768; ++i) {
+    let c = ((i & 43690) >> 1) | ((i & 21845) << 1);
+    c = ((c & 52428) >> 2) | ((c & 13107) << 2);
+    c = ((c & 61680) >> 4) | ((c & 3855) << 4);
+    rev[i] = (((c & 65280) >> 8) | ((c & 255) << 8)) >> 1;
+  }
+  const hmap = (lens: Uint8Array, maxBits: number, table: number): Uint16Array => {
+    const o = lens.length;
+    const p = new U16(maxBits);
+    for (let a = 0; a < o; ++a) {
+      if (lens[a]) ++p[lens[a] - 1];
+    }
+    const y = new U16(maxBits);
+    for (let a = 1; a < maxBits; ++a) y[a] = (y[a - 1] + p[a - 1]) << 1;
+    let g: Uint16Array;
+    if (table) {
+      g = new U16(1 << maxBits);
+      const z = 15 - maxBits;
+      for (let a = 0; a < o; ++a) {
+        if (lens[a]) {
+          const U = (a << 4) | lens[a];
+          const w = maxBits - lens[a];
+          const start = y[lens[a] - 1]++ << w;
+          const end = start | ((1 << w) - 1);
+          for (let e = start; e <= end; ++e) g[rev[e] >> z] = U;
+        }
+      }
+    } else {
+      g = new U16(o);
+      for (let a = 0; a < o; ++a) {
+        if (lens[a]) g[a] = rev[y[lens[a] - 1]++] >> (15 - lens[a]);
+      }
+    }
+    return g;
+  };
+  const B = new U8(288);
+  for (let i = 0; i < 144; ++i) B[i] = 8;
+  for (let i = 144; i < 256; ++i) B[i] = 9;
+  for (let i = 256; i < 280; ++i) B[i] = 7;
+  for (let i = 280; i < 288; ++i) B[i] = 8;
+  const hr = new U8(32);
+  for (let i = 0; i < 32; ++i) hr[i] = 5;
+  const xr = hmap(B, 9, 1);
+  const zr = hmap(hr, 5, 1);
+  const maxv = (r: Uint8Array): number => {
+    let n = r[0];
+    for (let t = 1; t < r.length; ++t) if (r[t] > n) n = r[t];
+    return n;
+  };
+  const bitsAt = (r: Uint8Array, n: number, t: number): number => {
+    const o = n >> 3;
+    return ((r[o] | (r[o + 1] << 8)) >> (n & 7)) & t;
+  };
+  const bits15 = (r: Uint8Array, n: number): number => {
+    const t = n >> 3;
+    return (r[t] | (r[t + 1] << 8) | (r[t + 2] << 16)) >> (n & 7);
+  };
+  const bytePos = (r: number): number => (r + 7) >> 3;
+  const sliceU8 = (r: Uint8Array, n: number | null | undefined, t: number | null | undefined): Uint8Array => {
+    let a = n;
+    let b = t;
+    if (a == null || a < 0) a = 0;
+    if (b == null || b > r.length) b = r.length;
+    return new U8(r.subarray(a, b));
+  };
+  const fail = (code: number, msg?: string): never => {
+    throw new Error(msg || "invalid gzip data");
+  };
+  type St = {
+    f?: number;
+    l?: Uint16Array | null;
+    p?: number;
+    b?: number;
+    d?: Uint16Array;
+    m?: number;
+    n?: number;
+    i?: number;
+  };
+  const inflate = (r: Uint8Array, n: St, t0?: Uint8Array, dict?: Uint8Array): Uint8Array => {
+    const a = r.length;
+    const pLen = dict ? dict.length : 0;
+    if (!a || (n.f && !n.l)) return t0 || new U8(0);
+    const y = !t0;
+    const g = y || n.i !== 2;
+    const z = n.i;
+    let t = t0 || new U8(a * 3);
+    const grow = (rr: number): void => {
+      const nr = t.length;
+      if (rr > nr) {
+        const tr = new U8(Math.max(nr * 2, rr));
+        tr.set(t);
+        t = tr;
+      }
+    };
+    let w = n.f || 0;
+    let e = n.p || 0;
+    let s = n.b || 0;
+    let x = n.l;
+    let Z = n.d;
+    let F = n.m;
+    let D = n.n;
+    const G = a * 8;
+    do {
+      if (!x) {
+        w = bitsAt(r, e, 1);
+        const O = bitsAt(r, e + 1, 3);
+        e += 3;
+        if (!O) {
+          const v = bytePos(e) + 4;
+          const q = r[v - 4] | (r[v - 3] << 8);
+          const L = v + q;
+          if (L > a) {
+            if (z) fail(0);
+            break;
+          }
+          if (g) grow(s + q);
+          t.set(r.subarray(v, L), s);
+          n.b = s += q;
+          n.p = e = L * 8;
+          n.f = w;
+          continue;
+        } else if (O === 1) {
+          x = xr;
+          Z = zr;
+          F = 9;
+          D = 5;
+        } else if (O === 2) {
+          const P = bitsAt(r, e, 31) + 257;
+          const J = bitsAt(r, e + 10, 15) + 4;
+          const K = P + bitsAt(r, e + 5, 31) + 1;
+          e += 14;
+          const T = new U8(K);
+          const H = new U8(19);
+          for (let h = 0; h < J; ++h) H[clc[h]] = bitsAt(r, e + h * 3, 7);
+          e += J * 3;
+          const Q = maxv(H);
+          const ur = (1 << Q) - 1;
+          const lr = hmap(H, Q, 1);
+          let h = 0;
+          while (h < K) {
+            const X = lr[bitsAt(r, e, ur)];
+            e += X & 15;
+            const v = X >> 4;
+            if (v < 16) T[h++] = v;
+            else {
+              let A = 0;
+              let E = 0;
+              if (v === 16) {
+                E = 3 + bitsAt(r, e, 3);
+                e += 2;
+                A = T[h - 1];
+              } else if (v === 17) {
+                E = 3 + bitsAt(r, e, 7);
+                e += 3;
+              } else if (v === 18) {
+                E = 11 + bitsAt(r, e, 127);
+                e += 7;
+              }
+              while (E--) T[h++] = A;
+            }
+          }
+          const k = T.subarray(0, P);
+          const m = T.subarray(P);
+          F = maxv(k);
+          D = maxv(m);
+          x = hmap(k, F, 1);
+          Z = hmap(m, D, 1);
+        } else fail(1);
+        if (e > G) {
+          if (z) fail(0);
+          break;
+        }
+      }
+      if (g) grow(s + 131072);
+      const vr = (1 << (F as number)) - 1;
+      const cr = (1 << (D as number)) - 1;
+      let N = e;
+      for (;;) {
+        N = e;
+        const A = (x as Uint16Array)[bits15(r, e) & vr];
+        const M = A >> 4;
+        e += A & 15;
+        if (e > G) {
+          if (z) fail(0);
+          break;
+        }
+        if (!A) fail(2);
+        if (M < 256) t[s++] = M;
+        else if (M === 256) {
+          N = e;
+          x = null;
+          break;
+        } else {
+          let d = M - 254;
+          if (M > 264) {
+            const h = M - 257;
+            const C = flt[h];
+            d = bitsAt(r, e, (1 << C) - 1) + sl[h];
+            e += C;
+          }
+          const R = (Z as Uint16Array)[bits15(r, e) & cr];
+          const V = R >> 4;
+          if (!R) fail(3);
+          e += R & 15;
+          let m = mr[V];
+          if (V > 3) {
+            const C = fdt[V];
+            m += bits15(r, e) & ((1 << C) - 1);
+            e += C;
+          }
+          if (e > G) {
+            if (z) fail(0);
+            break;
+          }
+          if (g) grow(s + 131072);
+          const b = s + d;
+          if (s < m) {
+            const _ = pLen - m;
+            const pr = Math.min(m, b);
+            if (_ + s < 0) fail(3);
+            const src = dict as Uint8Array;
+            for (; s < pr; ++s) t[s] = src[_ + s];
+          }
+          for (; s < b; ++s) t[s] = t[s - m];
+        }
+      }
+      n.l = x;
+      n.p = N;
+      n.b = s;
+      n.f = w;
+      if (x) {
+        w = 1;
+        n.m = F;
+        n.d = Z;
+        n.n = D;
+      }
+    } while (!w);
+    return s !== t.length && y ? sliceU8(t, 0, s) : t.subarray(0, s);
+  };
+  const gzHead = (r: Uint8Array): number => {
+    if (r[0] !== 31 || r[1] !== 139 || r[2] !== 8) fail(6, "invalid gzip data");
+    const n = r[3];
+    let t = 10;
+    if (n & 4) t += (r[10] | (r[11] << 8)) + 2;
+    for (let o = ((n >> 3) & 1) + ((n >> 4) & 1); o > 0; o -= r[t++] ? 0 : 1) { /* skip name/comment */ }
+    return t + (n & 2);
+  };
+  const isize = (r: Uint8Array): number => {
+    const n = r.length;
+    return (r[n - 4] | (r[n - 3] << 8) | (r[n - 2] << 16) | (r[n - 1] << 24)) >>> 0;
+  };
+  return (r: Uint8Array): Uint8Array => {
+    const t = gzHead(r);
+    if (t + 8 > r.length) fail(6, "invalid gzip data");
+    return inflate(r.subarray(t, r.length - 8), { i: 2 }, new U8(isize(r)));
+  };
+})();
 
 function gunzipStr(b64: string): string {
   const bin = atob(b64);
