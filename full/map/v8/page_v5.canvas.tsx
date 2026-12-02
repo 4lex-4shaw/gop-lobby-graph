@@ -56,6 +56,12 @@ const EDGES: Ed[] = parseEdges(gunzipStr(ESZ));
 const XEDGES: Ed[] = parseEdges(gunzipStr(IXEZ));
 const ALLE: Ed[] = EDGES.concat(XEDGES);
 ALLE.forEach((e: Ed, i: number) => { e.i = i; });
+const XNODE = new Set<number>();
+XEDGES.forEach((e: Ed) => { XNODE.add(e.s); XNODE.add(e.t); });
+const nDrawn = NODES.filter((n: Nd) => n.d).length;
+const nIdx = NODES.filter((n: Nd) => !n.d).length;
+const nPlaced = NODES.filter((n: Nd) => !n.d && XNODE.has(n.i)).length;
+const clsCount = { d: NODES.filter((n: Nd) => n.cls === "d").length, r: NODES.filter((n: Nd) => n.cls === "r").length, x: NODES.filter((n: Nd) => n.cls === "x").length };
 type Dt = { k: string; m: number[]; v: number[]; r0: number; r1: number };
 const MA = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&()*+-;<";
 const PLEN: Record<string, number> = { Q: 3, H: 6, Y: 12, C: 24 };
@@ -817,10 +823,6 @@ export default function App() {
   const sumRows = sels.map((s: number, k: number) => { const st = tiesOf(s); const nb = new Set<number>(st.map((e: Ed) => (e.s === s ? e.t : e.s))); const fl = flowOf(st, new Set<number>([s])); return [String(k + 1), nameCell(NODES[s]), KIND[NODES[s].k], String(st.length), String(nb.size), String(Array.from(nb).filter((i: number) => isShared(i)).length), usd(fl.spent), usd(fl.received), (fl.ieFor || fl.ieAgainst) ? `${usd(fl.ieFor)} / ${usd(fl.ieAgainst)}` : "—"]; });
   const flComb = flowOf(selTies, new Set<number>(sels)); const combRow = ["", "Combined (each tie once; between-selection money listed as internal, not in spent or received)", "", String(selTies.length), String(owner.size), String(sharedIds.length), usd(flComb.spent), usd(flComb.received), (flComb.ieFor || flComb.ieAgainst) ? `${usd(flComb.ieFor)} / ${usd(flComb.ieAgainst)}` : "—"];
   const sharedRows = sharedIds.slice().sort((a: number, b: number) => (owner.get(b) || []).length - (owner.get(a) || []).length || moneyOf(selTies.filter((e: Ed) => e.s === b || e.t === b)) - moneyOf(selTies.filter((e: Ed) => e.s === a || e.t === a))).slice(0, 60).map((i: number) => { const st = selTies.filter((e: Ed) => e.s === i || e.t === i); return [nameCell(NODES[i]), KIND[NODES[i].k], LEAN[NODES[i].p] || "", (owner.get(i) || []).map((k: number) => String(k + 1)).join(", "), String(st.length), usd(moneyOf(st))]; });
-  const nPlaced = NODES.filter((n: Nd) => !n.d && XEDGES.some((e: Ed) => e.s === n.i || e.t === n.i)).length;
-  const nIdx = NODES.filter((n: Nd) => !n.d).length;
-  const clsCount = { d: NODES.filter((n: Nd) => n.cls === "d").length, r: NODES.filter((n: Nd) => n.cls === "r").length, x: NODES.filter((n: Nd) => n.cls === "x").length };
-
   const lKey = (n: Nd): number => lSort === "money" ? mv(n, 1) : lSort === "d" ? mv(n, 3) : lSort === "ld2" ? mv(n, 5) : lSort === "usd" ? mv(n, 9) : lSort === "rev" ? mv(n, 13) * 2 + mv(n, 14) : lSort === "x" ? mv(n, 4) : n.sc;
   const lRows = LOBS.slice().sort((a: Nd, b: Nd) => lKey(b) - lKey(a)).slice(0, lAll ? 999 : 50).map((n: Nd, i: number) => [String(i + 1), nameCell(n), n.sub, n.p, `${n.sc.toFixed(1)} (#${mv(n, 0)})`, `${(mv(n, 1) / 10).toFixed(1)} (#${mv(n, 2)})`, (mv(n, 3) / 10).toFixed(1), usd(mv(n, 5) * 1000), usd(mv(n, 9) * 100), String(mv(n, 6)), String(mv(n, 7)), `${mv(n, 13)}/${mv(n, 14)}`, `${mv(n, 17)}/${mv(n, 18)}`, String(mv(n, 19)), String(mv(n, 4) / 4), n.d ? "Drawn" : "Indexed"]);
   const mKey = (n: Nd): number => mSort === "lob" ? memLob(n) : mSort === "ie" ? mv(n, 5) + mv(n, 6) : mSort === "staff" ? mv(n, 7) * 2 + mv(n, 8) : mSort === "fara" ? mv(n, 10) * 2 + mv(n, 11) : mSort === "trade" ? mv(n, 15) : mSort === "trips" ? mv(n, 13) : n.sc;
@@ -829,7 +831,6 @@ export default function App() {
   const top = (k: string, f: (n: Nd) => number, c: number): Nd[] => NODES.filter((n: Nd) => n.k === k).sort((a: Nd, b: Nd) => f(b) - f(a)).slice(0, c);
   const kindRows = KORD.split("").map((k: string) => { const all = NODES.filter((n: Nd) => n.k === k); const dr = all.filter((n: Nd) => n.d).length; return [KIND[k], String(dr), String(all.length - dr), String(all.length)]; });
   const famRows = FAM.map((f: string, j: number) => [f, TY.map((t: string[], k: number) => (TFAM[k] === j ? `${t[0]} ${EDGES.filter((e: Ed) => e.ty === k).length}` : "")).filter((s: string) => s).join(" · "), String(EDGES.filter((e: Ed) => TFAM[e.ty] === j).length)]);
-  const nDrawn = NODES.filter((n: Nd) => n.d).length;
   const swatch = (c: string, label: string, shape: string) => (
     <span key={label + shape} style={{ display: "inline-flex", alignItems: "center", gap: 6, color: theme.text.secondary, fontSize: 13 }}>
       <svg width="12" height="12" viewBox="0 0 12 12">{shape === "c" ? <circle cx="6" cy="6" r="5" fill={c} /> : shape === "s" ? <rect x="1" y="1" width="10" height="10" rx="2" fill={c} /> : shape === "t" ? <polygon points="6,0 12,11 0,11" fill={c} /> : shape === "v" ? <polygon points="6,12 12,1 0,1" fill={c} /> : shape === "h" ? <polygon points="12,6 9,11.2 3,11.2 0,6 3,0.8 9,0.8" fill={c} /> : shape === "l" ? <line x1="0" y1="6" x2="12" y2="6" stroke={c} strokeWidth="2.5" /> : <polygon points="6,0 12,6 6,12 0,6" fill={c} />}</svg>{label}
