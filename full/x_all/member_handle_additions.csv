@@ -17,3 +17,9 @@ added_at_ET,bioguide,member,handle,x_user_id,evidence,accepted,reason
 2026-11-18T20:14:00-05:00,G000574,Ruben Gallego,SenRubenGallego,2966570782,"profile: 'Proud United States Senator from Arizona'",1,official yaml handle RepRubenGallego dead
 2026-11-18T20:14:00-05:00,W000800,Peter Welch,SenPeterWelch,1410590874,"profile: 'U.S. Senator proudly serving all Vermonters'",1,official yaml handle PeterWelch dead
 2026-11-18T20:14:00-05:00,E000246,Chuck Edwards,RepChuckEdwards,1602748099792879616,"profile: 'Proudly Representing the people of NC-11'",1,official yaml handle RepEdwards dead
+2026-12-03T20:14:03-05:00,G000608,Darline Graham,DarlineGrahamSC,2076786262975959040,profile: 'The official X feed for U.S. Senator Darline Graham (R-South Carolina).' government label,1,profile name+role match
+2026-12-03T20:14:03-05:00,T000493,Mark Tedford,reptedford,2123531039209336832,"profile: 'Representative Tedford | Proudly representing Oklahoma's First Congressional District', created 2026-11-19",1,profile name+role match (new member sworn 2026-11-30)
+2026-12-03T20:14:03-05:00,T000493,Mark Tedford,MarkTedfordOK,1586375878338043906,"profile 'Mark Tedford', empty bio; @-mentioned by Oklahoma official JonEchols congratulating Rep. Mark Tedford on swearing-in (post 2026-12-01)",1,personal account corroborated by third-party mention
+2026-12-03T20:14:03-05:00,T000493,Mark Tedford,TedfordForOK,2064015769508225025,"profile 'Mark Tedford', empty bio, created 2026-06",0,unverifiable
+2026-12-03T20:14:03-05:00,T000493,Mark Tedford,RepMarkTedford,1860560696355815424,"profile name 'Tark Medford', created 2024-11",0,name mismatch / not the member
+2026-12-03T20:14:03-05:00,M001231,John W. Mannion,Johnmannion,2059213855838887936,"re-checked 2026-12-03: 'John Mannion', empty bio, 0 followers",0,unverifiable (still)

@@ -1,0 +1,26 @@
+2123535885774066053|149175|accept|not_relationship|same person (Chris LaCivita, Trump adviser; Checkmate Government Relations filer) in critical commentary on WSJ vape report; no relationship evidence
+2128568155781898346|105860|reject||identity not confirmed: New Dem Freshman Leadership Representative-elect Adrian Boafo; post gives no link to the Oracle in-house lobbyist (consistent with 2026-11-21 decision)
+2128230293043658982|91685|reject||namesake: Supreme Court Second Amendment attorney Peter Patterson, not the Toyota Motor North America in-house lobbyist
+2128528083959357782|142561|accept|shoutout|"I met with Jill Byers of the Texas General Land Office and Andrew Nehring of the Vogel Group" on a coastal monitoring program; same person (registrant The Vogel Group named in post); meeting; text
+2127938530861281705|145957|accept|shoutout|"I met with ... Andrew Conlin, Senior Advisor of Federal Government Affairs, at FirstEnergy" on permitting/electricity; same person (FirstEnergy Corp in-house lobbyist; employer named in post); meeting; text
+2128543160867369011|68131|reject||namesake: Punchbowl News health-care reporter Peter Sullivan, not the FGS Global lobbyist
+2125615774702420311|95141|reject||false match: matched string is Rep. Jim Jordan (member of Congress), not the Green Mountain Strategies lobbyist
+2127908089047232606|118185|accept|not_relationship|bill title only ("Charlotte Woodward Act"); likely named for the NDSS advocate, but the post shows no interaction
+2124616179260248440|118185|accept|not_relationship|bill title only ("Charlotte Woodward Organ Transplant Discrimination Prevention Act"); likely named for the NDSS advocate, but the post shows no interaction
+2127802847462822079|141611|accept|mention|"celebrating Nils' 100th birthday alongside Secretary of Veterans Affairs Doug Collins"; same person (former Rep. Doug Collins GA-09, Dogwood Strategies lobbyist, VA Secretary); joint event; text
+2127802806539067841|141611|accept|mention|"celebrating Nils' 100th birthday alongside Secretary of Veterans Affairs Doug Collins" (second copy of the post); same person (former Rep. Doug Collins GA-09, Dogwood Strategies lobbyist, VA Secretary); joint event; text
+2124958752033939472|143149|reject||false match: James Webb Space Telescope
+2128262826691342731|140796|accept|shoutout|"Today, I met with @USTradeRep Ambassador Jamieson Greer" on Japan drug pricing; likely same person (USTR, ex-King & Spalding); meeting; text
+2125643459272786184|140796|accept|mention|"Thank you, @USTradeRep Jamieson Greer, for acting to address the flow of cheap foreign sugar"; likely same person (USTR, ex-King & Spalding); praise; text
+2127959645524545911|55816|reject||false match: "this bill sells all of them out", not a person name
+2128202540835536941|138454|reject||not shown to be same person: Lauderdale County (MS) Circuit Clerk and former state senator Jeff Tate; no link to the ArentFox Schiff LD-203 filer
+2128654646306816241|144801|reject||false match: "Justice Department" is a parsing artifact (agency name in a covered-position field), not a person
+2128652311350087781|144801|reject||false match: "Justice Department" is a parsing artifact (agency name in a covered-position field), not a person
+2128241957600190724|144801|reject||false match: "Justice Department" is a parsing artifact (agency name in a covered-position field), not a person
+2128187639756882148|144801|reject||false match: "Justice Department" is a parsing artifact (agency name in a covered-position field), not a person
+2127927560365392256|144801|reject||false match: "Justice Department" is a parsing artifact (agency name in a covered-position field), not a person
+2127925483635384643|144801|reject||false match: "Justice Department" is a parsing artifact (agency name in a covered-position field), not a person
+2127423271041749032|144801|reject||false match: "Justice Department" is a parsing artifact (agency name in a covered-position field), not a person
+2127536818912674021|23142|accept|shoutout|presented "Kathy Metcalf with a congressional commendation" at the Chamber of Shipping of America Environmental Achievement Awards Dinner; same person (Chamber of Shipping of America lobbyist; organization named in post); honor; text
+2126813602107760791|64463|reject||namesake: Washington Gov. Bob Ferguson, not the Hawksbill Group lobbyist
+2128541248906494328|51168|reject||not shown to be same person: late Manhattan University teacher/mentor Stephen Kaplan of the Bronx; no link to the Kaplan Kirsch LD-203 filer

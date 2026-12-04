@@ -1,1 +1,3 @@
 2026-11-18T20:10:49-05:00,note,batch 0 rows logged at first pass were all 'not_found:missing' due to a parser bug (truncated write_to_file view); superseded by the re-parse rows that follow; use latest checked_at per handle
+
+2026-12-03T20:14:03-05:00: rescan handle refresh vs congress-legislators current (539): missing were S000522 Chris Smith (no official handle found; ChrisSmithNJ is parody), M001231 Mannion (still unverifiable), G000608 Darline Graham (appointed 2026-07-14; added DarlineGrahamSC), T000493 Mark Tedford (OK-1, sworn 2026-11-30; added reptedford + MarkTedfordOK). Kevin Hern (H001082) moved to Senate 2026-11-30, handle repkevinhern unchanged.
