@@ -7,3 +7,5 @@ wh/raw/
 travel/raw/
 indiv_stream/
 *.part
+*.lock
+derived/*.prev_*

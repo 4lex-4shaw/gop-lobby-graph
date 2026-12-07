@@ -1,0 +1,19 @@
+year 2010 read 37828 kept 311
+{
+  "computed_at": "2026-12-07T08:54:46-05:00",
+  "years": [
+    2010
+  ],
+  "nread": 37828,
+  "nskip": 0,
+  "nitems": 2110,
+  "rows": 311,
+  "people": 57,
+  "stat": {
+    "no_member": 1743,
+    "kept": 311,
+    "non_feca": 14,
+    "dup": 42
+  },
+  "path": "/workspace/gop-lobby-graph/full/hist2009/derived/edges_ld203_2010_2010.csv"
+}

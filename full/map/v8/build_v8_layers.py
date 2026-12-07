@@ -357,6 +357,138 @@ def add_itcont(g: Graph) -> dict:
     return out
 
 
+
+def load_itcont_fec_index() -> dict:
+    """(person_id, bioguide, rounded amount) -> list of dates for LD-203 dedup."""
+    path = REPO / "full/hist2009/indiv_stream/edges_itcont_lobbyist_2010_2022.csv.gz"
+    idx: dict[tuple, list] = collections.defaultdict(list)
+    if not path.exists():
+        return idx
+    with gzip.open(path, "rt") as f:
+        for r in csv.DictReader(f):
+            if r.get("on_map") != "1":
+                continue
+            if (r.get("memo_cd") or "") == "X":
+                continue
+            d = parse_date(r.get("date") or "")
+            if not d:
+                continue
+            try:
+                amt = round(float(r["amount"] or 0))
+            except Exception:
+                continue
+            iso = f"{d[0]:04d}-{d[1]:02d}-01"
+            # keep y-m-d if the source has a day
+            rawd = (r.get("date") or "").strip()
+            if re.match(r"^\d{4}-\d{2}-\d{2}", rawd):
+                iso = rawd[:10]
+            elif re.match(r"^\d{8}$", rawd):
+                if int(rawd[:2]) <= 12:
+                    iso = f"{rawd[4:8]}-{rawd[0:2]}-{rawd[2:4]}"
+                else:
+                    iso = f"{rawd[0:4]}-{rawd[4:6]}-{rawd[6:8]}"
+            idx[(r["person_id"], r.get("bioguide") or "", amt)].append(iso)
+    return idx
+
+
+def is_fec_dup(r: dict, fec_idx: dict) -> bool:
+    if r.get("dup_of_fec_sub_id"):
+        return True
+    d = parse_date(r.get("date") or "")
+    if not d:
+        return False
+    try:
+        amt = round(float(r["amount"] or 0))
+    except Exception:
+        return False
+    rawd = (r.get("date") or "").strip()
+    try:
+        if re.match(r"^\d{4}-\d{2}-\d{2}", rawd):
+            dl = datetime.date.fromisoformat(rawd[:10])
+        else:
+            dl = datetime.date(d[0], d[1], 1)
+    except Exception:
+        return False
+    for iso in fec_idx.get((r.get("person_id") or "", r.get("bioguide") or "", amt), []):
+        try:
+            df = datetime.date.fromisoformat(iso[:10])
+        except Exception:
+            continue
+        if abs((df - dl).days) <= 3:
+            return True
+    return False
+
+
+def add_ld203(g: Graph, paths: list[Path]) -> dict:
+    L, M, pac, *_ = maps(g)
+    fec_idx = load_itcont_fec_index()
+    stats = collections.Counter()
+    for p in paths:
+        if not p or not p.exists():
+            continue
+        for r in csv.DictReader(open(p)):
+            li, mi = L.get(r["person_id"]), M.get(r["bioguide"])
+            if li is None or mi is None:
+                stats["no_node"] += 1
+                continue
+            d = parse_date(r["date"])
+            if not d:
+                stats["bad_date"] += 1
+                continue
+            y, mo = d
+            if y < 2009 or y > 2022:
+                stats["out_of_window"] += 1
+                continue
+            if is_fec_dup(r, fec_idx):
+                stats["dup_of_fec"] += 1
+                continue
+            try:
+                raw = float(r["amount"] or 0)
+            except Exception:
+                continue
+            if raw <= 0:
+                continue
+            w = 1.0
+            if (r.get("payee_kind") or "") == "party_or_party_jfc":
+                w *= 0.5
+            if (r.get("contributor_kind") or "") != "self":
+                w *= 0.5
+            v = min(raw, CAP) * w
+            g.add_e(li, mi, 0, v, conf_of(r.get("match_method") or "medium"), month_of(y, mo))
+            stats["rows"] += 1
+            stats["usd"] += v
+    print("ld203", dict(stats), flush=True)
+    return dict(stats)
+
+def build_firm_alias(g: Graph, R_by_ident: dict, R_by_name: dict) -> dict[str, int]:
+    """Map LDA registrant ids (e.g. 401104288) onto map R indexes (e.g. R7070)."""
+    alias: dict[str, int] = {}
+    fcq = V6 / "firm_client_quarter.csv"
+    if fcq.exists():
+        for r in csv.DictReader(open(fcq)):
+            rid = str(r.get("registrant_id") or "")
+            if not rid:
+                continue
+            if rid in R_by_ident:
+                alias[rid] = R_by_ident[rid]
+                continue
+            fi = R_by_name.get(norm(r.get("registrant") or ""))
+            if fi is not None:
+                alias[rid] = fi
+    if "R7070" in g.idx:
+        alias.setdefault("401104288", g.idx["R7070"])
+        alias.setdefault("7070", g.idx["R7070"])
+    return alias
+
+
+def resolve_firm(r: dict, R_by_ident: dict, R_by_name: dict, alias: dict) -> int | None:
+    rid = str(r.get("registrant_id") or "")
+    fi = R_by_ident.get(rid) or alias.get(rid)
+    if fi is None:
+        fi = R_by_name.get(norm(r.get("registrant") or ""))
+    return fi
+
+
 def merge_csv_fcq(paths: list[Path]) -> list[dict]:
     rows, seen = [], set()
     for p in paths:
@@ -375,6 +507,7 @@ def add_typ50(g: Graph, fcq_paths: list[Path]) -> dict:
     """Rebuild typ 50 from combined quarterly CSVs (uncapped, indexed K)."""
     dropped = g.drop_types({50})
     L, M, pac, R_by_ident, R_by_name, K_by_name, L_by_name = maps(g)
+    alias = build_firm_alias(g, R_by_ident, R_by_name)
     stats = collections.Counter()
     stats["dropped"] = dropped
     unmatched_f = set()
@@ -382,9 +515,9 @@ def add_typ50(g: Graph, fcq_paths: list[Path]) -> dict:
     nar = collections.Counter()
     by_year = collections.Counter()
     for r in merge_csv_fcq(fcq_paths):
-        fi = R_by_ident.get(r["registrant_id"]) or R_by_name.get(norm(r["registrant"]))
+        fi = resolve_firm(r, R_by_ident, R_by_name, alias)
         if fi is None:
-            unmatched_f.add(r["registrant"])
+            unmatched_f.add(r.get("registrant") or r.get("registrant_id") or "?")
             continue
         try:
             inc = float(r["income"] or 0)
@@ -424,42 +557,86 @@ def add_typ50(g: Graph, fcq_paths: list[Path]) -> dict:
     return out
 
 
+def _quarters_in_span(y0, q0, y1, q1):
+    a = q_ord_ym(y0, q0)
+    b = q_ord_ym(y1, q1)
+    if b < a:
+        a, b = b, a
+    out = []
+    for x in range(a, b + 1):
+        y, qi = divmod(x, 4)
+        out.append((y, ("Q1", "Q2", "Q3", "Q4")[qi]))
+    return out
+
+
+def q_ord_ym(y, q) -> int:
+    qs = str(q).upper()
+    qi = {"Q1": 0, "1": 0, "Q2": 1, "2": 1, "Q3": 2, "3": 2, "Q4": 3, "4": 3}.get(qs, 0)
+    return int(y) * 4 + qi
+
+
 def add_typ49(g: Graph, roster_paths: list[Path]) -> dict:
-    """Replace typ 49 with dated spans so firm moves apply in the window."""
+    """Replace typ 49 with per-quarter/year months so firm moves (and gaps) apply."""
     dropped = g.drop_types({49})
     L, M, pac, R_by_ident, R_by_name, K_by_name, L_by_name = maps(g)
+    alias = build_firm_alias(g, R_by_ident, R_by_name)
     stats = collections.Counter()
     stats["dropped"] = dropped
-    # merge overlapping spans per (firm, lobbyist)
-    spans: dict[tuple[int, int], tuple[int, int, int]] = {}
-    for p in roster_paths:
-        if not p or not p.exists():
-            continue
+    months: dict[tuple[int, int], collections.Counter] = collections.defaultdict(collections.Counter)
+    filled_pairs: set[tuple[int, int]] = set()
+    # prefer quarter-grain files so first-last spans do not fill employment gaps
+    paths = [p for p in roster_paths if p and p.exists()]
+    qpaths = [p for p in paths if "quarter" in p.name]
+    dpaths = [p for p in paths if p not in qpaths]
+    def resolve_pair(r):
+        fi = resolve_firm(r, R_by_ident, R_by_name, alias)
+        li = L.get(r.get("lda_lobbyist_id") or "")
+        if li is None:
+            li = L_by_name.get(norm(r.get("lobbyist") or ""))
+        return fi, li
+
+    for p in qpaths:
         for r in csv.DictReader(open(p)):
-            fi = R_by_ident.get(r["registrant_id"]) or R_by_name.get(norm(r.get("registrant") or ""))
-            li = L.get(r.get("lda_lobbyist_id") or "")
-            if li is None:
-                li = L_by_name.get(norm(r.get("lobbyist") or ""))
+            fi, li = resolve_pair(r)
             if fi is None or li is None:
                 stats["unmatched"] += 1
                 continue
             try:
-                r0 = q_to_month(r["first_year"], r["first_q"])
-                r1 = q_to_month(r["last_year"], r["last_q"])
+                mo = q_to_month(r["year"], r["quarter"])
                 nfil = int(float(r.get("n_filings") or 1))
             except Exception:
                 continue
-            if r1 < r0:
-                r0, r1 = r1, r0
-            key = (fi, li)
-            if key in spans:
-                a, b, n = spans[key]
-                spans[key] = (min(a, r0), max(b, r1), n + nfil)
-            else:
-                spans[key] = (r0, r1, nfil)
-    for (fi, li), (r0, r1, nfil) in spans.items():
-        g.add_e(fi, li, 49, max(1, nfil), 0, span=(r0, r1), drawn=None)
-        # typ 49 is firm->lobbyist in v6? add_edge(fi, li, TY_FIRMLOB) yes
+            months[(fi, li)][mo] += max(1, nfil)
+            filled_pairs.add((fi, li))
+            stats["quarter_rows"] += 1
+    for p in dpaths:
+        for r in csv.DictReader(open(p)):
+            fi, li = resolve_pair(r)
+            if fi is None or li is None:
+                stats["unmatched"] += 1
+                continue
+            if (fi, li) in filled_pairs:
+                continue
+            try:
+                nfil = int(float(r.get("n_filings") or 1))
+                if r.get("year") and r.get("quarter") and not r.get("first_year"):
+                    qs = [(r["year"], r["quarter"])]
+                else:
+                    qs = _quarters_in_span(r["first_year"], r["first_q"], r["last_year"], r["last_q"])
+            except Exception:
+                continue
+            share = max(1, nfil)
+            for y, q in qs:
+                months[(fi, li)][q_to_month(y, q)] += share
+            stats["span_rows"] += 1
+    for (fi, li), mos in months.items():
+        total = sum(mos.values())
+        rec_v = max(1, int(total))
+        # add once with all months
+        g.add_e(fi, li, 49, rec_v, 0, drawn=None)
+        rec = g.E[(fi, li, 49)]
+        rec["months"].update(mos)
+        rec["span"] = None
         stats["edges"] += 1
     print("typ49", dict(stats), flush=True)
     return dict(stats)
@@ -553,6 +730,17 @@ def main(argv: list[str]) -> None:
             fcq_paths.append(p)
         elif "roster" in p.name:
             ros_paths.append(p)
+    ld_paths = []
+    for a in argv:
+        pth = Path(a)
+        if "ld203" in pth.name or (pth.exists() and "edges_ld203" in pth.name):
+            ld_paths.append(pth)
+        elif "client_quarter" in pth.name:
+            pass  # already in fcq_paths
+        elif "roster" in pth.name:
+            pass
+    if ld_paths:
+        extra["ld203"] = add_ld203(g, ld_paths)
     if any(p.exists() and p != V6 / "firm_client_quarter.csv" for p in fcq_paths):
         extra["typ50"] = add_typ50(g, fcq_paths)
         extra["typ49"] = add_typ49(g, ros_paths)

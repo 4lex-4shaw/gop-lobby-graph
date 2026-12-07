@@ -1,0 +1,30 @@
+{
+  "computed_at": "2026-12-07T08:56:56-05:00",
+  "years": [
+    2010
+  ],
+  "nread": 90986,
+  "nskip": 0,
+  "nwant": 34800,
+  "nkeys": 31241,
+  "fcq_rows": 23970,
+  "roster_rows": 2338,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2010_2010.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2010_2010.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2010_2010.csv",
+  "roster_quarter_rows": 8149,
+  "ballard_ld2_by_year": {},
+  "ballard_ld2_total": 0,
+  "nar_client_ld2_by_year": {},
+  "nar_client_ld2_total": 0,
+  "client_spend_path": "/workspace/gop-lobby-graph/full/hist2009/derived/client_spend_by_year_2010_2010.csv",
+  "client_spend_key": "global_client_id",
+  "registrant_income_path": "/workspace/gop-lobby-graph/full/hist2009/derived/registrant_income_by_year_2010_2010.csv",
+  "ballard_all_registrants_by_year": {},
+  "nar_all_registrants_by_year": {
+    "2010": {
+      "outside_firm_income": 570000.0,
+      "inhouse_expenses": 17500000.0
+    }
+  }
+}

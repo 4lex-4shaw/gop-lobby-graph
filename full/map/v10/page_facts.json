@@ -1,0 +1,4 @@
+{
+ "lda_prose": "LD-2 and LD-203 filings for 2009–2022 (every filing for those years, crawled from lda.gov 2026-12-01 to 12-02 ET) are now on the map: dated lobbyist-at-firm ties for each year a map lobbyist appears on a map firm's LD-2s, firm → client income by year for every map firm back to 2009 (clients under $500,000 in 2009–2026 are combined into one \"Smaller LD-2 clients\" node so firm totals stay complete), and LD-203 contributions from map lobbyists to members (items that repeat an FEC row are dropped). Ballard Partners has no federal LD-2 filings before 2017. In-house filers such as the National Association of Realtors report lobbying expenses rather than firm income, so their own spending is not a firm → client tie; only fees paid to map firms are.",
+ "dates_prose": "LDA LD-2 and LD-203 now run 2009Q1–2026Q3 (2009–2022 crawled 2026-12-01 to 12-02 ET); FEC individual files for 2023–26 are dated 2026-11-15 to 11-18."
+}

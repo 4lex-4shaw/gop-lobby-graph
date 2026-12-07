@@ -1,0 +1,32 @@
+{
+  "computed_at": "2026-12-07T08:57:07-05:00",
+  "years": [
+    2012
+  ],
+  "nread": 77892,
+  "nskip": 0,
+  "nwant": 31154,
+  "nkeys": 28441,
+  "fcq_rows": 21931,
+  "roster_rows": 2258,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2012_2012.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2012_2012.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2012_2012.csv",
+  "roster_quarter_rows": 7927,
+  "ballard_ld2_by_year": {},
+  "ballard_ld2_total": 0,
+  "nar_client_ld2_by_year": {
+    "2012": 10000.0
+  },
+  "nar_client_ld2_total": 10000.0,
+  "client_spend_path": "/workspace/gop-lobby-graph/full/hist2009/derived/client_spend_by_year_2012_2012.csv",
+  "client_spend_key": "global_client_id",
+  "registrant_income_path": "/workspace/gop-lobby-graph/full/hist2009/derived/registrant_income_by_year_2012_2012.csv",
+  "ballard_all_registrants_by_year": {},
+  "nar_all_registrants_by_year": {
+    "2012": {
+      "outside_firm_income": 340000.0,
+      "inhouse_expenses": 41380000.0
+    }
+  }
+}

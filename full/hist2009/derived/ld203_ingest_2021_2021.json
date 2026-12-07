@@ -1,0 +1,18 @@
+{
+  "computed_at": "2026-12-07T08:55:18-05:00",
+  "years": [
+    2021
+  ],
+  "nread": 36166,
+  "nskip": 0,
+  "nitems": 8910,
+  "rows": 4995,
+  "people": 364,
+  "stat": {
+    "no_member": 3526,
+    "kept": 4995,
+    "dup": 380,
+    "non_feca": 9
+  },
+  "path": "/workspace/gop-lobby-graph/full/hist2009/derived/edges_ld203_2021_2021.csv"
+}

@@ -1,0 +1,73 @@
+year 2019 read 80047 map-filings 42160 keys 38224
+{
+  "computed_at": "2026-12-07T08:56:21-05:00",
+  "years": [
+    2019
+  ],
+  "nread": 80047,
+  "nskip": 0,
+  "nwant": 42160,
+  "nkeys": 38224,
+  "fcq_rows": 30471,
+  "roster_rows": 2767,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2019_2019.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2019_2019.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2019_2019.csv",
+  "roster_quarter_rows": 9842,
+  "ballard_ld2_by_year": {
+    "2019": 18790000.0
+  },
+  "ballard_ld2_total": 18790000.0,
+  "nar_client_ld2_by_year": {
+    "2019": 680000.0
+  },
+  "nar_client_ld2_total": 680000.0,
+  "client_spend_path": "/workspace/gop-lobby-graph/full/hist2009/derived/client_spend_by_year_2019_2019.csv",
+  "registrant_income_path": "/workspace/gop-lobby-graph/full/hist2009/derived/registrant_income_by_year_2019_2019.csv",
+  "ballard_all_registrants_by_year": {
+    "2019": 18790000.0
+  },
+  "nar_all_registrants_by_year": {
+    "2019": {
+      "outside_firm_income": 930000.0,
+      "inhouse_expenses": 0.0
+    }
+  }
+}
+year 2019 read 80047 map-filings 42160 keys 38224
+{
+  "computed_at": "2026-12-07T08:57:45-05:00",
+  "years": [
+    2019
+  ],
+  "nread": 80047,
+  "nskip": 0,
+  "nwant": 42160,
+  "nkeys": 38224,
+  "fcq_rows": 30471,
+  "roster_rows": 2767,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2019_2019.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2019_2019.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2019_2019.csv",
+  "roster_quarter_rows": 9842,
+  "ballard_ld2_by_year": {
+    "2019": 18790000.0
+  },
+  "ballard_ld2_total": 18790000.0,
+  "nar_client_ld2_by_year": {
+    "2019": 680000.0
+  },
+  "nar_client_ld2_total": 680000.0,
+  "client_spend_path": "/workspace/gop-lobby-graph/full/hist2009/derived/client_spend_by_year_2019_2019.csv",
+  "client_spend_key": "global_client_id",
+  "registrant_income_path": "/workspace/gop-lobby-graph/full/hist2009/derived/registrant_income_by_year_2019_2019.csv",
+  "ballard_all_registrants_by_year": {
+    "2019": 18790000.0
+  },
+  "nar_all_registrants_by_year": {
+    "2019": {
+      "outside_firm_income": 680000.0,
+      "inhouse_expenses": 41120000.0
+    }
+  }
+}

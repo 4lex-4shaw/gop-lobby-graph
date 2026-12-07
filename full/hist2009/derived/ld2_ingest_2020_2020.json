@@ -1,0 +1,36 @@
+{
+  "computed_at": "2026-12-07T08:57:51-05:00",
+  "years": [
+    2020
+  ],
+  "nread": 84097,
+  "nskip": 0,
+  "nwant": 47042,
+  "nkeys": 42356,
+  "fcq_rows": 33713,
+  "roster_rows": 2738,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2020_2020.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2020_2020.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2020_2020.csv",
+  "roster_quarter_rows": 9874,
+  "ballard_ld2_by_year": {
+    "2020": 23800000.0
+  },
+  "ballard_ld2_total": 23800000.0,
+  "nar_client_ld2_by_year": {
+    "2020": 940000.0
+  },
+  "nar_client_ld2_total": 940000.0,
+  "client_spend_path": "/workspace/gop-lobby-graph/full/hist2009/derived/client_spend_by_year_2020_2020.csv",
+  "client_spend_key": "global_client_id",
+  "registrant_income_path": "/workspace/gop-lobby-graph/full/hist2009/derived/registrant_income_by_year_2020_2020.csv",
+  "ballard_all_registrants_by_year": {
+    "2020": 23800000.0
+  },
+  "nar_all_registrants_by_year": {
+    "2020": {
+      "outside_firm_income": 940000.0,
+      "inhouse_expenses": 83891000.0
+    }
+  }
+}

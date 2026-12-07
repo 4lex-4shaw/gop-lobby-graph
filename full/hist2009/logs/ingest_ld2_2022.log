@@ -1,0 +1,73 @@
+year 2022 read 93516 map-filings 54973 keys 50259
+{
+  "computed_at": "2026-12-07T08:56:39-05:00",
+  "years": [
+    2022
+  ],
+  "nread": 93516,
+  "nskip": 0,
+  "nwant": 54973,
+  "nkeys": 50259,
+  "fcq_rows": 41489,
+  "roster_rows": 3253,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2022_2022.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2022_2022.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2022_2022.csv",
+  "roster_quarter_rows": 11495,
+  "ballard_ld2_by_year": {
+    "2022": 17810000.0
+  },
+  "ballard_ld2_total": 17810000.0,
+  "nar_client_ld2_by_year": {
+    "2022": 1240000.0
+  },
+  "nar_client_ld2_total": 1240000.0,
+  "client_spend_path": "/workspace/gop-lobby-graph/full/hist2009/derived/client_spend_by_year_2022_2022.csv",
+  "registrant_income_path": "/workspace/gop-lobby-graph/full/hist2009/derived/registrant_income_by_year_2022_2022.csv",
+  "ballard_all_registrants_by_year": {
+    "2022": 17810000.0
+  },
+  "nar_all_registrants_by_year": {
+    "2022": {
+      "outside_firm_income": 1010000.0,
+      "inhouse_expenses": 0.0
+    }
+  }
+}
+year 2022 read 93516 map-filings 54973 keys 50259
+{
+  "computed_at": "2026-12-07T08:58:05-05:00",
+  "years": [
+    2022
+  ],
+  "nread": 93516,
+  "nskip": 0,
+  "nwant": 54973,
+  "nkeys": 50259,
+  "fcq_rows": 41489,
+  "roster_rows": 3253,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2022_2022.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2022_2022.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2022_2022.csv",
+  "roster_quarter_rows": 11495,
+  "ballard_ld2_by_year": {
+    "2022": 17810000.0
+  },
+  "ballard_ld2_total": 17810000.0,
+  "nar_client_ld2_by_year": {
+    "2022": 1240000.0
+  },
+  "nar_client_ld2_total": 1240000.0,
+  "client_spend_path": "/workspace/gop-lobby-graph/full/hist2009/derived/client_spend_by_year_2022_2022.csv",
+  "client_spend_key": "global_client_id",
+  "registrant_income_path": "/workspace/gop-lobby-graph/full/hist2009/derived/registrant_income_by_year_2022_2022.csv",
+  "ballard_all_registrants_by_year": {
+    "2022": 17810000.0
+  },
+  "nar_all_registrants_by_year": {
+    "2022": {
+      "outside_firm_income": 1240000.0,
+      "inhouse_expenses": 81480000.0
+    }
+  }
+}

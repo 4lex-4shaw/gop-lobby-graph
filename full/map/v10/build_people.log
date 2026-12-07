@@ -1,0 +1,81 @@
+{
+ "fla_payment_rows": 678,
+ "fla_src": "/workspace/gop-lobby-graph/full/map/v9/raw/fec_schedB_FABRIZIO_2026-12-02T115456-0500.jsonl",
+ "wiles_payment_rows": 30,
+ "wiles_payers": {
+  "RICHARD CLARK FOR CONGRESS": 1,
+  "JON HUNTSMAN FOR PRESIDENT INC.": 12,
+  "HPAC": 1,
+  "DONALD J. TRUMP FOR PRESIDENT, INC.": 2,
+  "REPUBLICAN NATIONAL COMMITTEE": 4,
+  "2020 JACKSONVILLE HOST COMMITTEE, INC.": 4,
+  "NEVER SURRENDER, INC.": 6
+ },
+ "wiles_contrib_rows": 26,
+ "wiles_employer_dates": {
+  "rcs": [
+   "2018-06-06",
+   "2024-06-08",
+   14
+  ],
+  "ballard": [
+   "2018-06-22",
+   "2020-07-22",
+   3
+  ]
+ },
+ "fab_contrib_rows": 6,
+ "fab_employer_dates": [
+  "2009-09-27",
+  "2024-03-12"
+ ],
+ "computed_at": "2026-12-07T09:05:03-05:00",
+ "new_nodes": 96,
+ "new_edges": 149,
+ "dropped_nonpositive": 0,
+ "old_nodes": 18324,
+ "old_edges": 92149,
+ "new_node_kinds": {
+  "P": 2,
+  "V": 2,
+  "C": 92
+ },
+ "ties": {
+  "Susie Wiles": 29,
+  "Tony Fabrizio": 7,
+  "Fabrizio Lee & Associates": 114,
+  "Right Coast Strategies": 1
+ },
+ "ties_by_type": {
+  "wiles": {
+   "53": 7,
+   "55": 10,
+   "0": 8,
+   "18": 1,
+   "54": 2,
+   "16": 1
+  },
+  "fab": {
+   "55": 4,
+   "0": 2,
+   "54": 1
+  },
+  "fla": {
+   "53": 113,
+   "54": 1
+  }
+ },
+ "money": {
+  "wiles": 197119,
+  "fab": 24035,
+  "fla": 51642491
+ },
+ "ids": {
+  "WILES": 18324,
+  "FAB": 18325,
+  "FLA": 18326,
+  "RCS": 18327,
+  "BALLARD": 1663,
+  "WH": 836
+ }
+}

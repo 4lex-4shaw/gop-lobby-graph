@@ -1,0 +1,60 @@
+year 2013 read 75822 map-filings 32062 keys 29018
+{
+  "computed_at": "2026-12-07T08:55:50-05:00",
+  "years": [
+    2013
+  ],
+  "nread": 75822,
+  "nskip": 0,
+  "nwant": 32062,
+  "nkeys": 29018,
+  "fcq_rows": 22458,
+  "roster_rows": 2296,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2013_2013.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2013_2013.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2013_2013.csv",
+  "roster_quarter_rows": 8097,
+  "ballard_ld2_by_year": {},
+  "ballard_ld2_total": 0,
+  "nar_client_ld2_by_year": {
+    "2013": 10000.0
+  },
+  "nar_client_ld2_total": 10000.0,
+  "client_spend_path": "/workspace/gop-lobby-graph/full/hist2009/derived/client_spend_by_year_2013_2013.csv",
+  "registrant_income_path": "/workspace/gop-lobby-graph/full/hist2009/derived/registrant_income_by_year_2013_2013.csv",
+  "ballard_all_registrants_by_year": {},
+  "nar_all_registrants_by_year": {}
+}
+year 2013 read 75822 map-filings 32062 keys 29018
+{
+  "computed_at": "2026-12-07T08:57:12-05:00",
+  "years": [
+    2013
+  ],
+  "nread": 75822,
+  "nskip": 0,
+  "nwant": 32062,
+  "nkeys": 29018,
+  "fcq_rows": 22458,
+  "roster_rows": 2296,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2013_2013.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2013_2013.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2013_2013.csv",
+  "roster_quarter_rows": 8097,
+  "ballard_ld2_by_year": {},
+  "ballard_ld2_total": 0,
+  "nar_client_ld2_by_year": {
+    "2013": 10000.0
+  },
+  "nar_client_ld2_total": 10000.0,
+  "client_spend_path": "/workspace/gop-lobby-graph/full/hist2009/derived/client_spend_by_year_2013_2013.csv",
+  "client_spend_key": "global_client_id",
+  "registrant_income_path": "/workspace/gop-lobby-graph/full/hist2009/derived/registrant_income_by_year_2013_2013.csv",
+  "ballard_all_registrants_by_year": {},
+  "nar_all_registrants_by_year": {
+    "2013": {
+      "outside_firm_income": 350000.0,
+      "inhouse_expenses": 38500000.0
+    }
+  }
+}

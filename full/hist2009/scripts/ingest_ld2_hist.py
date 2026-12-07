@@ -20,6 +20,15 @@ REPO = Path("/workspace/gop-lobby-graph")
 RAW = REPO / "full/hist2009/ld2/raw"
 OUT = REPO / "full/hist2009/derived"
 OUT.mkdir(parents=True, exist_ok=True)
+
+
+def keep_prev(path):
+    """Never delete: move an existing output aside as .prev_<timestamp> before rewriting."""
+    path = Path(path)
+    if path.exists():
+        ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+        path.rename(path.with_name(path.name + f".prev_{ts}"))
+    return path
 V6 = REPO / "full/map/v6"
 V7 = REPO / "full/map/v7"
 
@@ -100,6 +109,7 @@ def want_filing(reg: dict, idset: set[str], names: set[str]) -> tuple[bool, str]
 def ingest(years: list[int], partial: bool = False) -> dict:
     idset, names, _ = load_map_firms()
     best = {}  # (rid, cid, y, q) -> (posted, rec_view)
+    allbest = {}  # all registrants: (rid, cid, y, q) -> (posted, income, expenses, rn, cn)
     nread = nskip = nwant = 0
     used_years = []
     for y in years:
@@ -124,6 +134,20 @@ def ingest(years: list[int], partial: bool = False) -> dict:
                     continue
                 rec = wrap.get("raw") or wrap
                 reg = rec.get("registrant") or {}
+                # all-registrant client spend (outside income + in-house expenses), latest filing wins
+                _cl = rec.get("client") or {}
+                _q = period_of(rec.get("filing_type") or "", rec.get("filing_period") or "")
+                if _q:
+                    _k = (str(reg.get("id") or ""), str(_cl.get("id") or _cl.get("client_id") or ""), int(rec.get("filing_year") or y), _q)
+                    _posted = rec.get("dt_posted") or ""
+                    _prev = allbest.get(_k)
+                    if not _prev or _posted > _prev[0]:
+                        def _f(x):
+                            try:
+                                return float(x) if x not in (None, "") else None
+                            except Exception:
+                                return None
+                        allbest[_k] = (_posted, _f(rec.get("income")), _f(rec.get("expenses")), reg.get("name") or "", _cl.get("name") or "")
                 ok, rid = want_filing(reg, idset, names)
                 if not ok or not rid:
                     continue
@@ -185,7 +209,7 @@ def ingest(years: list[int], partial: bool = False) -> dict:
 
     tag = f"{min(used_years)}_{max(used_years)}" if used_years else "none"
     fcq_path = OUT / f"firm_client_quarter_{tag}.csv"
-    with fcq_path.open("w", newline="") as f:
+    with keep_prev(fcq_path).open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["registrant_id", "registrant", "client_id", "client", "year", "quarter", "income"])
         nfcq = 0
@@ -196,7 +220,7 @@ def ingest(years: list[int], partial: bool = False) -> dict:
             nfcq += 1
 
     ros_path = OUT / f"firm_roster_dated_{tag}.csv"
-    with ros_path.open("w", newline="") as f:
+    with keep_prev(ros_path).open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["registrant_id", "registrant", "lda_lobbyist_id", "lobbyist", "first_year", "first_q", "last_year", "last_q", "n_filings"])
         nros = 0
@@ -204,8 +228,64 @@ def ingest(years: list[int], partial: bool = False) -> dict:
             qs_sorted = sorted(qs, key=lambda t: q_ord(t[0], t[1]))
             fy, fq = qs_sorted[0]
             ly, lq = qs_sorted[-1]
-            w.writerow([rid, firm_name.get(rid, ""), lid, lobbyist_name.get(lid, ""), fy, fq[1] if str(fq).startswith("Q") else fq, ly, lq[1] if str(lq).startswith("Q") else lq, len(qs_sorted)])
+            w.writerow([rid, firm_name.get(rid, ""), lid, lobbyist_name.get(lid, ""), fy, fq, ly, lq, len(qs_sorted)])
             nros += 1
+
+    qros_path = OUT / f"firm_roster_quarters_{tag}.csv"
+    with keep_prev(qros_path).open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["registrant_id", "registrant", "lda_lobbyist_id", "lobbyist", "year", "quarter", "n_filings"])
+        nqros = 0
+        for (rid, lid), qs in sorted(appear.items()):
+            cnt = collections.Counter(qs)
+            for (y, q), n in sorted(cnt.items(), key=lambda t: q_ord(t[0][0], t[0][1])):
+                w.writerow([rid, firm_name.get(rid, ""), lid, lobbyist_name.get(lid, ""), y, q, n])
+                nqros += 1
+
+    # all-registrant client spend by year: outside-firm income and in-house (self-filer) expenses
+    cs = collections.defaultdict(lambda: [0.0, 0.0, set(), ""])
+    reg_tot = collections.defaultdict(lambda: [0.0, ""])
+    for (rid, cid, y, q), (posted, inc, exp, rn, cn) in allbest.items():
+        key = (cid, y)
+        rec = cs[key]
+        rec[3] = cn or rec[3]
+        if exp is not None and inc is None:
+            rec[1] += exp
+        elif inc:
+            rec[0] += inc
+            rec[2].add(rid)
+        if inc:
+            reg_tot[(rid, y)][0] += inc
+        reg_tot[(rid, y)][1] = rn or reg_tot[(rid, y)][1]
+    cs_path = OUT / f"client_spend_by_year_{tag}.csv"
+    with keep_prev(cs_path).open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["client_id", "client", "year", "outside_firm_income", "inhouse_expenses", "n_outside_registrants", "computed_at"])
+        now = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
+        for (cid, y), (inc, exp, regs, cn) in sorted(cs.items()):
+            if inc <= 0 and exp <= 0:
+                continue
+            w.writerow([cid, cn, y, f"{inc:.2f}", f"{exp:.2f}", len(regs), now])
+    rt_path = OUT / f"registrant_income_by_year_{tag}.csv"
+    with keep_prev(rt_path).open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["registrant_id", "registrant", "year", "income"])
+        for (rid, y), (inc, rn) in sorted(reg_tot.items()):
+            if inc > 0:
+                w.writerow([rid, rn, y, f"{inc:.2f}"])
+    def _nar(cn):
+        u = (cn or "").upper()
+        return "NATIONAL ASSOCIATION" in u and "REALTOR" in u
+    nar_all = {}
+    for (cid, y), (inc, exp, regs, cn) in cs.items():
+        if _nar(cn):
+            d = nar_all.setdefault(str(y), {"outside_firm_income": 0.0, "inhouse_expenses": 0.0})
+            d["outside_firm_income"] += inc
+            d["inhouse_expenses"] += exp
+    ballard_all = {}
+    for (rid, y), (inc, rn) in reg_tot.items():
+        if rid == "401104288" or (rn or "").upper().strip() == "BALLARD PARTNERS":
+            ballard_all[str(y)] = ballard_all.get(str(y), 0.0) + inc
 
     # Ballard / NAR year totals
     def year_tot(pred):
@@ -228,12 +308,19 @@ def ingest(years: list[int], partial: bool = False) -> dict:
         roster_rows=nros,
         fcq_path=str(fcq_path),
         roster_path=str(ros_path),
+        roster_quarters_path=str(qros_path),
+        roster_quarter_rows=nqros,
         ballard_ld2_by_year=ballard,
         ballard_ld2_total=sum(ballard.values()),
         nar_client_ld2_by_year=nar,
         nar_client_ld2_total=sum(nar.values()),
+        client_spend_path=str(cs_path),
+        client_spend_key="global_client_id",
+        registrant_income_path=str(rt_path),
+        ballard_all_registrants_by_year=ballard_all,
+        nar_all_registrants_by_year=nar_all,
     )
-    (OUT / f"ld2_ingest_{tag}.json").write_text(json.dumps(stats, indent=2) + "\n")
+    keep_prev(OUT / f"ld2_ingest_{tag}.json").write_text(json.dumps(stats, indent=2) + "\n")
     print(json.dumps(stats, indent=2), flush=True)
     return stats
 

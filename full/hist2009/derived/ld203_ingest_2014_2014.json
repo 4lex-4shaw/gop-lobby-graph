@@ -1,0 +1,18 @@
+{
+  "computed_at": "2026-12-07T08:54:56-05:00",
+  "years": [
+    2014
+  ],
+  "nread": 33654,
+  "nskip": 0,
+  "nitems": 3238,
+  "rows": 819,
+  "people": 124,
+  "stat": {
+    "no_member": 2361,
+    "kept": 819,
+    "non_feca": 15,
+    "dup": 43
+  },
+  "path": "/workspace/gop-lobby-graph/full/hist2009/derived/edges_ld203_2014_2014.csv"
+}

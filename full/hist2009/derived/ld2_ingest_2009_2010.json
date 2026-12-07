@@ -1,0 +1,21 @@
+{
+  "computed_at": "2026-12-01T18:57:06-05:00",
+  "years": [
+    2009,
+    2010
+  ],
+  "nread": 186686,
+  "nskip": 0,
+  "nwant": 70247,
+  "nkeys": 61608,
+  "fcq_rows": 47051,
+  "roster_rows": 2757,
+  "fcq_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_client_quarter_2009_2010.csv",
+  "roster_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_dated_2009_2010.csv",
+  "roster_quarters_path": "/workspace/gop-lobby-graph/full/hist2009/derived/firm_roster_quarters_2009_2010.csv",
+  "roster_quarter_rows": 16297,
+  "ballard_ld2_by_year": {},
+  "ballard_ld2_total": 0,
+  "nar_client_ld2_by_year": {},
+  "nar_client_ld2_total": 0
+}

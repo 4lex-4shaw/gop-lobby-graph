@@ -1,0 +1,19 @@
+year 2015 read 33280 kept 1230
+{
+  "computed_at": "2026-12-07T08:54:59-05:00",
+  "years": [
+    2015
+  ],
+  "nread": 33280,
+  "nskip": 0,
+  "nitems": 4303,
+  "rows": 1230,
+  "people": 155,
+  "stat": {
+    "no_member": 2936,
+    "kept": 1230,
+    "dup": 130,
+    "non_feca": 7
+  },
+  "path": "/workspace/gop-lobby-graph/full/hist2009/derived/edges_ld203_2015_2015.csv"
+}

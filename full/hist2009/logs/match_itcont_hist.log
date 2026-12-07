@@ -1,0 +1,40 @@
+people 21408 map_L 584 name-keys 27979
+cycle 10 stream_rows 45566 kept_so_far 15644
+cycle 12 stream_rows 48654 kept_so_far 32835
+cycle 14 stream_rows 50594 kept_so_far 52542
+cycle 16 stream_rows 113777 kept_so_far 77540
+cycle 18 stream_rows 179770 kept_so_far 110573
+cycle 20 stream_rows 426855 kept_so_far 150856
+cycle 22 stream_rows 441014 kept_so_far 199338
+{
+  "computed_at": "2026-12-01T14:54:54-05:00",
+  "stats": {
+    "name_hit": 1306230,
+    "high_employer_matches_registrant": 133943,
+    "off_map": 157105,
+    "ambiguous": 27680,
+    "low_dc_area_professional": 47096,
+    "on_map": 42233,
+    "medium_lobbying_occupation": 18299,
+    "pre2009": 6
+  },
+  "rejected": {
+    "no_employer_or_occupation_evidence": 1067092,
+    "nonpositive": 12114
+  },
+  "rows": 199338,
+  "on_map": 42233,
+  "off_map": 157105,
+  "people": 6854,
+  "map_people": 456,
+  "ambiguous_rows": 27680,
+  "cycles": [
+    "10",
+    "12",
+    "14",
+    "16",
+    "18",
+    "20",
+    "22"
+  ]
+}

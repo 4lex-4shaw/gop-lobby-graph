@@ -42,7 +42,7 @@ def already_running_years():
         if 'crawl_lda_year.py' not in line: continue
         parts=line.split()
         try:
-            i=parts.index('crawl_lda_year.py')
+            i=next(i for i,p in enumerate(parts) if p.endswith('crawl_lda_year.py'))
             kind,y=parts[i+1],int(parts[i+2])
             found[kind].add(y)
         except Exception:

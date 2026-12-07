@@ -16,9 +16,16 @@ else:
     sys.exit('kind must be ld2 or ld203')
 os.makedirs(root, exist_ok=True)
 base=os.path.join(root,f'{kind}_{year}')
-state=base+'.next'; donef=base+'.done'
+state=base+'.next'; donef=base+'.done'; lockf=base+'.lock'
 if os.path.exists(donef):
     print('already done',kind,year,file=sys.stderr); sys.exit(0)
+import fcntl
+_lock=open(lockf,'w')
+try:
+    fcntl.flock(_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+except BlockingIOError:
+    print('already running',kind,year,file=sys.stderr); sys.exit(0)
+_lock.write(str(os.getpid())); _lock.flush()
 u=open(state).read().strip() if os.path.exists(state) else ''
 if not u:
     u=endpoint+'?'+urllib.parse.urlencode(params)
