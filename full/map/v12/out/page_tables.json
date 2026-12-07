@@ -1,0 +1,3864 @@
+{
+ "ent": {
+  "INA25": {
+   "filed": 241471551.72,
+   "press": 0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 0,
+   "donors": 848,
+   "onmap": 194
+  },
+  "LIB": {
+   "filed": 50000000.0,
+   "press": 82750000.0,
+   "settle": 53000000.0,
+   "pledged": 0,
+   "named_undisclosed": 1,
+   "donors": 13,
+   "onmap": 5
+  },
+  "BOP": {
+   "filed": 0,
+   "press": 120000000.0,
+   "settle": 0,
+   "pledged": 14200000000.0,
+   "named_undisclosed": 4,
+   "donors": 9,
+   "onmap": 8
+  },
+  "BALL": {
+   "filed": 2500000.0,
+   "press": 0,
+   "settle": 22000000.0,
+   "pledged": 308870000.0,
+   "named_undisclosed": 4,
+   "donors": 62,
+   "onmap": 33
+  },
+  "F250": {
+   "filed": 9100000.0,
+   "press": 2000000.0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 18,
+   "donors": 23,
+   "onmap": 21
+  },
+  "KC": {
+   "filed": 3440500.0,
+   "press": 0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 0,
+   "donors": 13,
+   "onmap": 12
+  },
+  "TKCF": {
+   "filed": 250000.0,
+   "press": 0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 0,
+   "donors": 1,
+   "onmap": 1
+  },
+  "TRN25": {
+   "filed": 0,
+   "press": 0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 45,
+   "donors": 45,
+   "onmap": 1
+  },
+  "FTF": {
+   "filed": 2000000.0,
+   "press": 0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 1,
+   "donors": 2,
+   "onmap": 1
+  },
+  "INA17": {
+   "filed": 107150609.37,
+   "press": 0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 0,
+   "donors": 920,
+   "onmap": 85
+  },
+  "LIBF": {
+   "filed": 0,
+   "press": 0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 0,
+   "donors": 0,
+   "onmap": 0
+  },
+  "DJTF": {
+   "filed": 2758370.0,
+   "press": 0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 0,
+   "donors": 15,
+   "onmap": 0
+  },
+  "SAG": {
+   "filed": 27700000.0,
+   "press": 0,
+   "settle": 0,
+   "pledged": 0,
+   "named_undisclosed": 0,
+   "donors": 4,
+   "onmap": 1
+  }
+ },
+ "n_donor_nodes": 1871,
+ "n_lobby_clients": 267,
+ "n_maga4": 80,
+ "gave_by_lobby_clients": 274352163.75,
+ "gave_by_maga4": 140798053.18,
+ "top": [
+  {
+   "node": 815,
+   "name": "Embassy of the United Arab Emirates",
+   "kind": "F",
+   "gave": 100000000.0,
+   "settle": 0.0,
+   "pledged": 1200000000.0,
+   "ents": [
+    "BOP"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 18433,
+   "name": "Donald J. Trump",
+   "kind": "D",
+   "gave": 53000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 4071,
+   "name": "SB GROUP US DBA SOFTBANK GROUP US, INC.",
+   "kind": "K",
+   "gave": 50000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [
+    "Fierce Government Relations",
+    "Tiber Creek Group"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 18439,
+   "name": "Howard Lutnick",
+   "kind": "D",
+   "gave": 25000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB",
+    "TRN25"
+   ],
+   "undisc": [
+    "TRN25"
+   ],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 11159,
+   "name": "GOOGLE, INC.",
+   "kind": "K",
+   "gave": 1285000.0,
+   "settle": 22000000.0,
+   "pledged": 0.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Crossroads Strategies, LLC",
+    "Dutko Worldwide, LLC",
+    "Franklin Square Group, LLC",
+    "Holland & Knight",
+    "Hunton Andrews Kurth LLP (formerly Hunton & Williams Llp)",
+    "King & Spalding LLP",
+    "Liberty Partners Group, LLC",
+    "Nelson Mullins Riley & Scarborough",
+    "Prime Policy Group",
+    "Rubin, Turnbull & Associates",
+    "The Ingram Group LLC",
+    "The Normandy Group, LLC",
+    "The Raben Group",
+    "Venable, LLP",
+    "Wilmer Cutler Pickering Hale And Dorr LLP"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 591,
+   "name": "Meta Platforms, Inc.",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 22000000.0,
+   "pledged": 5000000.0,
+   "ents": [
+    "BALL",
+    "INA25",
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [
+    "Avoq, LLC",
+    "Baker & Hostetler LLP",
+    "Capitol Tax Partners, LLP",
+    "Elevate Government Affairs, LLC",
+    "Harbinger Strategies, LLC",
+    "Mason Street Consulting, LLC",
+    "Mehlman Consulting, Inc.",
+    "Mindset Advocacy, LLC",
+    "Ogr",
+    "Salt Point Strategies",
+    "Stanton Park Group",
+    "Sternhell Group",
+    "Telemedia Policy Corp.",
+    "The Williams Group",
+    "Thegroup Dc, LLC"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 2770,
+   "name": "The Embassy of the Kingdom of Morocco",
+   "kind": "F",
+   "gave": 20000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "BOP"
+   ],
+   "undisc": [
+    "BOP"
+   ],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 18517,
+   "name": "American Prosperity Alliance",
+   "kind": "D",
+   "gave": 17000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "SAG"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 5994,
+   "name": "PARAMOUNT GLOBAL (FORMERLY VIACOMCBS INC.)",
+   "kind": "K",
+   "gave": 0.0,
+   "settle": 16000000.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [
+    "Becker & Poliakoff, P.a.",
+    "Capitol Counsel LLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 4660,
+   "name": "THE WALT DISNEY COMPANY",
+   "kind": "K",
+   "gave": 0.0,
+   "settle": 15000000.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [
+    "Alpine Advisors",
+    "Ballard Partners",
+    "Becker & Poliakoff, P.a.",
+    "Cgcn Group, LLC",
+    "Ernst & Young LLP (washington Council Ernst & Young)",
+    "Ferox Strategies",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Goodlatte Group, LLC F.k.a. Robert Goodlatte",
+    "Polsinelli PC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 18518,
+   "name": "MAGA Action Inc.",
+   "kind": "D",
+   "gave": 7700000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "SAG"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 4753,
+   "name": "CHEVRON U.S.A., INC.",
+   "kind": "K",
+   "gave": 6150000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "BGR Government Affairs, LLC",
+    "Ballard Partners",
+    "Mehlman Consulting, Inc.",
+    "Mindset Advocacy, LLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 18965,
+   "name": "Pilgrim's Pride Corporation",
+   "kind": "D",
+   "gave": 5000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 19173,
+   "name": "Sheldon G Adelson",
+   "kind": "D",
+   "gave": 5000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 2633,
+   "name": "Ripple Labs Inc.",
+   "kind": "K",
+   "gave": 4889345.33,
+   "settle": 0.0,
+   "pledged": 5000000.0,
+   "ents": [
+    "BALL",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Baker & Hostetler LLP",
+    "Ballard Partners",
+    "Conaway Graves Group, LLC",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Fs Vector LLC",
+    "Michael Best Strategies LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 19077,
+   "name": "Warren A Stephens",
+   "kind": "D",
+   "gave": 4000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 590,
+   "name": "United Airlines, Inc.",
+   "kind": "K",
+   "gave": 4000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250",
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Alignment Government Strategies",
+    "Ballard Partners",
+    "Cornerstone Government Affairs",
+    "Covington & Burling LLP",
+    "Forbes-tate",
+    "Holland & Knight",
+    "Manatt, Phelps, And Phillips",
+    "Mehlman Consulting, Inc.",
+    "Michael Best Strategies LLC",
+    "The Duberstein Group Inc.",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 4078,
+   "name": "QUALCOMM, INC.",
+   "kind": "K",
+   "gave": 3000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25",
+    "SAG"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "ArentFox Schiff LLP",
+    "BGR Government Affairs, LLC",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Capitol Tax Partners, LLP",
+    "Carmen Group Incorporated",
+    "Covington & Burling LLP",
+    "Dla Piper LLP (us)",
+    "Dutko Worldwide, LLC",
+    "Mercury Public Affairs, LLC",
+    "Tiber Creek Group"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 15621,
+   "name": "CHEVRON CORP",
+   "kind": "K",
+   "gave": 2525000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Capitol Counsel LLC",
+    "Mayer Brown LLP",
+    "Ogr",
+    "Sidley Austin LLP",
+    "Twinlogic Strategies, LLP"
+   ],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 2846,
+   "name": "RTX CORPORATION AND AFFILIATES",
+   "kind": "K",
+   "gave": 2503000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250",
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Dla Piper LLP (us)",
+    "Innovative Federal Strategies, LLC",
+    "Invariant LLC",
+    "S-3 Group",
+    "Thorn Run Partners"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 5148,
+   "name": "VANTIVE US HEALTHCARE LLC",
+   "kind": "K",
+   "gave": 2500000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "BALL"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Porterfield, Fettig & Sears, LLC",
+    "The Nickles Group, LLC",
+    "Todd Strategy Group"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 629,
+   "name": "AT&T",
+   "kind": "K",
+   "gave": 2082483.43,
+   "settle": 0.0,
+   "pledged": 5000000.0,
+   "ents": [
+    "BALL",
+    "INA17"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 8981,
+   "name": "GENERAL MOTORS LLC",
+   "kind": "K",
+   "gave": 2036650.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ballard Partners",
+    "Ben Barnes Group LP",
+    "Bockorny Group, Inc.",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Cgcn Group, LLC",
+    "Covington & Burling LLP",
+    "Dutko Worldwide, LLC",
+    "Elevate Government Affairs, LLC",
+    "Ervin Graves Strategy Group, LLC",
+    "Fierce Government Relations",
+    "Gray Global Advisors, LLC",
+    "Greenberg Traurig, LLP",
+    "Hance Scarborough",
+    "Holland & Knight",
+    "King & Spalding LLP",
+    "Miller Strategies, LLC",
+    "Missy Edwards Strategies, LLC",
+    "Navigators Global LLC (formerly Dc Navigators, Llc)",
+    "Nelson Mullins Riley & Scarborough",
+    "Resolution Public Affairs, LLC",
+    "Ricchetti Incorporated",
+    "Roberti Global (f/k/a Roberti White, Llc)",
+    "S-3 Group",
+    "Sweeney & Associates LLC LLC",
+    "The Duberstein Group Inc.",
+    "The Majority Group, LLC",
+    "The Nickles Group, LLC",
+    "The Normandy Group, LLC",
+    "The Washington Tax & Public Policy Group",
+    "The Williams Group",
+    "Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 6769,
+   "name": "LOCKHEED MARTIN",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 10000000.0,
+   "ents": [
+    "BALL",
+    "F250",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [
+    "F250"
+   ],
+   "firms": [
+    "Acg Advocacy",
+    "BGR Government Affairs, LLC",
+    "Baker Donelson Bearman Caldwell & Berkowitz",
+    "Ballard Spahr LLP",
+    "Capitol Counsel LLC",
+    "Carmen Group Incorporated",
+    "Cassidy & Associates, Inc.",
+    "Cozen O'connor Public Strategies",
+    "Dla Piper LLP (us)",
+    "Ervin Graves Strategy Group, LLC",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Holly Strategies Incorporated",
+    "King & Spalding LLP",
+    "Michael Best Strategies LLC",
+    "Ml Strategies, LLC",
+    "National Group, LLP",
+    "Penn Avenue Partners",
+    "Plurus Strategies, LLC",
+    "Public Strategies Washington, Inc.",
+    "Strategic Marketing Innovations",
+    "The Mckeon Group, Inc.",
+    "Thegroup Dc, LLC",
+    "Tiber Creek Group",
+    "Van Scoyoc Associates",
+    "Venable, LLP"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 2372,
+   "name": "Tiktok Inc.",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Ballard Partners",
+    "Cozen O'connor Public Strategies",
+    "Crossroads Strategies, LLC",
+    "Dentons Us LLP",
+    "Mehlman Consulting, Inc."
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 1,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 599,
+   "name": "The Boeing Company",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [
+    "F250"
+   ],
+   "firms": [
+    "Avoq, LLC",
+    "Ballard Partners",
+    "Cornerstone Government Affairs",
+    "Crossroads Strategies, LLC",
+    "Gephardt Group Government Affairs",
+    "Mehlman Consulting, Inc.",
+    "Prime Policy Group",
+    "Roberti Global (f/k/a Roberti White, Llc)",
+    "S-3 Group",
+    "Squire Patton Boggs, LLP",
+    "The Simmons & Russell Group, LLC",
+    "Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)",
+    "Washington2 Advocates",
+    "Winston Taylor LLP (formerly Known As Winston & Strawn Llp)"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 4587,
+   "name": "FOX CORPORATION",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "FTF"
+   ],
+   "undisc": [],
+   "firms": [
+    "Alpine Advisors",
+    "Avoq, LLC",
+    "Becker & Poliakoff, P.a.",
+    "Capitol Counsel LLC",
+    "Cgcn Group, LLC",
+    "Empire Consulting Group",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "The Cormac Group, LLC",
+    "The Madison Group",
+    "The Smith-free Group, LLC",
+    "Todd Strategy Group"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 18519,
+   "name": "Bitcoin Advocacy Project",
+   "kind": "D",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "SAG"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 18539,
+   "name": "Melissa Argyros",
+   "kind": "D",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 18793,
+   "name": "Jared Isaacman",
+   "kind": "D",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 583,
+   "name": "Pfizer Inc",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Avoq, LLC",
+    "BGR Government Affairs, LLC",
+    "Bockorny Group, Inc.",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Cgcn Group, LLC",
+    "Cornerstone Government Affairs",
+    "Crowell Global Advisors",
+    "Dla Piper LLP (us)",
+    "Empire Consulting Group",
+    "Ernst & Young LLP (washington Council Ernst & Young)",
+    "Federal Health Policy Strategies",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Fti Government Affairs",
+    "Harbinger Strategies, LLC",
+    "Lincoln Policy Group",
+    "Marshall & Popp, LLC",
+    "Mehlman Consulting, Inc.",
+    "Miller Strategies, LLC",
+    "Nvg, LLC",
+    "Ogr",
+    "Resolution Public Affairs, LLC",
+    "Roberti Global (f/k/a Roberti White, Llc)",
+    "Sc Partners LLC",
+    "Squire Patton Boggs, LLP",
+    "Tarplin, Downs & Young, LLC",
+    "The Duberstein Group Inc.",
+    "The Raben Group",
+    "The Washington Tax & Public Policy Group",
+    "Thegroup Dc, LLC",
+    "Todd Strategy Group",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 19000,
+   "name": "Marlene Ricketts",
+   "kind": "D",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 18264,
+   "name": "ROBINHOOD MARKETS, INC.",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Blue Ridge Law & Policy, P.c.",
+    "Daly Consulting Group"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 19091,
+   "name": "Tang Family Trust Dtd",
+   "kind": "D",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 18018,
+   "name": "AMAZON",
+   "kind": "K",
+   "gave": 1946639.65,
+   "settle": 0.0,
+   "pledged": 5000000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "East End Group, LLC"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 635,
+   "name": "Fedex Corporation",
+   "kind": "K",
+   "gave": 1502671.19,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Bockorny Group, Inc.",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Bryan Cave Leighton Paisner LLP",
+    "Capitol Tax Partners, LLP",
+    "Dentons Us LLP",
+    "Elevate Government Affairs, LLC",
+    "Empire Consulting Group",
+    "Harbinger Strategies, LLC",
+    "Invariant LLC",
+    "Mehlman Consulting, Inc.",
+    "Ogr",
+    "The Washington Tax & Public Policy Group",
+    "Thegroup Dc, LLC",
+    "Thorn Run Partners",
+    "Van Scoyoc Associates"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 642,
+   "name": "Bank Of America Corporation",
+   "kind": "K",
+   "gave": 1500000.01,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Cleary Gottlieb Steen & Hamilton LLP",
+    "Crowell & Moring LLP",
+    "Empire Consulting Group",
+    "Forbes-tate",
+    "Mayer Brown LLP",
+    "Mercury Public Affairs, LLC",
+    "The Smith-free Group, LLC",
+    "Tiber Creek Group"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 18434,
+   "name": "Pratt Holding",
+   "kind": "D",
+   "gave": 1500000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 586,
+   "name": "Altria Client Services LLC",
+   "kind": "K",
+   "gave": 1500000.0,
+   "settle": 0.0,
+   "pledged": 5000000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 1,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 621,
+   "name": "RAI Services Company",
+   "kind": "K",
+   "gave": 1500000.0,
+   "settle": 0.0,
+   "pledged": 2500000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "KC",
+    "TKCF"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ats Communications, Inc. (dba Silbey Strategies)",
+    "BGR Government Affairs, LLC",
+    "Cgcn Group, LLC",
+    "Dentons Us LLP",
+    "Dla Piper LLP (us)",
+    "East End Group, LLC",
+    "Greenberg Traurig, LLP",
+    "Guidepoststrategies, LLC",
+    "Hecht Latham Spencer & Associates, Inc., Formerly Known As Hecht Spencer & Assoc",
+    "The Policy Group",
+    "The Smith-free Group, LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 3237,
+   "name": "THE DOW CHEMICAL COMPANY",
+   "kind": "K",
+   "gave": 1500000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Fierce Government Relations",
+    "Fti Government Affairs",
+    "Holland & Knight",
+    "Miller Strategies, LLC",
+    "The Duberstein Group Inc."
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 19990,
+   "name": "Richard Ebers Inside Sport And Ente",
+   "kind": "D",
+   "gave": 1409620.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "DJTF"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 3232,
+   "name": "COMCAST CORPORATION",
+   "kind": "K",
+   "gave": 1275000.0,
+   "settle": 0.0,
+   "pledged": 7500000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Aquia Group Inc.",
+    "Axadvocacy Government Relations",
+    "BGR Government Affairs, LLC",
+    "Baker Donelson Bearman Caldwell & Berkowitz",
+    "Ballard Partners",
+    "Blank Rome Government Relations",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Bryan Cave Leighton Paisner LLP",
+    "Capitol Counsel LLC",
+    "Dla Piper LLP (us)",
+    "Farragut Partners LLP",
+    "Fierce Government Relations",
+    "Forbes-tate",
+    "Fti Government Affairs",
+    "Gephardt Group Government Affairs",
+    "Gray Global Advisors, LLC",
+    "Greenberg Traurig, LLP",
+    "Guidepoststrategies, LLC",
+    "Harbinger Strategies, LLC",
+    "Holland & Knight",
+    "King & Spalding LLP",
+    "Lincoln Policy Group",
+    "Miller Strategies, LLC",
+    "Nelson Mullins Riley & Scarborough",
+    "Nvg, LLC",
+    "Ogr",
+    "Penn Avenue Partners",
+    "Polaris Government Relations, LLC",
+    "Putalastrategies",
+    "Radius Advocacy, LLC",
+    "Salt Point Strategies",
+    "Stewart Strategies And Solutions, LLC",
+    "The Duberstein Group Inc.",
+    "The Joseph Group, LLC",
+    "The Nickles Group, LLC",
+    "The Normandy Group, LLC",
+    "The Washington Tax & Public Policy Group",
+    "Thegroup Dc, LLC",
+    "Thorn Run Partners",
+    "Van Scoyoc Associates",
+    "West Front Strategies LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ],
+   "conf": 1,
+   "m4": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 574,
+   "name": "Microsoft",
+   "kind": "K",
+   "gave": 1250000.0,
+   "settle": 0.0,
+   "pledged": 10000000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 11266,
+   "name": "NEXTERA ENERGY",
+   "kind": "K",
+   "gave": 1250000.0,
+   "settle": 0.0,
+   "pledged": 4000000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Alignment Government Strategies",
+    "Alston & Bird LLP",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Capitol Counsel LLC",
+    "Capitol Tax Partners, LLP",
+    "Cgcn Group, LLC",
+    "Continental Strategy, LLC",
+    "Dentons Us LLP",
+    "Ernst & Young LLP (washington Council Ernst & Young)",
+    "Farragut Partners LLP",
+    "Guidepoststrategies, LLC",
+    "Harbinger Strategies, LLC",
+    "Holland & Knight",
+    "Invariant LLC",
+    "Lincoln Policy Group",
+    "Navigators Global LLC (formerly Dc Navigators, Llc)",
+    "Neale Creek, LLC",
+    "Owen Evans Ingols",
+    "Penn Avenue Partners",
+    "Polaris Government Relations, LLC",
+    "Raffaniello & Associates",
+    "The Nickles Group, LLC",
+    "Van Ness Feldman, LLP",
+    "Venable, LLP",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Continental Strategy"
+   ],
+   "conf": 0,
+   "m4": [
+    "Continental Strategy"
+   ]
+  },
+  {
+   "node": 5606,
+   "name": "CHARTER COMMUNICATIONS",
+   "kind": "K",
+   "gave": 1250000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Axadvocacy Government Relations",
+    "Baker & Hostetler LLP",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Capitol Counsel LLC",
+    "Capitol Tax Partners, LLP",
+    "Dentons Us LLP",
+    "Dutko Worldwide, LLC",
+    "Empire Consulting Group",
+    "Fierce Government Relations",
+    "Franklin Square Group, LLC",
+    "Guidepoststrategies, LLC",
+    "Invariant LLC",
+    "J.a. Green And Company",
+    "Ml Strategies, LLC",
+    "Penn Avenue Partners",
+    "Polaris Government Relations, LLC",
+    "Porterfield, Fettig & Sears, LLC",
+    "Salt Point Strategies",
+    "Telemedia Policy Corp.",
+    "The Petrizzo Group, Inc.",
+    "The Raben Group",
+    "The Russell Group, Inc.",
+    "Tiber Creek Group",
+    "Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)",
+    "Wilmer Cutler Pickering Hale And Dorr LLP"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 8448,
+   "name": "VAPOR TECHNOLOGY ASSOCIATION",
+   "kind": "K",
+   "gave": 1250000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Barnes & Thornburg, LLP",
+    "S-3 Group",
+    "West Front Strategies LLC"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 7847,
+   "name": "COUPANG, INC.",
+   "kind": "K",
+   "gave": 1100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Ballard Partners",
+    "Continental Strategy, LLC",
+    "Crossroads Strategies, LLC",
+    "Miller Strategies, LLC",
+    "Monument Advocacy",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners",
+    "Continental Strategy",
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners",
+    "Continental Strategy",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 18978,
+   "name": "Anthony Joseph Pratt",
+   "kind": "D",
+   "gave": 1100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 3902,
+   "name": "TOYOTA MOTOR NORTH AMERICA, INC.",
+   "kind": "K",
+   "gave": 1100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "BGR Government Affairs, LLC",
+    "Baker Donelson Bearman Caldwell & Berkowitz",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Greenberg Traurig, LLP",
+    "Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp)",
+    "Holland & Knight",
+    "Invariant LLC",
+    "Miller & Chevalier Chartered",
+    "The Ingram Group LLC",
+    "The Simmons & Russell Group, LLC"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 643,
+   "name": "Conocophillips",
+   "kind": "K",
+   "gave": 1060000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Alston & Bird LLP",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Greenberg Traurig, LLP",
+    "S-3 Group",
+    "The Bernhardt Group LLC"
+   ],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 11640,
+   "name": "CANTOR FITZGERALD, L.P.",
+   "kind": "K",
+   "gave": 1047000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Checkmate Government Relations"
+   ],
+   "maga": [
+    "Checkmate Government Relations"
+   ],
+   "conf": 1,
+   "m4": [
+    "Checkmate Government Relations"
+   ]
+  },
+  {
+   "node": 15577,
+   "name": "JPMORGAN CHASE & CO",
+   "kind": "K",
+   "gave": 1033057.85,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Arnold & Porter Kaye Scholer LLP",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Capitol Counsel LLC",
+    "Cgcn Group, LLC",
+    "Jones Walker, LLP",
+    "K&l Gates, LLP",
+    "S-3 Group"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 11898,
+   "name": "STANLEY BLACK & DECKER INC",
+   "kind": "K",
+   "gave": 1025000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "K&l Gates, LLP",
+    "Miller Strategies, LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 1,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 18767,
+   "name": "Hims, Inc.",
+   "kind": "D",
+   "gave": 1000000.01,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 18435,
+   "name": "Elizabeth Trump",
+   "kind": "D",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 18436,
+   "name": "Ann Marie Pallan",
+   "kind": "D",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 18437,
+   "name": "Anjani Sinha",
+   "kind": "D",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 10602,
+   "name": "NVIDIA",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 25000000.0,
+   "ents": [
+    "BALL",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "BGR Government Affairs, LLC",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "The Nickles Group, LLC",
+    "The Vogel Group",
+    "Tiber Creek Group"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 601,
+   "name": "Coinbase, Inc.",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 5000000.0,
+   "ents": [
+    "BALL",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Avoq, LLC",
+    "Checkmate Government Relations",
+    "Franklin Square Group, LLC",
+    "Mayer Brown LLP",
+    "Porterfield, Fettig & Sears, LLC",
+    "Rich Feuer Anderson",
+    "Steptoe LLP",
+    "Sternhell Group",
+    "The Madison Group",
+    "Thegroup Dc, LLC",
+    "Tiger Hill Partners LLC",
+    "Wilmer Cutler Pickering Hale And Dorr LLP"
+   ],
+   "maga": [
+    "Checkmate Government Relations"
+   ],
+   "conf": 1,
+   "m4": [
+    "Checkmate Government Relations"
+   ]
+  }
+ ],
+ "top_maga4": [
+  {
+   "node": 4071,
+   "name": "SB GROUP US DBA SOFTBANK GROUP US, INC.",
+   "kind": "K",
+   "gave": 50000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [
+    "Fierce Government Relations",
+    "Tiber Creek Group"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 5994,
+   "name": "PARAMOUNT GLOBAL (FORMERLY VIACOMCBS INC.)",
+   "kind": "K",
+   "gave": 0.0,
+   "settle": 16000000.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [
+    "Becker & Poliakoff, P.a.",
+    "Capitol Counsel LLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 4660,
+   "name": "THE WALT DISNEY COMPANY",
+   "kind": "K",
+   "gave": 0.0,
+   "settle": 15000000.0,
+   "pledged": 0.0,
+   "ents": [
+    "LIB"
+   ],
+   "undisc": [],
+   "firms": [
+    "Alpine Advisors",
+    "Ballard Partners",
+    "Becker & Poliakoff, P.a.",
+    "Cgcn Group, LLC",
+    "Ernst & Young LLP (washington Council Ernst & Young)",
+    "Ferox Strategies",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Goodlatte Group, LLC F.k.a. Robert Goodlatte",
+    "Polsinelli PC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 4753,
+   "name": "CHEVRON U.S.A., INC.",
+   "kind": "K",
+   "gave": 6150000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "BGR Government Affairs, LLC",
+    "Ballard Partners",
+    "Mehlman Consulting, Inc.",
+    "Mindset Advocacy, LLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 2633,
+   "name": "Ripple Labs Inc.",
+   "kind": "K",
+   "gave": 4889345.33,
+   "settle": 0.0,
+   "pledged": 5000000.0,
+   "ents": [
+    "BALL",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Baker & Hostetler LLP",
+    "Ballard Partners",
+    "Conaway Graves Group, LLC",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Fs Vector LLC",
+    "Michael Best Strategies LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 590,
+   "name": "United Airlines, Inc.",
+   "kind": "K",
+   "gave": 4000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250",
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Alignment Government Strategies",
+    "Ballard Partners",
+    "Cornerstone Government Affairs",
+    "Covington & Burling LLP",
+    "Forbes-tate",
+    "Holland & Knight",
+    "Manatt, Phelps, And Phillips",
+    "Mehlman Consulting, Inc.",
+    "Michael Best Strategies LLC",
+    "The Duberstein Group Inc.",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 8981,
+   "name": "GENERAL MOTORS LLC",
+   "kind": "K",
+   "gave": 2036650.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ballard Partners",
+    "Ben Barnes Group LP",
+    "Bockorny Group, Inc.",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Cgcn Group, LLC",
+    "Covington & Burling LLP",
+    "Dutko Worldwide, LLC",
+    "Elevate Government Affairs, LLC",
+    "Ervin Graves Strategy Group, LLC",
+    "Fierce Government Relations",
+    "Gray Global Advisors, LLC",
+    "Greenberg Traurig, LLP",
+    "Hance Scarborough",
+    "Holland & Knight",
+    "King & Spalding LLP",
+    "Miller Strategies, LLC",
+    "Missy Edwards Strategies, LLC",
+    "Navigators Global LLC (formerly Dc Navigators, Llc)",
+    "Nelson Mullins Riley & Scarborough",
+    "Resolution Public Affairs, LLC",
+    "Ricchetti Incorporated",
+    "Roberti Global (f/k/a Roberti White, Llc)",
+    "S-3 Group",
+    "Sweeney & Associates LLC LLC",
+    "The Duberstein Group Inc.",
+    "The Majority Group, LLC",
+    "The Nickles Group, LLC",
+    "The Normandy Group, LLC",
+    "The Washington Tax & Public Policy Group",
+    "The Williams Group",
+    "Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 2372,
+   "name": "Tiktok Inc.",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Ballard Partners",
+    "Cozen O'connor Public Strategies",
+    "Crossroads Strategies, LLC",
+    "Dentons Us LLP",
+    "Mehlman Consulting, Inc."
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 1,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 599,
+   "name": "The Boeing Company",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [
+    "F250"
+   ],
+   "firms": [
+    "Avoq, LLC",
+    "Ballard Partners",
+    "Cornerstone Government Affairs",
+    "Crossroads Strategies, LLC",
+    "Gephardt Group Government Affairs",
+    "Mehlman Consulting, Inc.",
+    "Prime Policy Group",
+    "Roberti Global (f/k/a Roberti White, Llc)",
+    "S-3 Group",
+    "Squire Patton Boggs, LLP",
+    "The Simmons & Russell Group, LLC",
+    "Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)",
+    "Washington2 Advocates",
+    "Winston Taylor LLP (formerly Known As Winston & Strawn Llp)"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 583,
+   "name": "Pfizer Inc",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Avoq, LLC",
+    "BGR Government Affairs, LLC",
+    "Bockorny Group, Inc.",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Cgcn Group, LLC",
+    "Cornerstone Government Affairs",
+    "Crowell Global Advisors",
+    "Dla Piper LLP (us)",
+    "Empire Consulting Group",
+    "Ernst & Young LLP (washington Council Ernst & Young)",
+    "Federal Health Policy Strategies",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Fti Government Affairs",
+    "Harbinger Strategies, LLC",
+    "Lincoln Policy Group",
+    "Marshall & Popp, LLC",
+    "Mehlman Consulting, Inc.",
+    "Miller Strategies, LLC",
+    "Nvg, LLC",
+    "Ogr",
+    "Resolution Public Affairs, LLC",
+    "Roberti Global (f/k/a Roberti White, Llc)",
+    "Sc Partners LLC",
+    "Squire Patton Boggs, LLP",
+    "Tarplin, Downs & Young, LLC",
+    "The Duberstein Group Inc.",
+    "The Raben Group",
+    "The Washington Tax & Public Policy Group",
+    "Thegroup Dc, LLC",
+    "Todd Strategy Group",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 586,
+   "name": "Altria Client Services LLC",
+   "kind": "K",
+   "gave": 1500000.0,
+   "settle": 0.0,
+   "pledged": 5000000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 1,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 621,
+   "name": "RAI Services Company",
+   "kind": "K",
+   "gave": 1500000.0,
+   "settle": 0.0,
+   "pledged": 2500000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "KC",
+    "TKCF"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ats Communications, Inc. (dba Silbey Strategies)",
+    "BGR Government Affairs, LLC",
+    "Cgcn Group, LLC",
+    "Dentons Us LLP",
+    "Dla Piper LLP (us)",
+    "East End Group, LLC",
+    "Greenberg Traurig, LLP",
+    "Guidepoststrategies, LLC",
+    "Hecht Latham Spencer & Associates, Inc., Formerly Known As Hecht Spencer & Assoc",
+    "The Policy Group",
+    "The Smith-free Group, LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 3237,
+   "name": "THE DOW CHEMICAL COMPANY",
+   "kind": "K",
+   "gave": 1500000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Fierce Government Relations",
+    "Fti Government Affairs",
+    "Holland & Knight",
+    "Miller Strategies, LLC",
+    "The Duberstein Group Inc."
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 3232,
+   "name": "COMCAST CORPORATION",
+   "kind": "K",
+   "gave": 1275000.0,
+   "settle": 0.0,
+   "pledged": 7500000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Aquia Group Inc.",
+    "Axadvocacy Government Relations",
+    "BGR Government Affairs, LLC",
+    "Baker Donelson Bearman Caldwell & Berkowitz",
+    "Ballard Partners",
+    "Blank Rome Government Relations",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Bryan Cave Leighton Paisner LLP",
+    "Capitol Counsel LLC",
+    "Dla Piper LLP (us)",
+    "Farragut Partners LLP",
+    "Fierce Government Relations",
+    "Forbes-tate",
+    "Fti Government Affairs",
+    "Gephardt Group Government Affairs",
+    "Gray Global Advisors, LLC",
+    "Greenberg Traurig, LLP",
+    "Guidepoststrategies, LLC",
+    "Harbinger Strategies, LLC",
+    "Holland & Knight",
+    "King & Spalding LLP",
+    "Lincoln Policy Group",
+    "Miller Strategies, LLC",
+    "Nelson Mullins Riley & Scarborough",
+    "Nvg, LLC",
+    "Ogr",
+    "Penn Avenue Partners",
+    "Polaris Government Relations, LLC",
+    "Putalastrategies",
+    "Radius Advocacy, LLC",
+    "Salt Point Strategies",
+    "Stewart Strategies And Solutions, LLC",
+    "The Duberstein Group Inc.",
+    "The Joseph Group, LLC",
+    "The Nickles Group, LLC",
+    "The Normandy Group, LLC",
+    "The Washington Tax & Public Policy Group",
+    "Thegroup Dc, LLC",
+    "Thorn Run Partners",
+    "Van Scoyoc Associates",
+    "West Front Strategies LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ],
+   "conf": 1,
+   "m4": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 11266,
+   "name": "NEXTERA ENERGY",
+   "kind": "K",
+   "gave": 1250000.0,
+   "settle": 0.0,
+   "pledged": 4000000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Alignment Government Strategies",
+    "Alston & Bird LLP",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Capitol Counsel LLC",
+    "Capitol Tax Partners, LLP",
+    "Cgcn Group, LLC",
+    "Continental Strategy, LLC",
+    "Dentons Us LLP",
+    "Ernst & Young LLP (washington Council Ernst & Young)",
+    "Farragut Partners LLP",
+    "Guidepoststrategies, LLC",
+    "Harbinger Strategies, LLC",
+    "Holland & Knight",
+    "Invariant LLC",
+    "Lincoln Policy Group",
+    "Navigators Global LLC (formerly Dc Navigators, Llc)",
+    "Neale Creek, LLC",
+    "Owen Evans Ingols",
+    "Penn Avenue Partners",
+    "Polaris Government Relations, LLC",
+    "Raffaniello & Associates",
+    "The Nickles Group, LLC",
+    "Van Ness Feldman, LLP",
+    "Venable, LLP",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Continental Strategy"
+   ],
+   "conf": 0,
+   "m4": [
+    "Continental Strategy"
+   ]
+  },
+  {
+   "node": 7847,
+   "name": "COUPANG, INC.",
+   "kind": "K",
+   "gave": 1100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Ballard Partners",
+    "Continental Strategy, LLC",
+    "Crossroads Strategies, LLC",
+    "Miller Strategies, LLC",
+    "Monument Advocacy",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners",
+    "Continental Strategy",
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners",
+    "Continental Strategy",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 11640,
+   "name": "CANTOR FITZGERALD, L.P.",
+   "kind": "K",
+   "gave": 1047000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Checkmate Government Relations"
+   ],
+   "maga": [
+    "Checkmate Government Relations"
+   ],
+   "conf": 1,
+   "m4": [
+    "Checkmate Government Relations"
+   ]
+  },
+  {
+   "node": 15577,
+   "name": "JPMORGAN CHASE & CO",
+   "kind": "K",
+   "gave": 1033057.85,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Arnold & Porter Kaye Scholer LLP",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Capitol Counsel LLC",
+    "Cgcn Group, LLC",
+    "Jones Walker, LLP",
+    "K&l Gates, LLP",
+    "S-3 Group"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 11898,
+   "name": "STANLEY BLACK & DECKER INC",
+   "kind": "K",
+   "gave": 1025000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "K&l Gates, LLP",
+    "Miller Strategies, LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 1,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 601,
+   "name": "Coinbase, Inc.",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 5000000.0,
+   "ents": [
+    "BALL",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Avoq, LLC",
+    "Checkmate Government Relations",
+    "Franklin Square Group, LLC",
+    "Mayer Brown LLP",
+    "Porterfield, Fettig & Sears, LLC",
+    "Rich Feuer Anderson",
+    "Steptoe LLP",
+    "Sternhell Group",
+    "The Madison Group",
+    "Thegroup Dc, LLC",
+    "Tiger Hill Partners LLC",
+    "Wilmer Cutler Pickering Hale And Dorr LLP"
+   ],
+   "maga": [
+    "Checkmate Government Relations"
+   ],
+   "conf": 1,
+   "m4": [
+    "Checkmate Government Relations"
+   ]
+  },
+  {
+   "node": 5865,
+   "name": "MICRON TECHNOLOGY, INC.",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 2500000.0,
+   "ents": [
+    "BALL",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Avoq, LLC",
+    "Crossroads Strategies, LLC",
+    "Guidepoststrategies, LLC",
+    "K&l Gates, LLP",
+    "King & Spalding LLP",
+    "Mehlman Consulting, Inc.",
+    "Miller Strategies, LLC",
+    "S-3 Group",
+    "Thegroup Dc, LLC",
+    "Tiber Creek Group"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 6264,
+   "name": "PAYWARD INC D/B/A KRAKEN",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 1000000.0,
+   "ents": [
+    "BALL",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Capitol Tax Partners, LLP",
+    "Invariant LLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 645,
+   "name": "Amgen",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 9730,
+   "name": "ANHEUSER-BUSCH COMPANIES, LLC",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "BGR Government Affairs, LLC",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Covington & Burling LLP",
+    "Ernst & Young LLP (washington Council Ernst & Young)",
+    "Forbes-tate",
+    "Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp)",
+    "Kit Bond Strategies",
+    "Miller Strategies, LLC",
+    "Public Strategies Washington, Inc.",
+    "Splitoak Strategies LLC",
+    "The Ingram Group LLC",
+    "The Raben Group",
+    "The Simmons & Russell Group, LLC",
+    "Tiber Creek Group",
+    "Troutman Strategies",
+    "Van Scoyoc Associates"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 11223,
+   "name": "APPLIED MATERIALS",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Banner Public Affairs, LLC",
+    "Continental Strategy, LLC",
+    "Franklin Square Group, LLC",
+    "Mcallister & Quinn, LLC",
+    "Mehlman Consulting, Inc.",
+    "Ricchetti Incorporated",
+    "The Washington Tax & Public Policy Group",
+    "Thorn Run Partners",
+    "Van Ness Feldman, LLP"
+   ],
+   "maga": [
+    "Continental Strategy"
+   ],
+   "conf": 0,
+   "m4": [
+    "Continental Strategy"
+   ]
+  },
+  {
+   "node": 2696,
+   "name": "Ashbritt, Inc.",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ballard Partners",
+    "Checkmate Government Relations",
+    "Miller Strategies, LLC"
+   ],
+   "maga": [
+    "Checkmate Government Relations",
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners",
+    "Checkmate Government Relations",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 9720,
+   "name": "ASPECT HOLDINGS, LLC",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Miller Strategies, LLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 2436,
+   "name": "Bayer Corporation",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "BGR Government Affairs, LLC",
+    "Capitol Counsel LLC",
+    "Cornerstone Government Affairs",
+    "East End Group, LLC",
+    "Forbes-tate",
+    "Gephardt Group Government Affairs",
+    "Greenberg Traurig, LLP",
+    "Invariant LLC",
+    "Lincoln Policy Group",
+    "Raffaniello & Associates",
+    "Stanton Park Group",
+    "The Russell Group, Inc.",
+    "Todd Strategy Group",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 602,
+   "name": "Delta AIR Lines",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Avoq, LLC",
+    "Capitol Counsel LLC",
+    "Capitol Hill Consulting Group",
+    "Miller Strategies, LLC",
+    "Navigators Global LLC (formerly Dc Navigators, Llc)",
+    "Squire Patton Boggs, LLP",
+    "The Williams Group",
+    "Thegroup Dc, LLC",
+    "Tiber Creek Group",
+    "Van Scoyoc Associates",
+    "Wilmer Cutler Pickering Hale And Dorr LLP"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 2586,
+   "name": "Foris Dax, Inc. D/b/a Crypto.com",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Blue Star Strategies LLC",
+    "K&l Gates, LLP",
+    "Miller Strategies, LLC",
+    "S-3 Group"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 2433,
+   "name": "Gilead Sciences Inc.",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "BGR Government Affairs, LLC",
+    "Baker & Hostetler LLP",
+    "Capitol Tax Partners, LLP",
+    "East End Group, LLC",
+    "Empire Consulting Group",
+    "Farragut Partners LLP",
+    "Forbes-tate",
+    "Jeffrey J. Kimbell & Associates, Inc.",
+    "Miller Strategies, LLC",
+    "Rubicon Advisors, LLC",
+    "Tarplin, Downs & Young, LLC",
+    "The Duberstein Group Inc.",
+    "The Mcmanus Group",
+    "The Nickles Group, LLC",
+    "Thegroup Dc, LLC",
+    "Tiber Creek Group",
+    "Todd Strategy Group",
+    "W Strategies, LLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 9747,
+   "name": "HILLWOOD DEVELOPMENT COMPANY, LLC",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Miller Strategies, LLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 9549,
+   "name": "MERCK SHARP & DOHME LLC",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ballard Partners"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 1249,
+   "name": "Occidental Petroleum Corporation",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp)",
+    "Holland & Knight",
+    "Miller Strategies, LLC",
+    "Navigators Global LLC (formerly Dc Navigators, Llc)"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 8239,
+   "name": "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION (PCMA)",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Continental Strategy, LLC",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Fierce Government Relations",
+    "Red+blue Strategies"
+   ],
+   "maga": [
+    "Continental Strategy"
+   ],
+   "conf": 0,
+   "m4": [
+    "Continental Strategy"
+   ]
+  },
+  {
+   "node": 9783,
+   "name": "RTW INVESTMENTS, LP",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Miller Strategies, LLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 2490,
+   "name": "Electronic Payments Coalition",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Cgcn Group, LLC",
+    "Crossroads Strategies, LLC",
+    "Geoffrey P. Gray",
+    "Miller Strategies, LLC",
+    "Polaris Government Relations, LLC"
+   ],
+   "maga": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 1273,
+   "name": "Uber Technologies Inc.",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Axadvocacy Government Relations",
+    "Ballard Partners",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Capitol Tax Partners, LLP",
+    "Forbes-tate",
+    "Franklin Square Group, LLC",
+    "Invariant LLC",
+    "Mayer Brown LLP",
+    "Miller Strategies, LLC",
+    "Tai Ginsberg & Associates, LLC",
+    "The Doerrer Group LLC",
+    "Thegroup Dc, LLC",
+    "Tiber Creek Group",
+    "Tremont Strategies Group LLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 9722,
+   "name": "YOCHA DEHE WINTUN NATION",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Capitol Hill Policy Group LLC",
+    "Miller Strategies, LLC",
+    "Spirit Rock Consulting"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 9313,
+   "name": "TRULIEVE",
+   "kind": "K",
+   "gave": 750000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ballard Partners",
+    "Rubin, Turnbull & Associates"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 9129,
+   "name": "DRAFTKINGS",
+   "kind": "K",
+   "gave": 502000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ballard Partners",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Invariant LLC",
+    "Michael Best Strategies LLC"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 4561,
+   "name": "FLORIDA CRYSTALS CORPORATION",
+   "kind": "K",
+   "gave": 500000.0,
+   "settle": 0.0,
+   "pledged": 1000000.0,
+   "ents": [
+    "BALL",
+    "INA17"
+   ],
+   "undisc": [],
+   "firms": [
+    "Becker & Poliakoff, P.a.",
+    "Ernst & Young LLP (washington Council Ernst & Young)",
+    "Miller Strategies, LLC"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 9719,
+   "name": "CORECIVIC, INC.",
+   "kind": "K",
+   "gave": 500000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Gephardt Group Government Affairs",
+    "Miller Strategies, LLC",
+    "The Ingram Group LLC",
+    "The Simmons & Russell Group, LLC",
+    "The Vogel Group",
+    "Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 652,
+   "name": "ELI Lilly And Company",
+   "kind": "K",
+   "gave": 500000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Capitol Hill Consulting Group",
+    "Checkmate Government Relations",
+    "Covington & Burling LLP",
+    "Ferox Strategies",
+    "Hecht Latham Spencer & Associates, Inc., Formerly Known As Hecht Spencer & Assoc",
+    "Invariant LLC",
+    "Marshall & Popp, LLC",
+    "Monument Advocacy",
+    "Ricchetti Incorporated",
+    "Sidley Austin LLP",
+    "Tarplin, Downs & Young, LLC",
+    "The Ingram Group LLC",
+    "The Mcmanus Group",
+    "The Nickles Group, LLC",
+    "The Simmons & Russell Group, LLC",
+    "Thorn Run Partners",
+    "Tiber Creek Health Strategies, Inc.",
+    "Todd Strategy Group",
+    "Venn Strategies"
+   ],
+   "maga": [
+    "Checkmate Government Relations"
+   ],
+   "conf": 0,
+   "m4": [
+    "Checkmate Government Relations"
+   ]
+  },
+  {
+   "node": 11224,
+   "name": "SAMSUNG ELECTRONICS AMERICA",
+   "kind": "K",
+   "gave": 315000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Arnold & Porter Kaye Scholer LLP",
+    "Avoq, LLC",
+    "BGR Government Affairs, LLC",
+    "Capitol Consulting Group LLC (dc)",
+    "Continental Strategy, LLC",
+    "Dla Piper LLP (us)",
+    "Greenberg Traurig, LLP",
+    "Roberti Global (f/k/a Roberti White, Llc)"
+   ],
+   "maga": [
+    "Continental Strategy"
+   ],
+   "conf": 0,
+   "m4": [
+    "Continental Strategy"
+   ]
+  },
+  {
+   "node": 2474,
+   "name": "American Beverage Association",
+   "kind": "K",
+   "gave": 250000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Avenue Solutions",
+    "BGR Government Affairs, LLC",
+    "Bockorny Group, Inc.",
+    "Continental Strategy, LLC",
+    "Dentons Us LLP",
+    "Dla Piper LLP (us)",
+    "Harbinger Strategies, LLC",
+    "Invariant LLC",
+    "Squire Patton Boggs, LLP",
+    "Torrey Advisory Group (formerly Michael Torrey Associates, Llc)"
+   ],
+   "maga": [
+    "Continental Strategy"
+   ],
+   "conf": 0,
+   "m4": [
+    "Continental Strategy"
+   ]
+  },
+  {
+   "node": 11698,
+   "name": "HEWLETT PACKARD ENTERPRISE",
+   "kind": "K",
+   "gave": 250000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "Alpine Group Partners, Llc.",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Checkmate Government Relations",
+    "Cornerstone Government Affairs",
+    "Innovative Federal Strategies, LLC",
+    "Mcguirewoods Consulting (a Subsidiary Of Mcguirewoods Llp)",
+    "Mehlman Consulting, Inc.",
+    "Rock Creek Counsel",
+    "Salt Point Strategies",
+    "The Washington Tax & Public Policy Group"
+   ],
+   "maga": [
+    "Checkmate Government Relations",
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Checkmate Government Relations",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 9729,
+   "name": "OAK VIEW GROUP, LLC",
+   "kind": "K",
+   "gave": 250000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Miller Strategies, LLC",
+    "Washington2 Advocates"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 11619,
+   "name": "SYNGENTA CORPORATION",
+   "kind": "K",
+   "gave": 250000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Bracewell LLP",
+    "Checkmate Government Relations",
+    "Cornerstone Government Affairs",
+    "Gilliland & Mckinney International Counsellors (d/b/a Gmi Counsel)",
+    "Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp)",
+    "Squire Patton Boggs, LLP"
+   ],
+   "maga": [
+    "Checkmate Government Relations"
+   ],
+   "conf": 0,
+   "m4": [
+    "Checkmate Government Relations"
+   ]
+  },
+  {
+   "node": 3654,
+   "name": "CORECIVIC (FORMERLY CCA OF TENNESSEE)",
+   "kind": "K",
+   "gave": 250000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17"
+   ],
+   "undisc": [],
+   "firms": [
+    "Greenberg Traurig, LLP"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 18524,
+   "name": "Advanced Medical Technology Association",
+   "kind": "D",
+   "gave": 125000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 4850,
+   "name": "SCALE AI, INC.",
+   "kind": "K",
+   "gave": 125000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ballard Partners",
+    "Cornerstone Government Affairs",
+    "Mehlman Consulting, Inc."
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 12703,
+   "name": "SAP AMERICA",
+   "kind": "K",
+   "gave": 100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "F250",
+    "INA25"
+   ],
+   "undisc": [
+    "F250"
+   ],
+   "firms": [
+    "Acg Advocacy",
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Alpine Group Partners, Llc.",
+    "American Defense International",
+    "Ballard Partners",
+    "Ballard Spahr LLP",
+    "Barnes & Thornburg, LLP",
+    "Blank Rome Government Relations",
+    "Cgcn Group, LLC",
+    "Cornerstone Government Affairs",
+    "Covington & Burling LLP",
+    "Ct Group Fka Ctf Global LLC",
+    "Ernst & Young LLP (washington Council Ernst & Young)",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Geoffrey P. Gray",
+    "K&l Gates, LLP",
+    "King & Spalding LLP",
+    "Lincoln Policy Group",
+    "Mehlman Consulting, Inc.",
+    "Monument Advocacy",
+    "S-3 Group",
+    "The Petrizzo Group, Inc.",
+    "Tiber Creek Group"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 1,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 9727,
+   "name": "ID.ME, LLC",
+   "kind": "K",
+   "gave": 100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "Cornerstone Government Affairs",
+    "Harbinger Strategies, LLC",
+    "Invariant LLC",
+    "Miller Strategies, LLC",
+    "The Williams Group"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 11283,
+   "name": "MERCURIA ENERGY AMERICA, LLC",
+   "kind": "K",
+   "gave": 100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Continental Strategy, LLC"
+   ],
+   "maga": [
+    "Continental Strategy"
+   ],
+   "conf": 0,
+   "m4": [
+    "Continental Strategy"
+   ]
+  },
+  {
+   "node": 9372,
+   "name": "SOCURE INC.",
+   "kind": "K",
+   "gave": 100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Ballard Partners",
+    "Brumidi Group"
+   ],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  },
+  {
+   "node": 569,
+   "name": "Southern Company",
+   "kind": "K",
+   "gave": 100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "Bockorny Group, Inc.",
+    "Bracewell LLP",
+    "Crossroads Strategies, LLC",
+    "Farragut Partners LLP",
+    "Guidepoststrategies, LLC",
+    "Invariant LLC",
+    "Mcguirewoods Consulting (a Subsidiary Of Mcguirewoods Llp)",
+    "Miller Strategies, LLC",
+    "Missy Edwards Strategies, LLC",
+    "Polaris Government Relations, LLC",
+    "The Ingram Group LLC",
+    "The Majority Group, LLC",
+    "The Simmons & Russell Group, LLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 7677,
+   "name": "VISA, INC.",
+   "kind": "K",
+   "gave": 100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "535 Group, LLC",
+    "Avoq, LLC",
+    "Cornerstone Government Affairs",
+    "Crossroads Strategies, LLC",
+    "Empire Consulting Group",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Fulcrum Public Affairs LLC",
+    "Gephardt Group Government Affairs",
+    "Mayer Brown LLP",
+    "North South Government Strategies, Fka Jdm Public Strategies, LLC",
+    "Ogr",
+    "The Ingram Group LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 7141,
+   "name": "SOUTHERN COMPANY SERVICES INC",
+   "kind": "K",
+   "gave": 100000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA17"
+   ],
+   "undisc": [],
+   "firms": [
+    "Aquia Group Inc.",
+    "Avoq, LLC",
+    "BGR Government Affairs, LLC",
+    "Cassidy & Associates, Inc.",
+    "Harbinger Strategies, LLC",
+    "Hunton Andrews Kurth LLP (formerly Hunton & Williams Llp)",
+    "The Nickles Group, LLC",
+    "The Smith-free Group, LLC",
+    "Thegroup Dc, LLC",
+    "Troutman Strategies",
+    "Van Scoyoc Associates",
+    "Venn Strategies"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 0,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 567,
+   "name": "American Chemistry Council",
+   "kind": "K",
+   "gave": 50000.0,
+   "settle": 0.0,
+   "pledged": 0.0,
+   "ents": [
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [
+    "Ballard Partners"
+   ],
+   "conf": 0,
+   "m4": [
+    "Ballard Partners"
+   ]
+  }
+ ],
+ "top_pledge": [
+  {
+   "node": 18441,
+   "name": "United States (pledge announced by Trump)",
+   "kind": "D",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 10000000000.0,
+   "ents": [
+    "BOP"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 815,
+   "name": "Embassy of the United Arab Emirates",
+   "kind": "F",
+   "gave": 100000000.0,
+   "settle": 0.0,
+   "pledged": 1200000000.0,
+   "ents": [
+    "BOP"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 801,
+   "name": "Embassy of the State of Qatar",
+   "kind": "F",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 1000000000.0,
+   "ents": [
+    "BOP"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 2721,
+   "name": "Embassy of the Kingdom of Saudi Arabia",
+   "kind": "F",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 1000000000.0,
+   "ents": [
+    "BOP"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 2745,
+   "name": "Embassy of the State of Kuwait in Washington, DC",
+   "kind": "F",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 1000000000.0,
+   "ents": [
+    "BOP"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 10602,
+   "name": "NVIDIA",
+   "kind": "K",
+   "gave": 1000000.0,
+   "settle": 0.0,
+   "pledged": 25000000.0,
+   "ents": [
+    "BALL",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [
+    "BGR Government Affairs, LLC",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "The Nickles Group, LLC",
+    "The Vogel Group",
+    "Tiber Creek Group"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 18485,
+   "name": "Adelson Family Foundation",
+   "kind": "D",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 25000000.0,
+   "ents": [
+    "BALL"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 2947,
+   "name": "APPLE INC.",
+   "kind": "K",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 25000000.0,
+   "ents": [
+    "BALL"
+   ],
+   "undisc": [],
+   "firms": [
+    "Capitol Tax Partners, LLP",
+    "Covington & Burling LLP",
+    "Dla Piper LLP (us)",
+    "Federal Street Strategies, LLC",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Fierce Government Relations",
+    "Franklin Square Group, LLC",
+    "Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp)",
+    "Invariant LLC",
+    "Miller Strategies, LLC",
+    "Salt Point Strategies",
+    "Wilmer Cutler Pickering Hale And Dorr LLP"
+   ],
+   "maga": [
+    "Miller Strategies"
+   ],
+   "conf": 1,
+   "m4": [
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 18486,
+   "name": "Charlie Ergen household & donor advised fund",
+   "kind": "D",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 25000000.0,
+   "ents": [
+    "BALL"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 18487,
+   "name": "The Laura & Isaac Perlmutter Foundation Inc.",
+   "kind": "D",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 20270000.0,
+   "ents": [
+    "BALL"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 6769,
+   "name": "LOCKHEED MARTIN",
+   "kind": "K",
+   "gave": 2000000.0,
+   "settle": 0.0,
+   "pledged": 10000000.0,
+   "ents": [
+    "BALL",
+    "F250",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [
+    "F250"
+   ],
+   "firms": [
+    "Acg Advocacy",
+    "BGR Government Affairs, LLC",
+    "Baker Donelson Bearman Caldwell & Berkowitz",
+    "Ballard Spahr LLP",
+    "Capitol Counsel LLC",
+    "Carmen Group Incorporated",
+    "Cassidy & Associates, Inc.",
+    "Cozen O'connor Public Strategies",
+    "Dla Piper LLP (us)",
+    "Ervin Graves Strategy Group, LLC",
+    "Fgs Global (us) LLC (fka Fgh Holdings Llc)",
+    "Holly Strategies Incorporated",
+    "King & Spalding LLP",
+    "Michael Best Strategies LLC",
+    "Ml Strategies, LLC",
+    "National Group, LLP",
+    "Penn Avenue Partners",
+    "Plurus Strategies, LLC",
+    "Public Strategies Washington, Inc.",
+    "Strategic Marketing Innovations",
+    "The Mckeon Group, Inc.",
+    "Thegroup Dc, LLC",
+    "Tiber Creek Group",
+    "Van Scoyoc Associates",
+    "Venable, LLP"
+   ],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 574,
+   "name": "Microsoft",
+   "kind": "K",
+   "gave": 1250000.0,
+   "settle": 0.0,
+   "pledged": 10000000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 0,
+   "m4": []
+  },
+  {
+   "node": 18488,
+   "name": "RHI II LLC (Rocket Companies affiliate)",
+   "kind": "D",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 10000000.0,
+   "ents": [
+    "BALL"
+   ],
+   "undisc": [],
+   "firms": [],
+   "maga": [],
+   "conf": 1,
+   "m4": []
+  },
+  {
+   "node": 2472,
+   "name": "Palantir Technologies, Inc.",
+   "kind": "K",
+   "gave": 0.0,
+   "settle": 0.0,
+   "pledged": 10000000.0,
+   "ents": [
+    "BALL"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Alpine Group Partners, Llc.",
+    "Ats Communications, Inc. (dba Silbey Strategies)",
+    "Avoq, LLC",
+    "Ballard Partners",
+    "Becker & Poliakoff, P.a.",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Capitol Tax Partners, LLP",
+    "Cassidy & Associates, Inc.",
+    "Ervin Graves Strategy Group, LLC",
+    "Ferox Strategies",
+    "Fulcrum Public Affairs LLC",
+    "Invariant LLC",
+    "J.a. Green And Company",
+    "Kadesh & Associates, LLC",
+    "Miller Strategies, LLC",
+    "Penn Avenue Partners",
+    "Red Maple Consulting, LLC",
+    "Red+blue Strategies",
+    "Squire Patton Boggs, LLP"
+   ],
+   "maga": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ],
+   "conf": 1,
+   "m4": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ]
+  },
+  {
+   "node": 3232,
+   "name": "COMCAST CORPORATION",
+   "kind": "K",
+   "gave": 1275000.0,
+   "settle": 0.0,
+   "pledged": 7500000.0,
+   "ents": [
+    "BALL",
+    "INA17",
+    "INA25",
+    "KC"
+   ],
+   "undisc": [],
+   "firms": [
+    "Acg Advocacy",
+    "Akin, Gump, Strauss, Hauer & Feld, LLP",
+    "Aquia Group Inc.",
+    "Axadvocacy Government Relations",
+    "BGR Government Affairs, LLC",
+    "Baker Donelson Bearman Caldwell & Berkowitz",
+    "Ballard Partners",
+    "Blank Rome Government Relations",
+    "Brownstein Hyatt Farber Schreck, LLP",
+    "Bryan Cave Leighton Paisner LLP",
+    "Capitol Counsel LLC",
+    "Dla Piper LLP (us)",
+    "Farragut Partners LLP",
+    "Fierce Government Relations",
+    "Forbes-tate",
+    "Fti Government Affairs",
+    "Gephardt Group Government Affairs",
+    "Gray Global Advisors, LLC",
+    "Greenberg Traurig, LLP",
+    "Guidepoststrategies, LLC",
+    "Harbinger Strategies, LLC",
+    "Holland & Knight",
+    "King & Spalding LLP",
+    "Lincoln Policy Group",
+    "Miller Strategies, LLC",
+    "Nelson Mullins Riley & Scarborough",
+    "Nvg, LLC",
+    "Ogr",
+    "Penn Avenue Partners",
+    "Polaris Government Relations, LLC",
+    "Putalastrategies",
+    "Radius Advocacy, LLC",
+    "Salt Point Strategies",
+    "Stewart Strategies And Solutions, LLC",
+    "The Duberstein Group Inc.",
+    "The Joseph Group, LLC",
+    "The Nickles Group, LLC",
+    "The Normandy Group, LLC",
+    "The Washington Tax & Public Policy Group",
+    "Thegroup Dc, LLC",
+    "Thorn Run Partners",
+    "Van Scoyoc Associates",
+    "West Front Strategies LLC",
+    "Williams And Jensen, PLLC"
+   ],
+   "maga": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ],
+   "conf": 1,
+   "m4": [
+    "Ballard Partners",
+    "Miller Strategies"
+   ]
+  }
+ ]
+}

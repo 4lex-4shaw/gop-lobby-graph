@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Access blocked</title>
+<style>body{font-family:sans-serif;max-width:640px;margin:3em auto;padding:0 1em;line-height:1.5}code{background:#eee;padding:2px 4px;word-break:break-all}</style>
+</head><body>
+<h1>Your request was blocked</h1>
+<p>If you think this is a mistake, email <a href="mailto:info@muckrock.com">info@muckrock.com</a> with the details below. The Ray ID must be less than 72 hours old, so please write soon.</p>
+<ul>
+<li>Ray ID: <code id="ray">enable JavaScript and reload this page</code></li>
+<li>IP address: <code id="ip">see <a href="https://ipchicken.com/">ipchicken.com</a></code></li>
+<li>User agent: <code id="ua">see <a href="https://www.whatismybrowser.com/detect/what-is-my-user-agent/">whatismybrowser.com</a></code></li>
+</ul>
+<script type="6d39e456d5bd6ca74a1e789f-text/javascript">
+document.getElementById("ua").textContent=navigator.userAgent;
+fetch(location.href,{method:"HEAD",cache:"no-store"}).then(function(r){var ray=r.headers.get("cf-ray");if(ray){document.getElementById("ray").textContent=ray.split("-")[0];}});
+fetch("/cdn-cgi/trace",{cache:"no-store"}).then(function(r){return r.text();}).then(function(t){var m=t.match(/^ip=(.+)$/m);if(m){document.getElementById("ip").textContent=m[1];}});
+</script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="6d39e456d5bd6ca74a1e789f-|49" defer></script></body></html>

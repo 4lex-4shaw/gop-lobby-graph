@@ -1,0 +1,206 @@
+{
+"INA25": {
+"filed": 247702249.1,
+"press": 0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 0,
+"donors": 848,
+"onmap": 194
+},
+"LIB": {
+"filed": 50000000.0,
+"press": 82750000.0,
+"settle": 53000000.0,
+"pledged": 0,
+"named_undisclosed": 1,
+"donors": 13,
+"onmap": 5
+},
+"BOP": {
+"filed": 0,
+"press": 120000000.0,
+"settle": 0,
+"pledged": 14200000000.0,
+"named_undisclosed": 4,
+"donors": 9,
+"onmap": 8
+},
+"BALL": {
+"filed": 2500000.0,
+"press": 0,
+"settle": 22000000.0,
+"pledged": 308870000.0,
+"named_undisclosed": 4,
+"donors": 62,
+"onmap": 33
+},
+"F250": {
+"filed": 9100000.0,
+"press": 2000000.0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 18,
+"donors": 23,
+"onmap": 21
+},
+"KC": {
+"filed": 3440500.0,
+"press": 0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 0,
+"donors": 13,
+"onmap": 12
+},
+"TKCF": {
+"filed": 250000.0,
+"press": 0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 0,
+"donors": 1,
+"onmap": 1
+},
+"TRN25": {
+"filed": 0,
+"press": 0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 45,
+"donors": 45,
+"onmap": 1
+},
+"FTF": {
+"filed": 2000000.0,
+"press": 0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 1,
+"donors": 2,
+"onmap": 1
+},
+"INA17": {
+"filed": 107150609.37,
+"press": 0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 0,
+"donors": 920,
+"onmap": 85
+},
+"LIBF": {
+"filed": 0,
+"press": 0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 0,
+"donors": 0,
+"onmap": 0
+},
+"DJTF": {
+"filed": 2758370.0,
+"press": 0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 0,
+"donors": 15,
+"onmap": 0
+},
+"SAG": {
+"filed": 27700000.0,
+"press": 0,
+"settle": 0,
+"pledged": 0,
+"named_undisclosed": 0,
+"donors": 4,
+"onmap": 1
+}
+}
+donor nodes 1871 lobby clients 267 $ 274352164 MAGA4 80 140798053
+Embassy of the United Arab Emirates           F gave    100,000,000 settle            0 BOP | M4 [] | firms 0
+Donald J. Trump                               D gave     53,000,000 settle            0 LIB | M4 [] | firms 0
+SB GROUP US DBA SOFTBANK GROUP US, INC.       K gave     50,000,000 settle            0 LIB | M4 ['Miller Strategies'] | firms 2
+Howard Lutnick                                D gave     25,000,000 settle            0 LIB,TRN25 | M4 [] | firms 0
+GOOGLE, INC.                                  K gave      1,285,000 settle   22,000,000 BALL,INA17,INA25 | M4 [] | firms 16
+Meta Platforms, Inc.                          K gave      1,000,000 settle   22,000,000 BALL,INA25,LIB | M4 [] | firms 15
+The Embassy of the Kingdom of Morocco         F gave     20,000,000 settle            0 BOP | M4 [] | firms 0
+American Prosperity Alliance                  D gave     17,000,000 settle            0 SAG | M4 [] | firms 0
+PARAMOUNT GLOBAL (FORMERLY VIACOMCBS INC.)    K gave              0 settle   16,000,000 LIB | M4 ['Ballard Partners'] | firms 2
+THE WALT DISNEY COMPANY                       K gave              0 settle   15,000,000 LIB | M4 ['Ballard Partners'] | firms 9
+MAGA Action Inc.                              D gave      7,700,000 settle            0 SAG | M4 [] | firms 0
+CHEVRON U.S.A., INC.                          K gave      6,150,000 settle            0 F250,KC | M4 ['Ballard Partners'] | firms 5
+Pilgrim's Pride Corporation                   D gave      5,000,000 settle            0 INA25 | M4 [] | firms 0
+Sheldon G Adelson                             D gave      5,000,000 settle            0 INA17 | M4 [] | firms 0
+Ripple Labs Inc.                              K gave      4,889,345 settle            0 BALL,INA25 | M4 ['Ballard Partners'] | firms 7
+Warren A Stephens                             D gave      4,000,000 settle            0 INA25 | M4 [] | firms 0
+United Airlines, Inc.                         K gave      4,000,000 settle            0 F250,INA25,KC | M4 ['Ballard Partners'] | firms 11
+QUALCOMM, INC.                                K gave      3,000,000 settle            0 INA17,INA25,SAG | M4 [] | firms 11
+CHEVRON CORP                                  K gave      2,525,000 settle            0 INA17,INA25 | M4 [] | firms 5
+RTX CORPORATION AND AFFILIATES                K gave      2,503,000 settle            0 F250,INA25,KC | M4 [] | firms 6
+VANTIVE US HEALTHCARE LLC                     K gave      2,500,000 settle            0 BALL | M4 [] | firms 4
+AT&T                                          K gave      2,082,483 settle            0 BALL,INA17 | M4 [] | firms 0
+GENERAL MOTORS LLC                            K gave      2,036,650 settle            0 INA17,INA25 | M4 ['Ballard Partners', 'Miller Strategies'] | firms 31
+LOCKHEED MARTIN                               K gave      2,000,000 settle            0 BALL,F250,INA17,INA25 | M4 [] | firms 25
+Tiktok Inc.                                   K gave      2,000,000 settle            0 F250 | M4 ['Ballard Partners'] | firms 6
+The Boeing Company                            K gave      2,000,000 settle            0 F250,INA17,INA25 | M4 ['Ballard Partners'] | firms 14
+FOX CORPORATION                               K gave      2,000,000 settle            0 FTF | M4 [] | firms 11
+Bitcoin Advocacy Project                      D gave      2,000,000 settle            0 SAG | M4 [] | firms 0
+Melissa Argyros                               D gave      2,000,000 settle            0 INA25 | M4 [] | firms 0
+Jared Isaacman                                D gave      2,000,000 settle            0 INA25 | M4 [] | firms 0
+Pfizer Inc                                    K gave      2,000,000 settle            0 INA17,INA25 | M4 ['Miller Strategies'] | firms 33
+Marlene Ricketts                              D gave      2,000,000 settle            0 INA17,INA25 | M4 [] | firms 0
+ROBINHOOD MARKETS, INC.                       K gave      2,000,000 settle            0 INA25 | M4 [] | firms 2
+Tang Family Trust Dtd                         D gave      2,000,000 settle            0 INA25 | M4 [] | firms 0
+AMAZON                                        K gave      1,946,640 settle            0 BALL,INA17,INA25 | M4 [] | firms 2
+Fedex Corporation                             K gave      1,502,671 settle            0 INA17,INA25 | M4 [] | firms 15
+Bank Of America Corporation                   K gave      1,500,000 settle            0 INA17,INA25 | M4 [] | firms 8
+Pratt Holding                                 D gave      1,500,000 settle            0 LIB | M4 [] | firms 0
+Altria Client Services LLC                    K gave      1,500,000 settle            0 BALL,INA17,INA25 | M4 ['Miller Strategies'] | firms 0
+RAI Services Company                          K gave      1,500,000 settle            0 BALL,INA17,KC,TKCF | M4 ['Ballard Partners'] | firms 12
+--- MAGA-4 donors
+SB GROUP US DBA SOFTBANK GROUP US, INC.           50,000,000 LIB | ['Miller Strategies']
+PARAMOUNT GLOBAL (FORMERLY VIACOMCBS INC.)        16,000,000 LIB | ['Ballard Partners']
+THE WALT DISNEY COMPANY                           15,000,000 LIB | ['Ballard Partners']
+CHEVRON U.S.A., INC.                               6,150,000 F250,KC | ['Ballard Partners']
+Ripple Labs Inc.                                   4,889,345 BALL,INA25 | ['Ballard Partners']
+United Airlines, Inc.                              4,000,000 F250,INA25,KC | ['Ballard Partners']
+GENERAL MOTORS LLC                                 2,036,650 INA17,INA25 | ['Ballard Partners', 'Miller Strategies']
+Tiktok Inc.                                        2,000,000 F250 | ['Ballard Partners']
+The Boeing Company                                 2,000,000 F250,INA17,INA25 | ['Ballard Partners']
+Pfizer Inc                                         2,000,000 INA17,INA25 | ['Miller Strategies']
+Altria Client Services LLC                         1,500,000 BALL,INA17,INA25 | ['Miller Strategies']
+RAI Services Company                               1,500,000 BALL,INA17,KC,TKCF | ['Ballard Partners']
+THE DOW CHEMICAL COMPANY                           1,500,000 INA17,INA25 | ['Miller Strategies']
+COMCAST CORPORATION                                1,275,000 BALL,INA17,INA25,KC | ['Ballard Partners', 'Miller Strategies']
+NEXTERA ENERGY                                     1,250,000 BALL,INA17,INA25 | ['Continental Strategy']
+COUPANG, INC.                                      1,100,000 INA25,KC | ['Ballard Partners', 'Continental Strategy', 'Miller Strategies']
+CANTOR FITZGERALD, L.P.                            1,047,000 INA25 | ['Checkmate Government Relations']
+JPMORGAN CHASE & CO                                1,033,058 INA25 | ['Ballard Partners']
+STANLEY BLACK & DECKER INC                         1,025,000 INA17,INA25 | ['Miller Strategies']
+Coinbase, Inc.                                     1,000,000 BALL,INA25 | ['Checkmate Government Relations']
+MICRON TECHNOLOGY, INC.                            1,000,000 BALL,INA25 | ['Miller Strategies']
+PAYWARD INC D/B/A KRAKEN                           1,000,000 BALL,INA25 | ['Ballard Partners']
+Amgen                                              1,000,000 INA17,INA25 | ['Miller Strategies']
+ANHEUSER-BUSCH COMPANIES, LLC                      1,000,000 INA25 | ['Miller Strategies']
+APPLIED MATERIALS                                  1,000,000 INA25 | ['Continental Strategy']
+Ashbritt, Inc.                                     1,000,000 INA25 | ['Ballard Partners', 'Checkmate Government Relations', 'Miller Strategies']
+ASPECT HOLDINGS, LLC                               1,000,000 INA25 | ['Miller Strategies']
+Bayer Corporation                                  1,000,000 INA25 | ['Ballard Partners']
+Delta AIR Lines                                    1,000,000 INA25 | ['Miller Strategies']
+Foris Dax, Inc. D/b/a Crypto.com                   1,000,000 INA25 | ['Miller Strategies']
+Gilead Sciences Inc.                               1,000,000 INA25 | ['Miller Strategies']
+HILLWOOD DEVELOPMENT COMPANY, LLC                  1,000,000 INA25 | ['Miller Strategies']
+MERCK SHARP & DOHME LLC                            1,000,000 INA25 | ['Ballard Partners']
+Occidental Petroleum Corporation                   1,000,000 INA25 | ['Miller Strategies']
+PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION (P      1,000,000 INA25 | ['Continental Strategy']
+RTW INVESTMENTS, LP                                1,000,000 INA25 | ['Miller Strategies']
+Electronic Payments Coalition                      1,000,000 INA25 | ['Ballard Partners', 'Miller Strategies']
+Uber Technologies Inc.                             1,000,000 INA25 | ['Ballard Partners', 'Miller Strategies']
+YOCHA DEHE WINTUN NATION                           1,000,000 INA25 | ['Miller Strategies']
+TRULIEVE                                             750,000 INA25 | ['Ballard Partners']
+DRAFTKINGS                                           502,000 INA25 | ['Ballard Partners']
+FLORIDA CRYSTALS CORPORATION                         500,000 BALL,INA17 | ['Miller Strategies']
+CORECIVIC, INC.                                      500,000 INA25 | ['Miller Strategies']
+ELI Lilly And Company                                500,000 INA25 | ['Checkmate Government Relations']
+SAMSUNG ELECTRONICS AMERICA                          315,000 INA25 | ['Continental Strategy']

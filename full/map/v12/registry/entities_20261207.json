@@ -1,0 +1,274 @@
+{
+ "_note": "Curated 2026-12-07 ET. Every control claim and donor record cites a document. 'press-reported' = news or watchdog report, not a filing. Append-only: later edits go in a new timestamped file.",
+ "entities": [
+  {
+   "id": "LIB",
+   "name": "Donald J. Trump Presidential Library Foundation, Inc.",
+   "kind": "T",
+   "sub": "Trump-controlled · presidential library foundation (501(c)(3))",
+   "status": "controlled",
+   "ids": "Florida not-for-profit N25000006299 (filed 2025-05-23); EIN 39-2379084; IRS ruling 2025-10",
+   "control": "Trustees Eric F. Trump (also president), Michael Boulos (Tiffany Trump's husband) and James D. Kiley (Trump attorney), per Florida 2026 annual report (filed 2026-07-01).",
+   "control_src": [
+    "https://search.sunbiz.org/Inquiry/CorporationSearch/GetDocument?aggregateId=domnp-n25000006299-c6c442cf-ec9f-425c-be13-952b970c93ea&formatType=PDF&transactionId=n25000006299-409cb994-818b-48a2-8950-b33f8ba6859d",
+    "https://www.nytimes.com/2025/05/23/us/elections/eric-trump-presidential-library-foundation.html"
+   ],
+   "disclosure": "Public IRS copy of the 2025 Form 990 withholds donor names (Schedule B redacted, as allowed for 501(c)(3)s). An unredacted copy filed with Florida FDACS (Check-A-Charity) named 7 donors totalling $57.75M; the copy was later removed and survives via Public Citizen. 2026 gifts are known only from LD-203 reports and press. Settlement money from ABC, Meta, Paramount and X is documented only as designated for the library; Trump's June 2026 financial disclosure lists $56.5M of ABC/Meta/Paramount proceeds as paid to the foundation, which may be the $53M listed under Trump's name.",
+   "sources": [
+    "https://www.citizen.org/wp-content/uploads/Trumps_Slushy_Library_Fund_12.7.26.pdf",
+    "https://www.washingtonpost.com/politics/2026/12/01/unredacted-florida-tax-filing-reveals-donors-behind-trump-library/",
+    "https://www.cbsnews.com/news/trump-library-democratic-congress/"
+   ]
+  },
+  {
+   "id": "LIBF",
+   "name": "Donald J. Trump Presidential Library Fund, Inc. (dissolved)",
+   "kind": "T",
+   "sub": "Trump-linked · first library fund (dissolved 2025-09)",
+   "status": "linked",
+   "ids": "Florida not-for-profit N24000014743 (filed 2024-12-20; administratively dissolved 2025-09 for no annual report)",
+   "control": "Incorporated by attorney Jacob W. Roth days after ABC agreed to pay $15M toward a Trump presidential foundation and museum. Officers beyond the registered agent were not verified here, so control is not documented.",
+   "control_src": [
+    "https://www.documentcloud.org/documents/26186341-trumppresidentiallibraryorig/",
+    "https://www.cbsnews.com/news/trump-library-democratic-congress/"
+   ],
+   "disclosure": "No donor filings found; no IRS return on ProPublica.",
+   "sources": [
+    "https://bisprofiles.com/fl/donald-j-trump-presidential-library-fund-n24000014743"
+   ]
+  },
+  {
+   "id": "BOP",
+   "name": "Board of Peace",
+   "kind": "T",
+   "sub": "Trump-controlled · international organization (Gaza)",
+   "status": "controlled",
+   "ids": "Charter signed 2026-01-16; designated a public international organization under the IOIA by Trump",
+   "control": "Charter art. 3.2: Donald J. Trump is inaugural Chairman, with exclusive authority over subsidiary entities, veto over Executive Board decisions (art. 4.1(e)), final interpretation of the Charter (art. 7) and power to dissolve it (art. 10.2). Members contributing more than $1B in cash in year one get permanent seats (art. 2.2(c)).",
+   "control_src": [
+    "https://boardofpeace.org/charter"
+   ],
+   "disclosure": "No public accounting. Pledges were announced at the 2026-02-19 meeting; the World Bank-administered Gaza Reconstruction and Development Fund had received $0 as of May 2026 (FT, via Jerusalem Post); contributions went to a Board-controlled J.P. Morgan account with no reporting duty. No DOJ FARA filing naming the Board as a principal was found. Member-state amounts below are announcements, not receipts, except where marked received.",
+   "sources": [
+    "https://boardofpeace.org/gaza-pledges",
+    "https://boardofpeace.org/blog/inaugural-meeting",
+    "https://www.newarab.com/news/gulf-states-un-commit-7-billion-gaza-reconstruction",
+    "https://www.jpost.com/middle-east/article-897454",
+    "https://www.npr.org/2026/06/01/nx-s1-5837603/funds-for-trumps-board-of-peace-arent-in-world-bank-account-so-where-are-they",
+    "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-08-25-raskin-meeks-to-rubio-state-re-board-of-peace.pdf"
+   ]
+  },
+  {
+   "id": "INA25",
+   "name": "Trump Vance Inaugural Committee, Inc.",
+   "kind": "T",
+   "sub": "Trump-controlled · 2025 inaugural committee (FEC C00894162)",
+   "status": "controlled",
+   "ids": "FEC C00894162; EIN 33-1881937",
+   "control": "Registered with the FEC (Form 1, 2024-11-15) as the inaugural committee for President-elect Trump and Vice President-elect Vance. Its LD-203 honorees are Trump and Vance.",
+   "control_src": [
+    "https://www.fec.gov/data/committee/C00894162/"
+   ],
+   "disclosure": "Fully itemized on FEC Form 13 (donations of $200 or more): 946 itemized lines, $247.70M received and $6.23M refunded (amended post-inaugural report, FEC file 1910509, filed 2025-08-07, plus supplement 1910510).",
+   "sources": [
+    "https://docquery.fec.gov/cgi-bin/forms/C00894162/1910509/",
+    "https://docquery.fec.gov/cgi-bin/forms/C00894162/1910510/"
+   ]
+  },
+  {
+   "id": "INA17",
+   "name": "58th Presidential Inaugural Committee (2017)",
+   "kind": "T",
+   "sub": "Trump-controlled · 2017 inaugural committee (FEC C00629584), historical",
+   "status": "controlled",
+   "ids": "FEC C00629584",
+   "control": "Trump's 2017 inaugural committee, which filed Form 13 with the FEC.",
+   "control_src": [
+    "https://www.fec.gov/data/committee/C00629584/"
+   ],
+   "disclosure": "Form 13 itemized receipts from the FEC API (1,522 rows, deduplicated here).",
+   "sources": [
+    "https://www.fec.gov/data/receipts/?committee_id=C00629584"
+   ]
+  },
+  {
+   "id": "TRN25",
+   "name": "Trump Vance 2025 Transition, Inc.",
+   "kind": "T",
+   "sub": "Trump-controlled · 2024–25 presidential transition (nonprofit)",
+   "status": "controlled",
+   "ids": "EIN 99-4549404",
+   "control": "Trump's own transition organisation (co-chairs Linda McMahon and Howard Lutnick); it declined public funds.",
+   "control_src": [
+    "https://www.nbcnews.com/politics/white-house/trump-transition-team-discloses-donors-one-year-pledged-release-rcna246131"
+   ],
+   "disclosure": "Its 2024 Form 990 marks donor details RESTRICTED. In Nov 2025 it released 45 donor names but no amounts; total contributions were $14,592,127.",
+   "sources": [
+    "https://furp.org/filing/600066",
+    "https://projects.propublica.org/nonprofits/organizations/994549404"
+   ]
+  },
+  {
+   "id": "BALL",
+   "name": "White House ballroom fund (via Trust for the National Mall)",
+   "kind": "T",
+   "sub": "Trump-directed project · donations processed by Trust for the National Mall",
+   "status": "directed",
+   "ids": "Trust for the National Mall EIN 30-0080738 (independent 501(c)(3), NPS partner)",
+   "control": "The project is directed by the White House; the Trust collects gifts under an October 2025 Philanthropic Support Agreement with the administration and transfers them to a government account. The Trust itself is not Trump-controlled.",
+   "control_src": [
+    "https://www.citizen.org/news/white-house-ballroom-megadonors-revealed/",
+    "https://en.wikipedia.org/wiki/White_House_State_Ballroom"
+   ],
+   "disclosure": "The Trust's 2025 Form 990 reports $320,729,083 of contributions, with Schedule B names RESTRICTED (top-10 amounts only). The White House named 37 donors in Oct 2025 without amounts. The pledge amounts below come from an internal spreadsheet published by the Washington Post (2026-10-15) and are press-reported; at least $77M came from donors who requested anonymity.",
+   "sources": [
+    "https://furp.org/filing/8103914",
+    "https://www.washingtonpost.com/nation/2026/10/15/see-full-list-major-donors-white-house-ballroom/",
+    "https://www.cnn.com/2025/10/23/politics/ballroom-donors-white-house-trump"
+   ]
+  },
+  {
+   "id": "F250",
+   "name": "Freedom 250 LLC",
+   "kind": "T",
+   "sub": "Trump-directed · America 250 celebrations (LLC inside the National Park Foundation)",
+   "status": "directed",
+   "ids": "Wholly owned LLC of the National Park Foundation (EIN 52-1086761); partner of the White House Task Force 250 (EO 14189, chaired by Trump)",
+   "control": "Launched by the White House in Dec 2025 as the funding partner of Trump's Task Force 250; run by an NPF management committee that includes Trump campaign adviser Chris LaCivita.",
+   "control_src": [
+    "https://www.nationalparks.org/freedom-250-faqs",
+    "https://democrats-naturalresources.house.gov/imo/media/doc/freedom250_oversight_report1.pdf",
+    "https://abcnews.com/Politics/paying-americas-250th-celebrations-complicated/story?id=134452800"
+   ],
+   "disclosure": "Being an LLC inside a 501(c)(3), it does not publish gift amounts. Amounts are known only where lobbying companies reported them on LD-203. Sponsors listed on its website without amounts are shown as undisclosed ties. Separately, Interior routed at least $68.3M of federal grants to the NPF for 250th events (taxpayer money, not donors).",
+   "sources": [
+    "https://www.politico.com/news/2026/07/31/disclosures-corporate-donations-trump-freedom250-01020551",
+    "https://www.warren.senate.gov/wp-content/uploads/2026/09/Letter-from-Senators-Warren-and-Schiff-Freedom-250-on-Corporate-Donations-and-Potential-Pay-to-Play.pdf",
+    "https://www.influencewatch.org/other/freedom-250/",
+    "https://www.cnbc.com/2026/07/03/trump-freedom-250-america250-corporate-sponsors-access.html"
+   ]
+  },
+  {
+   "id": "KC",
+   "name": "John F. Kennedy Center for the Performing Arts (Trump-chaired)",
+   "kind": "T",
+   "sub": "Trump-chaired · Kennedy Center board (since Feb 2025)",
+   "status": "chaired",
+   "ids": "EIN 53-0245017",
+   "control": "Kennedy Center board chairman since Feb 2025. Chevron's LD-203 report lists the honorees as 'President Donald J. Trump, Chairman; Richard Grenell, President' along with administration officials on the board.",
+   "control_src": [
+    "https://lda.gov/filings/public/contribution/1202b1af-be58-480e-8e0c-de1b1c92f001/print/"
+   ],
+   "disclosure": "Form 990 Schedule B donor names are redacted in public copies. Donations from Feb 2025 on are shown only where lobbying companies reported them on LD-203 (honorary expenses). The Center reportedly raised $130M from Feb 2025 to Dec 2025 (cited in the Campaign Legal Center LD-203 complaint).",
+   "sources": [
+    "https://campaignlegal.org/sites/default/files/2026-04/LD-203%20Complaint%20Compressed.pdf",
+    "https://projects.propublica.org/nonprofits/organizations/530245017"
+   ]
+  },
+  {
+   "id": "TKCF",
+   "name": "Trump Kennedy Center Foundation",
+   "kind": "T",
+   "sub": "Trump-linked · Kennedy Center foundation (renamed 2026-03-18)",
+   "status": "linked",
+   "ids": "Formerly the Kennedy Center Foundation (501(c)(3), formed 2024)",
+   "control": "Renamed for Trump in March 2026; its governance and officers are not public, so control is not documented. Its bylaws reportedly tie gifts to the Trump name.",
+   "control_src": [
+    "https://www.theatlantic.com/culture/2026/06/the-trump-kennedy-center-foundation-is-the-arts-complexs-latest-mystery/687752/"
+   ],
+   "disclosure": "No public donor list; about $17.5M reportedly raised. Only LD-203 items are shown.",
+   "sources": [
+    "https://www.theatlantic.com/culture/2026/06/the-trump-kennedy-center-foundation-is-the-arts-complexs-latest-mystery/687752/"
+   ]
+  },
+  {
+   "id": "DJTF",
+   "name": "Donald J. Trump Foundation (dissolved)",
+   "kind": "T",
+   "sub": "Trump-controlled · private foundation 1988–2018 (dissolved)",
+   "status": "controlled",
+   "ids": "EIN 13-3404773",
+   "control": "2013 Form 990-PF officers: Donald J. Trump (president), Allen Weisselberg (treasurer), and directors Donald J. Trump Jr., Eric F. Trump and Ivanka M. Trump. It was dissolved in 2018–19 under the New York Attorney General's lawsuit (no new 990-PF after tax year 2019).",
+   "control_src": [
+    "https://furp.org/filing/7255431"
+   ],
+   "disclosure": "Private-foundation Schedule B names are public. The IRS e-file XML for tax years 2010–2013 was parsed here. 2014–2019 returns are PDF-only at ProPublica, and the download returned 403, so those donors are not on the map.",
+   "sources": [
+    "https://furp.org/org/the-donald-j-trump-foundation-133404773",
+    "https://projects.propublica.org/nonprofits/organizations/133404773"
+   ]
+  },
+  {
+   "id": "FTF",
+   "name": "Fostering the Future (Melania Trump / Be Best)",
+   "kind": "T",
+   "sub": "Trump-family initiative · First Lady (not a separate nonprofit)",
+   "status": "controlled",
+   "ids": "No EIN; gifts disbursed through partner universities and the Bradley Impact Fund",
+   "control": "First Lady Melania Trump's Be Best initiative, announced on whitehouse.gov.",
+   "control_src": [
+    "https://www.whitehouse.gov/fosteringthefuture/"
+   ],
+   "disclosure": "No donor filings. Gifts are known only from White House releases.",
+   "sources": [
+    "https://www.whitehouse.gov/briefings-statements/2026/08/2-million-donation-expands-first-lady-melania-trumps-fostering-the-future-initiative-to-indiana-university-and-purdue-university/"
+   ]
+  },
+  {
+   "id": "SAG",
+   "name": "Securing American Greatness, Inc.",
+   "kind": "N",
+   "sub": "Trump-allied (not controlled) · 501(c)(4)",
+   "status": "allied",
+   "ids": "EIN 99-1771141",
+   "control": "Allied, not controlled: launched in March 2024 by Trump allies including Taylor Budowich, who later served as White House deputy chief of staff. It shares Red Curve's Beverly, MA address with Trump committees.",
+   "control_src": [
+    "https://issueone.org/press/three-previously-unknown-donors-gave-26-million-to-trump-aligned-dark-money-group/"
+   ],
+   "disclosure": "As a 501(c)(4) it does not disclose donors. Known donors come from other groups' tax filings (Issue One) and voluntary corporate disclosures. It raised $275M in 2024.",
+   "sources": [
+    "https://issueone.org/press/three-previously-unknown-donors-gave-26-million-to-trump-aligned-dark-money-group/"
+   ]
+  }
+ ],
+ "existing_tags": {
+  "Donald J. Trump For President, Inc.": "Trump-controlled · principal campaign committee",
+  "Save America": "Trump-controlled · leadership PAC",
+  "Never Surrender, Inc.": "Trump-controlled · leadership PAC",
+  "Trump National Committee JFC, Inc.": "Trump-controlled · joint fundraising committee",
+  "Trump Save America Joint Fundraising Committee": "Trump-controlled · joint fundraising committee",
+  "Trump 47 Committee, Inc.": "Trump-controlled · joint fundraising committee",
+  "Maga Inc.": "Trump-allied (not controlled) · super PAC"
+ },
+ "listed_only": [
+  {
+   "name": "Trump for America, Inc. (2016–17 transition)",
+   "status": "controlled (historical)",
+   "note": "EIN 81-2804020, 501(c)(4); 2017 revenue $2,571,607 on its 990 (ProPublica). It took GSA funds, so private gifts were capped at $5,000 and disclosed to GSA; that list was not pulled here.",
+   "src": "https://projects.propublica.org/nonprofits/organizations/812804020"
+  },
+  {
+   "name": "Eric Trump Foundation / The Curetivity Foundation",
+   "status": "historically Trump-family controlled",
+   "note": "EIN 20-8669454, founded by Eric Trump in 2006 and later renamed. As a public charity its donor names are redacted. Current officers were not checked, so it is not drawn.",
+   "src": "https://projects.propublica.org/nonprofits/organizations/208669454"
+  },
+  {
+   "name": "America First Policy Institute",
+   "status": "allied, not controlled",
+   "note": "EIN 85-4202763, 501(c)(3); donors are not publicly disclosed (Schedule B redacted). No donor ties to draw.",
+   "src": "https://projects.propublica.org/nonprofits/organizations/854202763"
+  },
+  {
+   "name": "MAGA Inc. (super PAC)",
+   "status": "allied, not controlled",
+   "note": "Already on the map as a super PAC; FEC donors were already in earlier layers. Now tagged Trump-allied.",
+   "src": "https://www.fec.gov/data/committee/C00892471/"
+  },
+  {
+   "name": "Trump Accounts (Treasury) and the Dell pledge",
+   "status": "government program, not a nonprofit",
+   "note": "Not included."
+  }
+ ]
+}

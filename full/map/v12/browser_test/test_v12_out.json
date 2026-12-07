@@ -1,0 +1,339 @@
+{
+ "console_errors": [],
+ "pageerrors": [],
+ "load_s": 0.94,
+ "default_window": [
+  "custom",
+  "2024-10",
+  "2026-12"
+ ],
+ "default_lobbyist_display": "firms",
+ "default_circles_lines": [
+  31,
+  3756,
+  0
+ ],
+ "default_trump_nodes_donor_nodes": [
+  7,
+  63
+ ],
+ "trump_titles_on_select": {
+  "Covington & Burling": [
+   7,
+   63
+  ],
+  "Republican Governors Association": [
+   7,
+   63
+  ],
+  "Congressional Leadership Fund": [
+   7,
+   63
+  ],
+  "Caitlin Koury": [
+   7,
+   63
+  ],
+  "Board of Peace": [
+   7,
+   63
+  ],
+  "Trump Presidential Library": [
+   7,
+   70
+  ],
+  "Trump Vance Inaugural": [
+   7,
+   635
+  ],
+  "ballroom": [
+   7,
+   91
+  ],
+  "Freedom 250": [
+   7,
+   63
+  ],
+  "Kennedy Center": [
+   7,
+   64
+  ],
+  "Securing American Greatness": [
+   7,
+   63
+  ],
+  "SB Group US": [
+   7,
+   63
+  ],
+  "Save America": [
+   7,
+   63
+  ],
+  "Embassy of the United Arab Emirates": [
+   7,
+   63
+  ]
+ },
+ "sphere_heads": [
+  [
+   "Sphere: Covington & Burling LLP (Lobbying firm or registrant)"
+  ],
+  [
+   "Sphere: Republican Governors Association (Nonprofit, 527 or sponsor)"
+  ],
+  [
+   "Sphere: Congressional Leadership Fund (Nonprofit, 527 or sponsor)"
+  ],
+  [
+   "Sphere: Caitlin Koury (Lobbyist)"
+  ],
+  [
+   "Sphere: Board of Peace (Trump-controlled or Trump-directed vehicle)"
+  ],
+  [
+   "Sphere: Donald J. Trump Presidential Library Foundation, Inc. (Trump-controlled or Trump-directed vehicle)"
+  ],
+  [
+   "Sphere: Trump Vance Inaugural Committee, Inc. (Trump-controlled or Trump-directed vehicle)"
+  ],
+  [
+   "Sphere: White House ballroom fund (via Trust for the National Mall) (Trump-controlled or Trump-directed vehicle)"
+  ],
+  [
+   "Sphere: Freedom 250 LLC (Trump-controlled or Trump-directed vehicle)"
+  ],
+  [
+   "Sphere: John F. Kennedy Center for the Performing Arts (Trump-chaired) (Trump-controlled or Trump-directed vehicle)"
+  ],
+  [
+   "Sphere: Securing American Greatness, Inc. (Nonprofit, 527 or sponsor)"
+  ],
+  [
+   "Sphere: SB GROUP US DBA SOFTBANK GROUP US, INC. (Client or company)"
+  ],
+  [
+   "Sphere: Save America (PAC or party committee)"
+  ],
+  [
+   "Sphere: Embassy of the United Arab Emirates (Foreign principal)"
+  ]
+ ],
+ "details": {
+  "Covington & Burling": [
+   "Type: Lobbying firm or registrant",
+   "Party lean: Democrat",
+   "Lean evidence: R $1.75M / D $5.33M: dollar R share 25%, giver R share 9%, blended 17%. 191 lobbyists on its LD-2s 2009–26 (13 R, 62 D, 7 mixed, 109 no lean by o",
+   [
+    32,
+    3865,
+    0
+   ]
+  ],
+  "Republican Governors Association": [
+   "Type: 527 political org",
+   "Party lean: Republican",
+   "Lean evidence: R $77.86M / D $144.0K (R share 100%) from IRS 8872 spending (2023–26)",
+   [
+    32,
+    3774,
+    0
+   ]
+  ],
+  "Congressional Leadership Fund": [
+   "Type: grantee",
+   "Party lean: Republican",
+   "Lean evidence: R $827.11M / D $6.73M (R share 99%) from committee→candidate gifts (FEC 2010–26), IEs by candidate party (FEC 2010–26), transfers to party-filed ",
+   [
+    32,
+    3758,
+    0
+   ]
+  ],
+  "Caitlin Koury": [
+   "Firm or employer: Checkmate Government Relations",
+   "Party lean: Unknown",
+   "Lean evidence: Own giving R $1.5K / D $0 (R share 100%); LD-203 partisan $1.5K, FEC partisan $0 — under $2,000 partisan, so no lean",
+   [
+    33,
+    3762,
+    0
+   ]
+  ],
+  "Board of Peace": [
+   "Type: Trump-controlled · international organization (Gaza)",
+   "Party lean: Republican (by control)",
+   "Money received on the map (all time, excl. pledges): $120,000,000",
+   "Lean (by control): Republican by control — Charter art. 3.2: Donald J. Trump is inaugural Chairman, with exclusive authority over subsidiary entities, veto over",
+   "Donor disclosure: No public accounting. Pledges were announced at the 2026-02-19 meeting; the World Bank-administered Gaza Reconstruction and Development Fund h",
+   [
+    32,
+    3769,
+    0
+   ]
+  ],
+  "Trump Presidential Library": [
+   "Type: Trump-controlled · presidential library foundation (501(c)(3))",
+   "Party lean: Republican (by control)",
+   "Money received on the map (all time, excl. pledges): $185,750,000",
+   "Lean (by control): Republican by control — Trustees Eric F. Trump (also president), Michael Boulos (Tiffany Trump's husband) and James D. Kiley (Trump attorney)",
+   "Donor disclosure: Public IRS copy of the 2025 Form 990 withholds donor names (Schedule B redacted, as allowed for 501(c)(3)s). An unredacted copy filed with Flo",
+   [
+    32,
+    3776,
+    0
+   ]
+  ],
+  "Trump Vance Inaugural": [
+   "Type: Trump-controlled · 2025 inaugural committee (FEC C00894162)",
+   "Party lean: Republican (by control)",
+   "Money received on the map (all time, excl. pledges): $241,471,000",
+   "Lean (by control): Republican by control — Registered with the FEC (Form 1, 2024-11-15) as the inaugural committee for President-elect Trump and Vice President-",
+   "Donor disclosure: Fully itemized on FEC Form 13 (donations of $200 or more): 946 itemized lines, $247.70M received and $6.23M refunded (amended post-inaugural r",
+   [
+    32,
+    5275,
+    0
+   ]
+  ],
+  "ballroom": [
+   "Type: Trump-directed project · donations processed by Trust for the National Mall",
+   "Party lean: Republican (by control)",
+   "Money received on the map (all time, excl. pledges): $24,500,000",
+   "Lean (by control): Republican by control — The project is directed by the White House; the Trust collects gifts under an October 2025 Philanthropic Support Agre",
+   "Donor disclosure: The Trust's 2025 Form 990 reports $320,729,083 of contributions, with Schedule B names RESTRICTED (top-10 amounts only). The White House named",
+   [
+    32,
+    3871,
+    0
+   ]
+  ],
+  "Freedom 250": [
+   "Type: Trump-directed · America 250 celebrations (LLC inside the National Park Foundation)",
+   "Party lean: Republican (by control)",
+   "Money received on the map (all time, excl. pledges): $11,100,000",
+   "Lean (by control): Republican by control — Launched by the White House in Dec 2025 as the funding partner of Trump's Task Force 250; run by an NPF management co",
+   "Donor disclosure: Being an LLC inside a 501(c)(3), it does not publish gift amounts. Amounts are known only where lobbying companies reported them on LD-203. Sp",
+   [
+    32,
+    3764,
+    0
+   ]
+  ],
+  "Kennedy Center": [
+   "Type: Trump-chaired · Kennedy Center board (since Feb 2025)",
+   "Party lean: Republican (by control)",
+   "Money received on the map (all time, excl. pledges): $3,440,000",
+   "Lean (by control): Republican by control — Kennedy Center board chairman since Feb 2025. Chevron's LD-203 report lists the honorees as 'President Donald J. Trum",
+   "Donor disclosure: Form 990 Schedule B donor names are redacted in public copies. Donations from Feb 2025 on are shown only where lobbying companies reported the",
+   [
+    32,
+    3781,
+    0
+   ]
+  ],
+  "Securing American Greatness": [
+   "Type: Trump-allied (not controlled) · 501(c)(4)",
+   "Party lean: Republican",
+   "Lean evidence: Republican: allied with Trump — Allied, not controlled: launched in March 2024 by Trump allies including Taylor Budowich, who later served as Whi",
+   "Donor disclosure: As a 501(c)(4) it does not disclose donors. Known donors come from other groups' tax filings (Issue One) and voluntary corporate disclosures. ",
+   "Gave to Make America Great Again Inc.: $52,558,284 (FEC Schedule A, filed by the recipient): 2024-10-22 $52,558,284 https://docquery.fec.gov/cgi-bin/fecimg/?202",
+   "Gave to Safety & Affordability PAC Inc.: $40,242 (FEC Schedule A, filed by the recipient): 2026-10-14 $12,520 https://docquery.fec.gov/cgi-bin/fecimg/?202610209",
+   [
+    32,
+    3767,
+    0
+   ]
+  ],
+  "SB Group US": [
+   "Party lean: Unknown",
+   "Gifts to Trump vehicles: Donald J. Trump Presidential Library Foundation, Inc.: gave $50,000,000, 2026-01-08; LD-203 Presidential Library Expenses (2026 Mid-Yea",
+   [
+    32,
+    3759,
+    0
+   ]
+  ],
+  "Save America": [
+   "Lean: Republican",
+   "Lean evidence: R $755.0K / D $0 (R share 100%) from committee→candidate gifts (FEC 2010–26), transfers to party-filed committees (FEC 2023–26)",
+   [
+    32,
+    3756,
+    0
+   ]
+  ],
+  "Embassy of the United Arab Emirates": [
+   "Gifts to Trump vehicles: Board of Peace: pledged $1,200,000,000, 2026-02-19; press-reported announcement at the inaugural meeting (Reuters, AP, The New Arab); h",
+   [
+    32,
+    3764,
+    0
+   ]
+  ]
+ },
+ "baseline_circles_lines": [
+  31,
+  3756,
+  0
+ ],
+ "multi_heads": [
+  "Combined sphere: 3 selected entities",
+  "Shared neighbours: 1"
+ ],
+ "multi_svg_shared_labels": [
+  "Republican National Committee ◆1+2"
+ ],
+ "multi_circles_lines": [
+  13,
+  1258,
+  0
+ ],
+ "firm_mode_circles_lines": [
+  13,
+  1258,
+  0
+ ],
+ "people_mode_circles_lines": [
+  57,
+  1124,
+  0
+ ],
+ "all_time_window": [
+  "2009-01",
+  "2026-12"
+ ],
+ "all_time_circles_lines": [
+  22,
+  1672,
+  0
+ ],
+ "all_time_trump_nodes_donor_nodes": [
+  1,
+  0
+ ],
+ "lean_section": "How party lean is derivedEvery lean on the map now comes from filings, not from which list an entity was found on. Earlier versions set every lobbyist added from the top-300 Republican-connected list to Republican by default, and took a firm's lean in Group by firm from a vote of only the lobbyists who happened to be drawn on the map (so Covington & Burling showed Republican on 2 of 3 drawn lobbyists). Both rules are gone.Lobbyists: a lobbyist's own FECA giving — LD-203 reports 2009–2026 where the lobbyist is the contributor (lines a lobbyist files for a PAC count for that PAC, not the person)",
+ "lean_table_rows": [
+  "Covington & Burling LLPDemocrat$1.75M$5.33M25%9%191 (13 / 62 / 7)872",
+  "Ballard PartnersRepublican$760K$251K75%66%55 (26 / 9 / 0)75",
+  "Checkmate Government RelationsRepublican$38K$5K89%90%14 (3 / 1 / 0)10",
+  "Miller Strategies, LLCRepublican$2.10M$63K97%87%14 (11 / 0 / 0)23",
+  "Continental Strategy, LLCRepublican$125K$0K100%100%26 (7 / 0 / 0)13",
+  "BGR Government Affairs, LLCRepublican$6.47M$1.64M80%72%93 (51 / 21 / 0)93",
+  "Mercury Public Affairs, LLCMixed$706K$608K54%39%90 (22 / 18 / 0)134",
+  "Brownstein Hyatt Farber Schreck, LLPMixed$6.72M$7.38M48%30%201 (53 / 59 / 4)443",
+  "Akin, Gump, Strauss, Hauer & Feld, LLPDemocrat$6.22M$10.37M38%18%231 (47 / 73 / 3)650",
+  "Holland & KnightDemocrat$4.27M$5.97M42%22%212 (30 / 39 / 5)948",
+  "Squire Patton Boggs, LLPDemocrat$2.07M$3.56M37%26%286 (33 / 60 / 8)473",
+  "CLF (super PAC)Republican$827.11M$6.73M99%———",
+  "Democratic Governors Association (527)Democrat$130K$91.53M0%———",
+  "Republican Governors Association (527)Republican$77.86M$144K100%———",
+  "Congressional Leadership Fund (nonprofit node, grantee)Republican$827.11M$6.73M99%———"
+ ],
+ "trump_section": [
+  134,
+  "Trump-controlled nonprofits and vehiclesAdded 2026-12-07. Each vehicle is a node (gold diamond in the Republican bubble; lean by control). Donors are tied to it with dated amounts that follow the time window; donors that are already on the map (clients, firms, foreign principals, committees) are linked by normalised name, so lobbying-client overlaps show when you select a vehicle. Search: Board of Peace, Trump Presidential Library, Trump Vance Inaugural, ballroom, Freedom 250, Kennedy Center.Filed = amounts in filings (FEC Form 13, LD-203, 990-PF Schedule B, court records, company or White House statements). Press-reported = amounts only in news reports or leaked documents, drawn as medium-confidence ties (shown on selection, or with confidence set to + Medium). Pledges are announcements, not receipts. Named, no amount = donor named with the amount withheld, drawn as a tie with no dollar"
+ ],
+ "csp": [],
+ "errs": []
+}
