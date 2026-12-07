@@ -1,0 +1,585 @@
+node,lda_lobbyist_id,name,firm,origin,old_lean_v10,evidence_lean,R_usd,D_usd,r_share,ld203_partisan_usd,fec_partisan_usd,computed_at
+308,73822,John Breaux,"Crossroads Strategies, LLC",original_scored,D,D,8500,91662,0.085,95162,71000,2026-12-07T12:29:16-05:00
+309,47178,John Gonzalez,Tiber Creek Group,original_scored,D,D,1500,738527,0.002,729575,317252,2026-12-07T12:29:16-05:00
+310,93554,Jose Borjon,Akin Gump Strauss Hauer & Feld,original_scored,D,D,0,172565,0.0,172565,23250,2026-12-07T12:29:16-05:00
+311,65463,Jeffrey Miller,"Miller Strategies, LLC",original_scored,R,R,1271650,6300,0.995,1276950,898206,2026-12-07T12:29:16-05:00
+312,69369,Nadeam Elshami,Brownstein Hyatt Farber Schrec,original_scored,D,D,0,139100,0.0,136100,105100,2026-12-07T12:29:16-05:00
+313,68434,Landon Stropko,Invariant LLC,original_scored,R,R,286425,500,0.998,286925,227391,2026-12-07T12:29:16-05:00
+314,67763,Israel Klein,Klein/johnson Group,original_scored,D,D,0,403297,0.0,381104,334063,2026-12-07T12:29:16-05:00
+315,69598,Heather McHugh,"Resolution Public Affairs, LLC",original_scored,D,D,0,194330,0.0,162130,158850,2026-12-07T12:29:16-05:00
+316,70436,Ryan Berger,Navigators Global LLC (Formerl,original_scored,R,R,78300,0,1.0,76800,42300,2026-12-07T12:29:16-05:00
+317,139943,Andrew Usyk,Brownstein Hyatt Farber Schrec,original_scored,D,D,0,59070,0.0,50070,53857,2026-12-07T12:29:16-05:00
+318,70247,Virgil Miller,Akin Gump Strauss Hauer & Feld,original_scored,D,D,0,65300,0.0,65300,15400,2026-12-07T12:29:16-05:00
+319,60050,Karissa Willhite,OGR,original_scored,D,D,0,330617,0.0,330617,0,2026-12-07T12:29:16-05:00
+320,64085,Anne Macmillan,Invariant LLC,original_scored,D,D,2250,307915,0.007,267288,287474,2026-12-07T12:29:16-05:00
+321,62279,Michael Robinson,"Mehlman Consulting, Inc.",original_scored,R,R,85350,0,1.0,85350,17560,2026-12-07T12:29:16-05:00
+322,70446,Kevin Casey,S-3 Group,original_scored,D,D,0,117148,0.0,109468,107998,2026-12-07T12:29:16-05:00
+323,66886,Marne Marotta,Arnold & Porter Kaye Scholer L,original_scored,R,R,30500,14000,0.685,42250,12500,2026-12-07T12:29:16-05:00
+324,62201,Lauren Aronson,"Mehlman Consulting, Inc.",original_scored,D,D,0,185732,0.0,185732,77185,2026-12-07T12:29:16-05:00
+325,120820,Sandra Alcala,"Avoq, LLC",original_scored,D,D,0,78400,0.0,78400,0,2026-12-07T12:29:16-05:00
+326,61089,Zachary Pfister,Brownstein Hyatt Farber Schrec,original_scored,D,D,0,78500,0.0,73750,62500,2026-12-07T12:29:16-05:00
+327,65069,ANN Jablon,Capitol Counsel LLC,original_scored,D,D,0,153525,0.0,151275,135400,2026-12-07T12:29:16-05:00
+328,64036,Stuart Chapman,Thorn RUN Partners,original_scored,D,D,2500,221700,0.011,207950,192500,2026-12-07T12:29:16-05:00
+329,86091,Todd Wooten,Holland & Knight LLP,original_scored,M,D,0,62300,0.0,55300,25000,2026-12-07T12:29:16-05:00
+330,34709,Edward Ayoob,"Barnes & Thornburg, LLP",original_scored,D,D,20400,482310,0.041,391916,458466,2026-12-07T12:29:16-05:00
+331,67822,Matt Bravo,S-3 Group,original_scored,R,R,183450,0,1.0,180950,62250,2026-12-07T12:29:16-05:00
+332,65078,Pamela Smith,"Tarplin, Downs & Young, LLC",original_scored,D,D,0,386720,0.0,381990,277180,2026-12-07T12:29:16-05:00
+333,57218,Rachel Miller,Forbes-Tate,original_scored,D,D,0,205151,0.0,201751,67739,2026-12-07T12:29:16-05:00
+334,146639,Thomas Andrews,Squire Patton Boggs,original_scored,R,R,64100,0,1.0,64100,25550,2026-12-07T12:29:16-05:00
+335,86705,Jerome Murray,OGR,original_scored,D,D,0,87150,0.0,87150,0,2026-12-07T12:29:16-05:00
+336,64027,Sudafi Henry,"Thegroup DC, LLC",original_scored,D,D,1000,272750,0.004,273750,12596,2026-12-07T12:29:16-05:00
+337,121840,Joel Bailey,BGR Government Affairs,original_scored,D,D,0,58350,0.0,58350,500,2026-12-07T12:29:16-05:00
+338,69314,Paul Edattel,Todd Strategy Group,original_scored,R,R,566500,0,1.0,566500,409250,2026-12-07T12:29:16-05:00
+339,38695,Dean Aguillen,OGR,original_scored,D,D,0,383966,0.0,383966,0,2026-12-07T12:29:16-05:00
+340,71392,Christopher McCannell,Grayrobinson PA,original_scored,M,M,68225,102709,0.399,137250,162409,2026-12-07T12:29:16-05:00
+341,70151,Lindley Sherer,Invariant LLC,original_scored,R,R,119504,0,1.0,118254,104900,2026-12-07T12:29:16-05:00
+342,141629,Christopher Davis,Capitol Hill Consulting Group,original_scored,D,D,0,161600,0.0,161600,141350,2026-12-07T12:29:16-05:00
+343,41547,William Moschella,Brownstein Hyatt Farber Schrec,original_scored,R,R,220850,500,0.998,218600,156400,2026-12-07T12:29:16-05:00
+344,81439,Paul Bock,Thorn RUN Partners,original_scored,D,D,0,141468,0.0,125000,124418,2026-12-07T12:29:16-05:00
+345,107295,Mark Pryor,Brownstein Hyatt Farber Schrec,original_scored,D,D,0,92800,0.0,91000,82800,2026-12-07T12:29:16-05:00
+346,61627,Kyle Nevins,"Harbinger Strategies, LLC",original_scored,R,R,357150,0,1.0,357150,199350,2026-12-07T12:29:16-05:00
+347,144665,John O'Neill,Colton Street Group,original_scored,R,R,43100,0,1.0,43100,0,2026-12-07T12:29:16-05:00
+348,61537,Elizabeth Murray,"Tarplin, Downs & Young, LLC",original_scored,D,D,0,121519,0.0,119094,104502,2026-12-07T12:29:16-05:00
+349,148252,Emily Katz,VAN Scoyoc Associates,original_scored,D,D,0,151650,0.0,151650,110158,2026-12-07T12:29:16-05:00
+350,48303,James Ryan,"Avoq, LLC",original_scored,D,D,0,520000,0.0,520000,0,2026-12-07T12:29:16-05:00
+351,58384,Jeffrey Shapiro,Tiber Creek Group,original_scored,R,R,300049,0,1.0,300049,67050,2026-12-07T12:29:16-05:00
+352,151044,John Reising,Brownstein Hyatt Farber Schrec,original_scored,R,R,29750,0,1.0,29750,22000,2026-12-07T12:29:16-05:00
+353,71754,ED Pagano,Akin Gump Strauss Hauer & Feld,original_scored,D,D,500,388575,0.001,389075,97499,2026-12-07T12:29:16-05:00
+354,143188,Brandt Anderson,Brownstein Hyatt Farber Schrec,original_scored,R,R,38325,500,0.987,38825,22500,2026-12-07T12:29:16-05:00
+355,107920,Zachary Mallove,"Mehlman Consulting, Inc.",original_scored,D,D,0,30650,0.0,28150,17250,2026-12-07T12:29:16-05:00
+356,72000,Travis Johnson,"1607 Strategies, LLC",original_scored,R,R,805316,0,1.0,805316,490902,2026-12-07T12:29:16-05:00
+357,101351,Elizabeth Kelley,The Duberstein Group Inc.,original_scored,D,D,0,135850,0.0,133100,109200,2026-12-07T12:29:16-05:00
+358,63760,Jerr Rosenbaum,Penn Avenue Partners,original_scored,R,R,154800,0,1.0,154800,15500,2026-12-07T12:29:16-05:00
+359,48891,Mary Stanton,Invariant LLC,original_scored,D,D,500,1023475,0.0,905791,637450,2026-12-07T12:29:16-05:00
+360,70218,Nichole Distefano,"Mehlman Consulting, Inc.",original_scored,D,D,0,77670,0.0,77670,23237,2026-12-07T12:29:16-05:00
+361,61629,Steve Stombres,"Harbinger Strategies, LLC",original_scored,R,R,437600,500,0.999,437200,331800,2026-12-07T12:29:16-05:00
+362,138330,John Weber,Monument Advocacy,original_scored,R,R,18250,0,1.0,16750,13000,2026-12-07T12:29:16-05:00
+363,140141,Drew Griffin,Invariant LLC,original_scored,R,R,109750,0,1.0,103700,99750,2026-12-07T12:29:16-05:00
+364,146653,Thomas Davis,Holland & Knight LLP,original_scored,R,R,65300,8450,0.885,64650,57500,2026-12-07T12:29:16-05:00
+365,106919,Logan Hollers,Invariant LLC,original_scored,D,D,0,60104,0.0,58094,57364,2026-12-07T12:29:16-05:00
+366,66499,Chris Miller,"Crossroads Strategies, LLC",original_scored,R,R,76184,0,1.0,75184,56050,2026-12-07T12:29:16-05:00
+367,71740,Jonathan Hiler,"Miller Strategies, LLC",original_scored,R,R,124100,0,1.0,123850,82250,2026-12-07T12:29:16-05:00
+368,71558,William Miller,American Gaming Association,original_scored,R,R,39416,3623,0.916,43039,0,2026-12-07T12:29:16-05:00
+369,53388,Mike McKay,Empire Consulting Group,original_scored,D,D,24500,750285,0.032,770535,419060,2026-12-07T12:29:16-05:00
+370,36872,SAM Geduldig,"Cgcn Group, LLC",original_scored,R,R,1066003,4100,0.996,1070103,237680,2026-12-07T12:29:16-05:00
+371,65543,Ryan Mulvenon,"Cassidy & Associates, Inc.",original_scored,D,D,10000,102923,0.089,102774,96873,2026-12-07T12:29:16-05:00
+372,20565,Andrea Larue,"NVG, LLC",original_scored,D,D,0,394039,0.0,394039,0,2026-12-07T12:29:16-05:00
+373,59669,Tucker Shumack,OGR,original_scored,R,R,339892,0,1.0,339892,0,2026-12-07T12:29:16-05:00
+374,145797,JAN Beukelman,Tiber Creek Group,original_scored,D,D,0,28500,0.0,27000,23500,2026-12-07T12:29:16-05:00
+375,147548,Naveen Parmar,"Mehlman Consulting, Inc.",original_scored,D,D,0,14000,0.0,14000,9500,2026-12-07T12:29:16-05:00
+376,65158,Langston Emerson,"Mindset Advocacy, LLC",original_scored,D,D,1000,304425,0.003,305425,12096,2026-12-07T12:29:16-05:00
+377,150775,Kevin O'Neill,Arnold & Porter Kaye Scholer L,original_scored,R,R,168365,2000,0.988,170365,25600,2026-12-07T12:29:16-05:00
+378,86742,BEN Miller,"Kadesh & Associates, LLC",original_scored,D,D,0,28000,0.0,25000,28000,2026-12-07T12:29:16-05:00
+379,71785,Jane Lucas,Alston & Bird LLP,original_scored,R,R,130350,0,1.0,129600,20750,2026-12-07T12:29:16-05:00
+380,56172,Marc Lampkin,Brownstein Hyatt Farber Schrec,original_scored,R,R,533650,500,0.999,534150,279799,2026-12-07T12:29:16-05:00
+381,142021,David Bridges,Capitol Counsel LLC,original_scored,R,R,138950,0,1.0,138950,75650,2026-12-07T12:29:16-05:00
+382,68995,Zachary Rudisill,Akin Gump Strauss Hauer & Feld,original_scored,R,R,206553,0,1.0,206553,4100,2026-12-07T12:29:16-05:00
+383,63034,David Olander,Capitol Counsel LLC,original_scored,R,R,271850,0,1.0,271850,224850,2026-12-07T12:29:16-05:00
+384,107000,Michael Gaffin,"The Smith-Free Group, LLC",original_scored,D,D,500,22910,0.021,19160,21800,2026-12-07T12:29:16-05:00
+385,68975,Sarah (Beatty) Rogers,Navigators Global LLC (Formerl,original_scored,R,R,52800,0,1.0,52800,29300,2026-12-07T12:29:16-05:00
+386,143170,John Christie,"The Smith-Free Group, LLC",original_scored,D,D,0,25610,0.0,24085,21500,2026-12-07T12:29:16-05:00
+387,62044,Tyler Stephens,Fierce Government Relations,original_scored,R,R,325675,0,1.0,305800,264725,2026-12-07T12:29:16-05:00
+388,72857,Scott Riplinger,"Cgcn Group, LLC",original_scored,R,R,87800,0,1.0,87800,37000,2026-12-07T12:29:16-05:00
+389,107185,Corey Malmgren,Tiber Creek Group,original_scored,D,D,0,112182,0.0,107100,89282,2026-12-07T12:29:16-05:00
+390,67979,Emily Kirlin,Tiber Creek Group,original_scored,R,R,61950,0,1.0,61950,17500,2026-12-07T12:29:16-05:00
+391,67957,Salim Alameddin,"Crossroads Strategies, LLC",original_scored,R,R,24526,0,1.0,24026,18276,2026-12-07T12:29:16-05:00
+392,145804,Alanna Temme,LMH Strategic Solutions,original_scored,R,R,52855,0,1.0,49280,37150,2026-12-07T12:29:16-05:00
+393,33930,Jennifer Latourette,VAN Scoyoc Associates,original_scored,R,R,44900,18500,0.708,62650,40400,2026-12-07T12:29:16-05:00
+394,106503,Elizabeth Stanley,"Resolution Public Affairs, LLC",original_scored,D,D,0,57251,0.0,48584,56301,2026-12-07T12:29:16-05:00
+395,72792,Kevin Yoder,Venture Government Strategies,original_scored,R,U,1260,0,1.0,1260,1260,2026-12-07T12:29:16-05:00
+396,61630,Manny Rossman,"Harbinger Strategies, LLC",original_scored,R,R,425150,0,1.0,425150,6500,2026-12-07T12:29:16-05:00
+397,72039,Milan Dalal,Tiger Hill Partners LLC,original_scored,D,D,0,82320,0.0,81070,43550,2026-12-07T12:29:16-05:00
+398,10566,Mark Rayder,Alston & Bird LLP,original_scored,R,R,435550,31000,0.934,461800,238750,2026-12-07T12:29:16-05:00
+399,67714,Sarah Egge,Splitoak Strategies LLC,original_scored,D,D,0,580441,0.0,572365,496312,2026-12-07T12:29:16-05:00
+400,54321,TOM Tilton,Troutman Strategies,original_scored,D,D,0,37160,0.0,37160,0,2026-12-07T12:29:16-05:00
+401,62733,Warren Tryon,Capitol Counsel LLC,original_scored,R,R,670935,0,1.0,663135,439998,2026-12-07T12:29:16-05:00
+402,141522,Joshua Hurvitz,"NVG, LLC",original_scored,D,D,0,162683,0.0,162683,0,2026-12-07T12:29:16-05:00
+403,142566,VEN Neralla,"Federal Street Strategies, LLC",original_scored,D,D,1500,52600,0.028,54100,42687,2026-12-07T12:29:16-05:00
+404,45351,Shannon Finley,Capitol Counsel LLC,original_scored,D,D,39400,1016398,0.037,1027881,845510,2026-12-07T12:29:16-05:00
+405,71297,Emily Murry,"Tarplin, Downs & Young, LLC",original_scored,R,R,164400,0,1.0,164400,16000,2026-12-07T12:29:16-05:00
+406,57234,Norm Coleman,Hogan Lovells Cadwalader US LL,original_scored,R,R,44350,0,1.0,43350,9900,2026-12-07T12:29:16-05:00
+407,7381,David Thomas,"Mehlman Consulting, Inc.",original_scored,D,D,500,569123,0.001,569623,113955,2026-12-07T12:29:16-05:00
+408,67764,Matthew Johnson,Klein/johnson Group,original_scored,R,R,316616,1000,0.997,302641,255650,2026-12-07T12:29:16-05:00
+409,58588,Elizabeth Maier,Brownstein Hyatt Farber Schrec,original_scored,R,R,66789,0,1.0,66789,16500,2026-12-07T12:29:16-05:00
+410,106933,Scott Gelbman,"K&L Gates, LLP",original_scored,D,D,0,46181,0.0,45181,32260,2026-12-07T12:29:16-05:00
+411,53494,Andrew McKechnie,Tiber Creek Group,original_scored,R,R,154500,1500,0.99,155500,22300,2026-12-07T12:29:16-05:00
+412,70162,Kristina Dunklin,Forbes-Tate,original_scored,R,R,43751,0,1.0,43751,1250,2026-12-07T12:29:16-05:00
+413,142000,Robert Babcock,Axadvocacy Government Relation,original_scored,R,R,97325,0,1.0,97325,0,2026-12-07T12:29:16-05:00
+414,70587,Natalie Farr Harrison,"Avoq, LLC",original_scored,R,R,223975,0,1.0,223975,0,2026-12-07T12:29:16-05:00
+415,65206,Marc Numedahl,"Crossroads Strategies, LLC",original_scored,D,D,0,52000,0.0,50250,46250,2026-12-07T12:29:16-05:00
+416,147545,Ashli Scott Palmer,"Resolution Public Affairs, LLC",original_scored,D,D,0,43102,0.0,38935,28717,2026-12-07T12:29:16-05:00
+417,69921,Matthew Leffingwell,Tiber Creek Group,original_scored,R,R,83850,1000,0.988,83350,40750,2026-12-07T12:29:16-05:00
+418,102514,Jonathan Kott,Capitol Counsel LLC,original_scored,D,D,0,13250,0.0,8000,13250,2026-12-07T12:29:16-05:00
+419,70770,MJ Kenny,Kountoupes Denham Carr & Reid,original_scored,D,D,0,85475,0.0,85475,13500,2026-12-07T12:29:16-05:00
+420,101409,Michael Long,S-3 Group,original_scored,D,D,0,31290,0.0,25540,26750,2026-12-07T12:29:16-05:00
+421,59406,SAM Olswanger,Akin Gump Strauss Hauer & Feld,original_scored,R,R,398900,500,0.999,399150,185504,2026-12-07T12:29:16-05:00
+422,50210,Philip English,Arentfox Schiff LLP,original_scored,R,R,331825,2500,0.993,332325,71521,2026-12-07T12:29:16-05:00
+423,89965,Greg D'angelo,"The Nickles Group, LLC",original_scored,R,R,71015,0,1.0,71015,27375,2026-12-07T12:29:16-05:00
+424,57902,Elizabeth Greer,Forbes-Tate,original_scored,D,D,250,257429,0.001,257679,147728,2026-12-07T12:29:16-05:00
+425,45200,Lori Denham,Kountoupes Denham Carr & Reid,original_scored,D,D,0,665763,0.0,665763,385680,2026-12-07T12:29:16-05:00
+426,141323,Daniel Ziegler,"Williams And Jensen, PLLC",original_scored,R,R,39500,0,1.0,39500,13000,2026-12-07T12:29:16-05:00
+427,64513,Charlotte Ivancic,"Tarplin, Downs & Young, LLC",original_scored,R,R,261025,2000,0.992,263025,89575,2026-12-07T12:29:16-05:00
+428,101395,Alexander Perkins,"Mehlman Consulting, Inc.",original_scored,D,D,0,29600,0.0,29100,20000,2026-12-07T12:29:16-05:00
+429,72650,Oscar Ramirez,Fulcrum Public Affairs LLC,original_scored,D,D,500,389284,0.001,315634,383984,2026-12-07T12:29:16-05:00
+430,142682,James Moran,"Moran Global Strategies, Inc.",original_scored,D,D,17500,65141,0.212,82641,17500,2026-12-07T12:29:16-05:00
+431,68314,Christopher Matthiesen,Federal Hall Policy Advisors,original_scored,D,D,0,67000,0.0,56025,60500,2026-12-07T12:29:16-05:00
+432,103663,Brian Greer,Empire Consulting Group,original_scored,D,D,1500,177436,0.008,177436,36903,2026-12-07T12:29:16-05:00
+433,138827,Michael Williams,Forbes-Tate,original_scored,D,D,0,13500,0.0,13500,500,2026-12-07T12:29:16-05:00
+434,148751,Shimon Stein,S-3 Group,original_scored,R,R,36250,0,1.0,36250,20750,2026-12-07T12:29:16-05:00
+435,53035,Melissa Edwards,"Missy Edwards Strategies, LLC",original_scored,R,R,219965,4500,0.98,223465,48675,2026-12-07T12:29:16-05:00
+436,69162,Helen Tolar,"Mehlman Consulting, Inc.",original_scored,R,R,63000,0,1.0,63000,9750,2026-12-07T12:29:16-05:00
+437,67932,Jason Gleason,"Crossroads Strategies, LLC",original_scored,D,D,0,57372,0.0,57372,35085,2026-12-07T12:29:16-05:00
+438,69972,Russell Sullivan,Brownstein Hyatt Farber Schrec,original_scored,M,M,48700,97500,0.333,145700,64100,2026-12-07T12:29:16-05:00
+439,148811,David Schwietert,Akin Gump Strauss Hauer & Feld,original_scored,R,R,17750,0,1.0,17750,500,2026-12-07T12:29:16-05:00
+440,61401,Jennifer Olson,Tiber Creek Group,original_scored,R,R,81150,0,1.0,77650,24561,2026-12-07T12:29:16-05:00
+441,72906,JAY Sulzmann,Penn Avenue Partners,original_scored,R,R,67950,0,1.0,67950,5500,2026-12-07T12:29:16-05:00
+442,141084,Caitlin VAN Sant,"Mehlman Consulting, Inc.",original_scored,D,D,0,18625,0.0,18300,17675,2026-12-07T12:29:16-05:00
+443,143168,Tripp McKemey,Brownstein Hyatt Farber Schrec,original_scored,R,R,21500,0,1.0,21500,250,2026-12-07T12:29:16-05:00
+444,149016,John Steitz,Ridgeline Advocacy Group LLC,original_scored,R,R,62125,0,1.0,62125,22500,2026-12-07T12:29:16-05:00
+445,51860,Benjamin Klein,Invariant LLC,original_scored,D,D,11000,361870,0.03,363370,150500,2026-12-07T12:29:16-05:00
+446,107322,Olivia Kurtz,S-3 Group,original_scored,R,R,24750,1000,0.961,21550,23350,2026-12-07T12:29:16-05:00
+447,139591,Edward Royce,Brownstein Hyatt Farber Schrec,original_scored,R,R,33600,0,1.0,33600,6800,2026-12-07T12:29:16-05:00
+448,148346,Christopher Buki,S-3 Group,original_scored,R,R,45350,0,1.0,45350,10000,2026-12-07T12:29:16-05:00
+449,69840,Christopher Wilcox,"Williams And Jensen, PLLC",original_scored,D,D,0,153550,0.0,133884,150990,2026-12-07T12:29:16-05:00
+450,60075,Dennis Cardoza,Foley & Lardner LLP,original_scored,M,D,2000,108714,0.018,98766,89464,2026-12-07T12:29:16-05:00
+451,58264,Jeffrey Strunk,Forbes-Tate,original_scored,R,R,216782,1500,0.993,218282,68200,2026-12-07T12:29:16-05:00
+452,110089,Jeffrey Carroll,Capitol Counsel LLC,original_scored,D,D,0,94900,0.0,94900,57700,2026-12-07T12:29:16-05:00
+453,141160,Margaret Joseph,"Tarplin, Downs & Young, LLC",original_scored,D,D,0,5750,0.0,5750,1500,2026-12-07T12:29:16-05:00
+454,69294,Joseph Eannello,Capitol Counsel LLC,original_scored,R,R,26985,0,1.0,25985,20750,2026-12-07T12:29:16-05:00
+455,63515,Benjamin Quayle,Venture Government Strategies,original_scored,R,R,69750,0,1.0,69750,20000,2026-12-07T12:29:16-05:00
+456,92875,Joseph Britton,Pioneer Public Affairs,original_scored,D,D,6000,177250,0.033,176250,160895,2026-12-07T12:29:16-05:00
+457,143856,Ivelisse Porroa-Garcia,"Crossroads Strategies, LLC",original_scored,D,D,0,7454,0.0,7454,0,2026-12-07T12:29:16-05:00
+458,66662,Gordon Bates,Akin Gump Strauss Hauer & Feld,original_scored,R,R,447144,0,1.0,447144,2375,2026-12-07T12:29:16-05:00
+459,72742,Carlisle Clarke,VAN Scoyoc Associates,original_scored,R,R,107800,12500,0.896,118800,95300,2026-12-07T12:29:16-05:00
+460,73551,Daniel Farmer,BGR Government Affairs,original_scored,D,D,0,103112,0.0,103112,0,2026-12-07T12:29:16-05:00
+461,54838,JON Porter,"Porter Group, LLC",original_scored,M,M,137721,94150,0.594,187100,214973,2026-12-07T12:29:16-05:00
+462,45165,William Wichterman,Covington & Burling LLP,original_scored,R,R,32100,0,1.0,27600,20600,2026-12-07T12:29:16-05:00
+463,101239,Mark Warren,Brownstein Hyatt Farber Schrec,original_scored,R,R,78000,0,1.0,73500,37750,2026-12-07T12:29:16-05:00
+464,55168,Erskine Wells,BGR Government Affairs,original_scored,R,R,325751,0,1.0,325751,81084,2026-12-07T12:29:16-05:00
+465,72342,Ryan Leavitt,"Barker Leavitt, PLLC (SKA MR.",original_scored,R,R,35850,4250,0.894,39850,34700,2026-12-07T12:29:16-05:00
+466,73272,Chris Jahn,American Chemistry Council,original_scored,R,R,8800,0,1.0,8800,0,2026-12-07T12:29:16-05:00
+467,143823,Remy Mason,BGR Government Affairs,original_scored,D,D,0,98847,0.0,98847,0,2026-12-07T12:29:16-05:00
+468,72775,Robert Goodlatte,"Goodlatte Group, LLC F.k.a. Ro",original_scored,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+469,72645,Joseph LAI,BGR Government Affairs,original_scored,R,R,206914,0,1.0,206164,46625,2026-12-07T12:29:16-05:00
+470,138529,Collin Peterson,The Peterson Group Inc,original_scored,M,M,7500,10500,0.417,18000,0,2026-12-07T12:29:16-05:00
+471,93678,Tola Thompson,Ballard Partners,original_scored,D,D,1500,21842,0.064,20342,19841,2026-12-07T12:29:16-05:00
+472,61342,Kate Hull,Fierce Government Relations,original_scored,R,R,256657,0,1.0,256657,84087,2026-12-07T12:29:16-05:00
+473,140826,TED Lehman,Todd Strategy Group,original_scored,R,R,99100,0,1.0,99100,64925,2026-12-07T12:29:16-05:00
+474,144776,SYD Terry,BGR Government Affairs,original_scored,D,D,0,84828,0.0,84828,0,2026-12-07T12:29:16-05:00
+475,44250,Jonathan Heafitz,Pharmaceutical Care Management,original_scored,R,R,195092,31550,0.861,226642,0,2026-12-07T12:29:16-05:00
+476,114736,Carlos Trujillo,"Continental Strategy, LLC",original_scored,R,R,61950,0,1.0,61950,8150,2026-12-07T12:29:16-05:00
+477,149636,James Brandell,John Hancock Life Insurance Co,original_scored,R,U,750,0,1.0,750,0,2026-12-07T12:29:16-05:00
+478,143685,Scott Mason,Holland & Knight LLP,original_scored,U,R,18000,0,1.0,17750,10982,2026-12-07T12:29:16-05:00
+479,58382,Shawn Donilon,National Association Of Broadc,original_scored,R,R,53750,0,1.0,53750,0,2026-12-07T12:29:16-05:00
+480,57734,Shannon Kellogg,Amazon.com Services LLC,original_scored,R,R,35250,8250,0.81,43500,0,2026-12-07T12:29:16-05:00
+481,145552,John Leganski,"Harbinger Strategies, LLC",original_scored,R,R,2505,0,1.0,2505,2005,2026-12-07T12:29:16-05:00
+482,148995,Timothy Costa,"Continental Strategy, LLC",original_scored,R,R,21643,0,1.0,16500,18643,2026-12-07T12:29:16-05:00
+483,153052,Natalie McIntyre,"Miller Strategies, LLC",original_scored,R,R,6500,0,1.0,6500,5500,2026-12-07T12:29:16-05:00
+484,103033,Travis Lucas,Lucas / Compton,original_scored,R,R,44900,0,1.0,34900,33650,2026-12-07T12:29:16-05:00
+485,61271,Matthew Haller,International Franchise Associ,original_scored,R,R,2500,0,1.0,2500,0,2026-12-07T12:29:16-05:00
+486,20965,Leslie Belcher,Steptoe LLP,original_scored,M,R,88800,1000,0.989,89800,8010,2026-12-07T12:29:16-05:00
+487,149049,Tracie Pough,Ballard Partners,original_scored,D,D,0,7500,0.0,7250,7500,2026-12-07T12:29:16-05:00
+488,152483,Truman Reed,Akin Gump Strauss Hauer & Feld,original_scored,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+489,144774,Rick Zampelli,Cornerstone Government Affairs,original_scored,R,R,31000,0,1.0,30750,1250,2026-12-07T12:29:16-05:00
+490,58161,Scott Kamins,Kamins Consulting,original_scored,R,R,22460,0,1.0,21460,7350,2026-12-07T12:29:16-05:00
+491,42809,Terry Campbell,"Nasdaq, Inc.",original_scored,R,R,12700,0,1.0,12700,0,2026-12-07T12:29:16-05:00
+492,149175,Christopher Lacivita,Checkmate Government Relations,original_scored,R,U,500,0,1.0,500,500,2026-12-07T12:29:16-05:00
+493,63574,Paul Richman,Insured Retirement Institute,original_scored,D,D,0,8984,0.0,8984,0,2026-12-07T12:29:16-05:00
+494,121859,Matthew Forck,Ameren Services,original_scored,M,M,3000,1500,0.667,4500,0,2026-12-07T12:29:16-05:00
+495,144399,Joseph Devooght,Textron Inc.,original_scored,R,M,2000,1000,0.667,3000,0,2026-12-07T12:29:16-05:00
+496,24285,Michael Galano,Holland & Knight LLP,original_scored,U,R,4550,0,1.0,4050,3250,2026-12-07T12:29:16-05:00
+497,46310,Jameel Aalim-Johnson,"Nasdaq, Inc.",original_scored,D,D,0,46275,0.0,46275,0,2026-12-07T12:29:16-05:00
+498,55969,Theodore Okon,Community Oncology Alliance,original_scored,R,D,1500,4500,0.25,6000,0,2026-12-07T12:29:16-05:00
+499,150421,Craig Carbone,"Continental Strategy, LLC",original_scored,R,U,1000,0,1.0,1000,0,2026-12-07T12:29:16-05:00
+500,58521,William Walters,Select Medical Holdings Corpor,original_scored,R,M,114300,159140,0.418,273440,0,2026-12-07T12:29:16-05:00
+501,67908,Robert Porter,Capitol Hill Policy Group LLC,original_scored,R,M,35300,20799,0.629,53350,32249,2026-12-07T12:29:16-05:00
+502,107639,Cameron Krier Massey,"Cameron Krier Massey, Inc. DBA",original_scored,M,M,9500,9500,0.5,19000,0,2026-12-07T12:29:16-05:00
+503,10001,Kent Hance,Hance Scarborough,original_scored,R,R,270415,6500,0.977,274915,129198,2026-12-07T12:29:16-05:00
+504,106298,Mike Carr,Boundary Stone Partners,original_scored,D,D,500,45307,0.011,24060,37997,2026-12-07T12:29:16-05:00
+505,151373,JOE Ellis,BGR Government Affairs,original_scored,R,R,4500,1000,0.818,4500,1000,2026-12-07T12:29:16-05:00
+506,141855,Michael Doyle,"K&L Gates, LLP",original_scored,D,D,0,3500,0.0,2500,3500,2026-12-07T12:29:16-05:00
+507,148571,George Sorial,Javelin Advisors LLC,original_scored,R,R,9000,0,1.0,9000,0,2026-12-07T12:29:16-05:00
+508,141593,Thomas Kahn,"The Cormac Group, LLC",original_scored,D,D,4000,183350,0.021,170850,18500,2026-12-07T12:29:16-05:00
+509,5667,Peter Grollman,The Children's Hospital Of Phi,original_scored,M,D,7100,20750,0.255,27850,0,2026-12-07T12:29:16-05:00
+510,74191,John Tanner,Bridgeway Advocacy,original_scored,D,D,0,9500,0.0,8900,4250,2026-12-07T12:29:16-05:00
+511,63883,Paul Feenstra,Paccar Inc,original_scored,D,D,500,1500,0.25,2000,0,2026-12-07T12:29:16-05:00
+512,65688,Laramie Adams,Texas Farm Bureau,original_scored,U,U,500,0,1.0,500,0,2026-12-07T12:29:16-05:00
+513,17444,Todd Askew,American Medical Association,original_scored,U,U,0,100,0.0,100,0,2026-12-07T12:29:16-05:00
+514,50555,Lori Laudien Ziebart,"Ziebart Consulting, LLC",original_scored,M,M,126900,63139,0.668,155739,66300,2026-12-07T12:29:16-05:00
+515,61895,Matthew Shapanka,Covington & Burling LLP,original_scored,U,D,0,12626,0.0,4215,11321,2026-12-07T12:29:16-05:00
+516,70535,Wayne Pacelle,Animal Wellness Action,original_scored,M,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+517,152533,Thomas Fletcher,Blue Cross And Blue Shield Ass,original_scored,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+518,17374,Brad Close,Nfib (National Federation Of I,original_scored,U,U,200,0,1.0,200,0,2026-12-07T12:29:16-05:00
+519,46628,Kevin Conlon,Conlon Public Strategies,original_scored,D,D,1650,164222,0.01,100132,145270,2026-12-07T12:29:16-05:00
+520,66672,Christopher Kearney,"The Ferguson Group, LLC",original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+521,61917,Regan Beck,Texas Farm Bureau,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+522,140535,Natalie Torentinos,National Association Of Childr,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+523,32032,MAX Richtman,National Committee To Preserve,original_scored,U,U,0,75,0.0,75,0,2026-12-07T12:29:16-05:00
+524,50600,Kelly Bobek,"Volvo Group North America, LLC",original_scored,U,U,250,0,1.0,250,0,2026-12-07T12:29:16-05:00
+525,55459,VIN Weber,"Mercury Public Affairs, LLC",original_scored,R,R,139837,2750,0.981,142587,10005,2026-12-07T12:29:16-05:00
+526,151407,Patrick Flood,Cornerstone Government Affairs,original_scored,R,R,11000,0,1.0,11000,7750,2026-12-07T12:29:16-05:00
+527,19516,Anthony Wilkinson,National Association Of Govern,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+528,139767,Mike Conaway,"Conaway Graves Group, LLC",original_scored,U,U,1000,0,1.0,0,1000,2026-12-07T12:29:16-05:00
+529,140542,Haley Olchyk,"Nextera Energy, Inc.",original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+530,138951,Manuel Espina,"Continental Strategy, LLC",original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+531,139680,Steve Stivers,Ohio Chamber Of Commerce,original_scored,R,R,142600,0,1.0,142600,1000,2026-12-07T12:29:16-05:00
+532,71372,Jamie Dangers,Susan B Anthony List,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+533,64684,Sean McCarty,"Helena Agri-Enterprises, LLC",original_scored,U,U,800,0,1.0,800,0,2026-12-07T12:29:16-05:00
+534,153143,Jeff Duncan,"Covenant Government Affairs, L",original_scored,U,U,500,0,1.0,500,500,2026-12-07T12:29:16-05:00
+535,73121,Mark Bowersox,Manufactured Housing Institute,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+536,149370,Maryanne Dunlap,"Chattem, Inc D/b/a Opella",original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+537,56351,Denise Edwards,National Children's Alliance,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+538,66645,Heather Ansley,Paralyzed Veterans Of America,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+539,5895,Steve Symms,"Parry, Romani, Deconcini & Sym",original_scored,U,R,61727,10650,0.853,71477,18150,2026-12-07T12:29:16-05:00
+540,53906,Laura Hall,Bipartisan Policy Center Actio,original_scored,D,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+541,24539,Tiernan Sittenfeld,League Of Conservation Voters,original_scored,U,U,0,250,0.0,250,0,2026-12-07T12:29:16-05:00
+542,114207,LIZ Clark,International Health Racquet &,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+543,139602,Mini Timmaraju,Reproductive Freedom For ALL,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+544,143291,Alisa Casavant,Arthritis Foundation,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+545,63601,David Bradley,David A. Bradley,original_scored,U,M,6500,10000,0.394,16500,0,2026-12-07T12:29:16-05:00
+546,49937,JT Young,Ford Motor Company,original_scored,U,R,7350,0,1.0,7350,0,2026-12-07T12:29:16-05:00
+547,139825,Daniel Zimmerman,Boundary Stone Partners,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+548,31648,Josh Winegarner,Texas Cattle Feeders Associati,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+549,148962,Monica Reid,National Fair Housing Alliance,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+550,25004,TOM Luce,TOM Luce Consulting,original_scored,U,D,0,44774,0.0,44450,7774,2026-12-07T12:29:16-05:00
+551,1011,Fred Wertheimer,Democracy 21,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+552,56349,Dustin Bryant,The Texas A&M University Syste,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+553,146858,Ryan Whitehouse,Illinois Agricultural Associat,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+554,152079,Zachary Hartman,"Ducks Unlimited, Inc",original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+555,70674,Katy Button,Georgetown University,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+556,27081,Francis Bradley,Electricity Canada (Formerly K,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+557,151269,ROB Wallace,"ROB Wallace Group, LLC",original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+558,115527,Steven Winberg,Net-Negative Co2 Baseload Powe,original_scored,U,U,1170,0,1.0,1170,0,2026-12-07T12:29:16-05:00
+559,29130,DAN Stein,Federation For American Immigr,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+560,63639,Thomas Porter,Iraq And Afghanistan Veterans,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+561,155126,Nikki McKinney,Democracy Forward,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+562,137838,Bill Woolf,Woolf Strategic Solutions Grou,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+563,154659,Patricia Miller,American Wild Horse Campaign,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+564,154229,Garrett Harencak,Harencak Consulting,original_scored,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+1175,142877,Gregory Sunstrum,Brownstein Hyatt Farber Schrec,original_scored,D,D,0,12750,0.0,12750,10250,2026-12-07T12:29:16-05:00
+1176,139709,Elizabeth Craddock,Holland & Knight LLP,original_scored,D,D,250,5500,0.043,4750,5500,2026-12-07T12:29:16-05:00
+1177,63584,Timothy Molino,Tiber Creek Group,original_scored,D,D,10500,348865,0.029,359365,51000,2026-12-07T12:29:16-05:00
+1178,144121,Jeanne Haggerty,"Williams And Jensen, PLLC",original_scored,R,R,57800,0,1.0,57800,8500,2026-12-07T12:29:16-05:00
+1179,70852,Hazen Marshall,"Marshall & Popp, LLC",original_scored,R,R,230275,0,1.0,230275,109525,2026-12-07T12:29:16-05:00
+1180,141553,William Dunham,Brownstein Hyatt Farber Schrec,original_scored,R,R,27250,0,1.0,27250,500,2026-12-07T12:29:16-05:00
+1181,63838,John Stipicevic,"Cgcn Group, LLC",original_scored,R,R,206400,0,1.0,206400,110500,2026-12-07T12:29:16-05:00
+1182,6542,Sean Richardson,Tiber Creek Group,original_scored,D,D,0,237349,0.0,237349,7390,2026-12-07T12:29:16-05:00
+1183,68997,Cynthia Brown,Forbes-Tate,original_scored,D,D,0,113816,0.0,113816,0,2026-12-07T12:29:16-05:00
+1184,69148,Stoney Burke,Aquia Group Inc.,original_scored,R,R,151741,19000,0.889,164241,122278,2026-12-07T12:29:16-05:00
+1185,144880,Leslie Zelenko,Kountoupes Denham Carr & Reid,original_scored,D,D,0,12525,0.0,12525,2000,2026-12-07T12:29:16-05:00
+1186,10629,Scott Nelson,"K&L Gates, LLP",original_scored,M,D,6500,232511,0.027,230911,198517,2026-12-07T12:29:16-05:00
+1187,63572,Kathryn Mills,Monument Advocacy,original_scored,D,D,0,112249,0.0,108828,65726,2026-12-07T12:29:16-05:00
+1188,93374,Elizabeth Bennett,Forbes-Tate,original_scored,R,R,21800,0,1.0,21800,1250,2026-12-07T12:29:16-05:00
+1189,143888,Saathvik Alety,Federal Hall Policy Advisors,original_scored,R,R,126600,1500,0.988,126800,110750,2026-12-07T12:29:16-05:00
+1190,59694,Leslie Pollner,Holland & Knight LLP,original_scored,D,D,0,45913,0.0,32125,45413,2026-12-07T12:29:16-05:00
+1191,16223,Michael Smith,Cornerstone Government Affairs,original_scored,D,D,500,1365391,0.0,1319465,1158027,2026-12-07T12:29:16-05:00
+1192,142112,Kelsey Griswold-Berger,Arentfox Schiff LLP,original_scored,R,R,9200,0,1.0,9200,3500,2026-12-07T12:29:16-05:00
+1193,114912,Noah Marine,Invariant LLC,original_scored,D,D,0,34600,0.0,34600,28000,2026-12-07T12:29:16-05:00
+1194,134466,Carlos Jackson,Cornerstone Government Affairs,original_scored,D,D,0,73600,0.0,72850,62885,2026-12-07T12:29:16-05:00
+1195,56689,Timothy Hannegan,Penn Avenue Partners,original_scored,D,D,6000,347800,0.017,353800,37750,2026-12-07T12:29:16-05:00
+1196,138543,Madison Smith,Cozen O'Connor Public Strategi,original_scored,R,R,11000,0,1.0,11000,1500,2026-12-07T12:29:16-05:00
+1197,46731,Barry Lasala,"Avoq, LLC",original_scored,D,D,0,259900,0.0,259900,0,2026-12-07T12:29:16-05:00
+1198,72141,Bradford Cheney,"The Majority Group, LLC",original_scored,D,D,0,83344,0.0,77844,46000,2026-12-07T12:29:16-05:00
+1199,101614,Rosemary Gutierrez,"Mehlman Consulting, Inc.",original_scored,D,D,0,16078,0.0,15400,10928,2026-12-07T12:29:16-05:00
+1200,101306,Keith Castaldo,"Avoq, LLC",original_scored,D,D,0,44600,0.0,44600,0,2026-12-07T12:29:16-05:00
+1201,70727,Nicole Venable,Invariant LLC,original_scored,D,D,0,316063,0.0,301663,192805,2026-12-07T12:29:16-05:00
+1202,55074,Bart Stupak,Venable LLP,original_scored,D,D,1000,40440,0.024,34245,36880,2026-12-07T12:29:16-05:00
+1203,143773,Cheryl Jaeger,"Crossroads Strategies, LLC",original_scored,R,R,49100,0,1.0,45600,26050,2026-12-07T12:29:16-05:00
+1204,143334,Daniel Zawitoski,Tiber Creek Group,original_scored,D,D,0,69000,0.0,69000,53000,2026-12-07T12:29:16-05:00
+1205,5659,Dean Rosen,"Mehlman Consulting, Inc.",original_scored,R,R,402074,0,1.0,402074,66206,2026-12-07T12:29:16-05:00
+1206,68428,Sean Joyce,Atlas Crossing LLC,original_scored,R,R,101750,0,1.0,89850,94200,2026-12-07T12:29:16-05:00
+1207,107259,John Twomey,Tiber Creek Group,original_scored,R,R,50861,0,1.0,43061,44820,2026-12-07T12:29:16-05:00
+1208,67702,Thomas Koonce,Rich Feuer Anderson,original_scored,D,D,0,100846,0.0,99068,96346,2026-12-07T12:29:16-05:00
+1209,59326,Mary Reid,Kountoupes Denham Carr & Reid,original_scored,R,R,319314,0,1.0,319314,14750,2026-12-07T12:29:16-05:00
+1210,67911,Todd Bertoson,Capitol Hill Policy Group LLC,original_scored,R,R,82550,20250,0.803,102800,65050,2026-12-07T12:29:16-05:00
+1211,63678,Jeff Mackinnon,Farragut Partners LLP,original_scored,R,R,766388,2000,0.997,585870,758188,2026-12-07T12:29:16-05:00
+1212,147950,Brittan Specht,Michael Best Strategies LLC,original_scored,R,U,1500,0,1.0,500,1000,2026-12-07T12:29:16-05:00
+1213,57923,Jeffrey Forbes,Forbes-Tate,original_scored,D,D,24000,853492,0.027,864692,305730,2026-12-07T12:29:16-05:00
+1214,67737,Brian McGuire,Brownstein Hyatt Farber Schrec,original_scored,R,R,132800,0,1.0,132800,35450,2026-12-07T12:29:16-05:00
+1215,102194,Janice Bashford,Arnold & Porter Kaye Scholer L,original_scored,D,D,0,62329,0.0,53015,61379,2026-12-07T12:29:16-05:00
+1216,138111,Joshua Teitelbaum,Akin Gump Strauss Hauer & Feld,original_scored,D,D,250,62890,0.004,57240,59425,2026-12-07T12:29:16-05:00
+1217,67897,Rick Murphy,Forbes-Tate,original_scored,R,R,121950,0,1.0,121950,27750,2026-12-07T12:29:16-05:00
+1218,141462,Mary Beal,Kountoupes Denham Carr & Reid,original_scored,R,R,44800,0,1.0,44800,2000,2026-12-07T12:29:16-05:00
+1219,61343,Kirsten Chadwick,Fierce Government Relations,original_scored,R,R,808500,0,1.0,808500,459710,2026-12-07T12:29:16-05:00
+1220,141909,Scott Shewcraft,"Mindset Advocacy, LLC",original_scored,D,D,500,38600,0.013,39100,500,2026-12-07T12:29:16-05:00
+1221,143369,Joseph Bushong,Invariant LLC,original_scored,D,D,0,19500,0.0,14250,19500,2026-12-07T12:29:16-05:00
+1222,71898,Michael Rogers,"Greenberg Traurig, LLP",original_scored,D,D,0,37609,0.0,35809,31200,2026-12-07T12:29:16-05:00
+1223,17987,Joel White,Horizon Government Affairs,original_scored,R,R,331900,0,1.0,331900,0,2026-12-07T12:29:16-05:00
+1224,144963,Katherine Monge,"Capitol TAX Partners, LLP",original_scored,D,D,0,31750,0.0,26500,30000,2026-12-07T12:29:16-05:00
+1225,59487,Erik Olson,Venn Strategies,original_scored,D,D,8250,99700,0.076,80150,100200,2026-12-07T12:29:16-05:00
+1226,69159,Harold Hancock,Brownstein Hyatt Farber Schrec,original_scored,R,R,93300,3000,0.969,96300,26850,2026-12-07T12:29:16-05:00
+1227,106934,Charles French,Cozen O'Connor Public Strategi,original_scored,M,R,10041,0,1.0,10041,9041,2026-12-07T12:29:16-05:00
+1228,71787,Mark Williams,Ferox Strategies,original_scored,R,R,89017,0,1.0,84766,63932,2026-12-07T12:29:16-05:00
+1229,38757,Joel Roberson,Holland & Knight LLP,original_scored,R,R,24300,2000,0.924,23550,19950,2026-12-07T12:29:16-05:00
+1230,149567,Zach Deatherage,Akin Gump Strauss Hauer & Feld,original_scored,R,R,6000,0,1.0,6000,0,2026-12-07T12:29:16-05:00
+1231,50836,John Green,"Crossroads Strategies, LLC",original_scored,R,R,277650,0,1.0,251000,224700,2026-12-07T12:29:16-05:00
+1232,71610,LEA Sulkala,"Resolution Public Affairs, LLC",original_scored,D,D,0,72967,0.0,72967,49967,2026-12-07T12:29:16-05:00
+1233,145358,Charles Cooper,Brumidi Group,original_scored,R,R,24800,3500,0.876,21800,28300,2026-12-07T12:29:16-05:00
+1234,3117,Chris Giblin,OGR,original_scored,R,R,621550,0,1.0,621550,0,2026-12-07T12:29:16-05:00
+1235,70011,Beau Schuyler,Thorn RUN Partners,original_scored,D,D,0,175627,0.0,174127,139536,2026-12-07T12:29:16-05:00
+1236,107387,Brady King,"NVG, LLC",original_scored,D,D,1000,80165,0.012,81165,0,2026-12-07T12:29:16-05:00
+1237,64185,Constantine Hingson,"Mehlman Consulting, Inc.",original_scored,R,R,57950,0,1.0,57950,2000,2026-12-07T12:29:16-05:00
+1238,65502,Michael Williams,The Williams Group,original_scored,D,D,5500,359820,0.015,150000,357920,2026-12-07T12:29:16-05:00
+1239,149067,Jeffrey Billman,Axadvocacy Government Relation,original_scored,R,R,14562,0,1.0,14562,0,2026-12-07T12:29:16-05:00
+1240,142315,Reginald Babin,Akin Gump Strauss Hauer & Feld,original_scored,D,D,0,13950,0.0,13950,4875,2026-12-07T12:29:16-05:00
+1241,86510,Maia Estes,Invariant LLC,original_scored,D,D,250,131544,0.002,116100,131304,2026-12-07T12:29:16-05:00
+2112,65360,Brian Ballard,Ballard Partners,v6_added_top300_default_R,R,R,389475,60500,0.866,384150,314925,2026-12-07T12:29:16-05:00
+2113,65365,Sylvester Lukis,Ballard Partners,v6_added_top300_default_R,R,R,47141,10750,0.814,56891,39867,2026-12-07T12:29:16-05:00
+2114,148771,Charles Mcdowell,Checkmate Government Relations,v6_added_top300_default_R,R,R,7600,0,1.0,7600,0,2026-12-07T12:29:16-05:00
+2115,65984,Daniel Mcfaul,Ballard Partners,v6_added_top300_default_R,R,R,30500,0,1.0,28500,26875,2026-12-07T12:29:16-05:00
+2116,65973,Bryan Lanza,"Mercury Public Affairs, LLC",v6_added_top300_default_R,R,R,21800,0,1.0,20800,7000,2026-12-07T12:29:16-05:00
+2117,138283,Jessica Mandel,"Miller Strategies, LLC",v6_added_top300_default_R,R,R,145750,0,1.0,145750,55642,2026-12-07T12:29:16-05:00
+2118,58561,Mathew Lapinski,"Crossroads Strategies, LLC",v6_added_top300_default_R,R,R,480906,1000,0.998,481906,260450,2026-12-07T12:29:16-05:00
+2119,51473,Darren Willcox,"W Strategies, LLC",v6_added_top300_default_R,R,R,1064450,0,1.0,1064450,760800,2026-12-07T12:29:16-05:00
+2120,5474,Jeffery Green,J.a. Green And Company,v6_added_top300_default_R,R,R,516895,62300,0.892,572895,206800,2026-12-07T12:29:16-05:00
+2121,101682,Hamilton Bloom,"Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)",v6_added_top300_default_R,R,R,81559,1000,0.988,82559,61000,2026-12-07T12:29:16-05:00
+2122,93936,Hunter Morgen,Ballard Partners,v6_added_top300_default_R,R,R,12250,0,1.0,4500,11250,2026-12-07T12:29:16-05:00
+2123,69556,Jessica Tocco,"A10 Associates, LLC",v6_added_top300_default_R,R,R,502738,98326,0.836,573814,255895,2026-12-07T12:29:16-05:00
+2124,46897,Bryan Cunningham,"Polaris Government Relations, LLC",v6_added_top300_default_R,R,R,354799,9550,0.974,364349,0,2026-12-07T12:29:16-05:00
+2125,69623,Ashley Gunn,"Miller Strategies, LLC",v6_added_top300_default_R,R,R,153350,0,1.0,153350,82195,2026-12-07T12:29:16-05:00
+2126,17397,Bill Viney,Bgr Government Affairs,v6_added_top300_default_R,R,R,341033,15650,0.956,356683,63816,2026-12-07T12:29:16-05:00
+2127,39053,Geoff Verhoff,Akin Gump Strauss Hauer & Feld,v6_added_top300_default_R,R,R,180825,0,1.0,180825,2250,2026-12-07T12:29:16-05:00
+2128,57457,Ryan Thompson,Akin Gump Strauss Hauer & Feld,v6_added_top300_default_R,R,R,42588,0,1.0,42588,1250,2026-12-07T12:29:16-05:00
+2129,41501,Jeff Mcmillen,Akin Gump Strauss Hauer & Feld,v6_added_top300_default_R,R,R,226015,0,1.0,226015,30125,2026-12-07T12:29:16-05:00
+2130,69884,George Caram,"Miller Strategies, LLC",v6_added_top300_default_R,R,R,73700,0,1.0,72700,41100,2026-12-07T12:29:16-05:00
+2131,46545,Daniel Gans,"Polaris Government Relations, LLC",v6_added_top300_default_R,R,R,297837,24500,0.924,319337,10668,2026-12-07T12:29:16-05:00
+2132,70490,Jonathan Slemrod,"Harbinger Strategies, LLC",v6_added_top300_default_R,R,R,164750,0,1.0,164750,104150,2026-12-07T12:29:16-05:00
+2133,73575,Alexander Angelson,Michael Best Strategies LLC,v6_added_top300_default_R,R,R,21800,0,1.0,20300,18800,2026-12-07T12:29:16-05:00
+2134,23860,Robert Wood,Bgr Government Affairs,v6_added_top300_default_R,R,R,680034,5000,0.993,685034,80000,2026-12-07T12:29:16-05:00
+2135,141772,Stephen Ruppel,"Miller Strategies, LLC",v6_added_top300_default_R,R,R,37850,0,1.0,37850,20500,2026-12-07T12:29:16-05:00
+2136,69617,Zachary Price,The Washington Tax & Public Policy Group,v6_added_top300_default_R,R,R,5850,0,1.0,5850,0,2026-12-07T12:29:16-05:00
+2137,9573,John Mcmanus,The Mcmanus Group,v6_added_top300_default_R,R,R,710350,6250,0.991,701800,535425,2026-12-07T12:29:16-05:00
+2138,67698,Adam Nordstrom,Viking Navigation LLC,v6_added_top300_default_R,R,R,87483,15103,0.853,98083,62886,2026-12-07T12:29:16-05:00
+2139,38177,Gregory Nickerson,The Washington Tax & Public Policy Group,v6_added_top300_default_R,R,R,230200,2650,0.989,232850,16000,2026-12-07T12:29:16-05:00
+2140,14682,Susan Hirschmann,"Williams And Jensen, PLLC",v6_added_top300_default_R,R,R,979919,6535,0.993,978479,549158,2026-12-07T12:29:16-05:00
+2141,79182,Benjamin Howard,The Duberstein Group Inc.,v6_added_top300_default_R,R,R,142291,0,1.0,142291,50311,2026-12-07T12:29:16-05:00
+2142,142223,Steven Pfrang,Bgr Government Affairs,v6_added_top300_default_R,R,R,97099,0,1.0,97099,0,2026-12-07T12:29:16-05:00
+2143,66796,Anthony Lazarski,"Cornerstone Government Affairs, Inc.",v6_added_top300_default_R,R,R,319183,2500,0.992,321683,246983,2026-12-07T12:29:16-05:00
+2144,148686,James Grimm,"Miller Strategies, LLC",v6_added_top300_default_R,R,R,40500,0,1.0,40500,15500,2026-12-07T12:29:16-05:00
+2145,63116,Carl Kime,"Innovative Federal Strategies, LLC",v6_added_top300_default_R,R,R,444700,104750,0.809,548450,396450,2026-12-07T12:29:16-05:00
+2146,26124,Jennifer Young,"Tarplin, Downs & Young, LLC",v6_added_top300_default_R,R,R,410342,0,1.0,407947,232000,2026-12-07T12:29:16-05:00
+2147,12806,Letitia White,"Innovative Federal Strategies, LLC",v6_added_top300_default_R,R,R,681704,186952,0.785,867655,580492,2026-12-07T12:29:16-05:00
+2148,70067,Monica Popp,"Marshall & Popp, LLC",v6_added_top300_default_R,R,R,390489,0,1.0,385839,152672,2026-12-07T12:29:16-05:00
+2149,148270,Alejandro Garcia,"Continental Strategy, LLC",v6_added_top300_default_R,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2150,2874,Randall Russell,"The Russell Group, Inc.",v6_added_top300_default_R,R,R,431150,96100,0.818,524650,267500,2026-12-07T12:29:16-05:00
+2151,62601,Robert Hobart,"Venture Government Strategies, LLC (fka Hobart Hallaway & Quayle Ventures, Llc)",v6_added_top300_default_R,R,R,237427,0,1.0,237427,64317,2026-12-07T12:29:16-05:00
+2152,47525,Husein Cumber,"H.a. Cumber & Company, Inc.",v6_added_top300_default_R,R,R,70474,0,1.0,70474,6413,2026-12-07T12:29:16-05:00
+2153,54245,John Scofield,S-3 Group,v6_added_top300_default_R,R,R,850997,39550,0.956,833847,660400,2026-12-07T12:29:16-05:00
+2154,59537,David Schiappa,The Duberstein Group Inc.,v6_added_top300_default_R,R,R,388320,0,1.0,386070,268100,2026-12-07T12:29:16-05:00
+2155,56588,Justin Daly,Daly Consulting Group,v6_added_top300_default_R,R,R,309120,0,1.0,296520,223700,2026-12-07T12:29:16-05:00
+2156,67634,Justin Sayfie,Ballard Partners,v6_added_top300_default_R,R,R,53900,4000,0.931,50400,45100,2026-12-07T12:29:16-05:00
+2157,72632,Robert Chamberlin,"Elevate Government Affairs, LLC",v6_added_top300_default_R,R,R,222601,0,1.0,222601,16250,2026-12-07T12:29:16-05:00
+2158,139541,Joseph Fawkner,Akin Gump Strauss Hauer & Feld,v6_added_top300_default_R,R,R,8500,0,1.0,8500,1000,2026-12-07T12:29:16-05:00
+2159,62564,Daniel Todd,Todd Strategy Group,v6_added_top300_default_R,R,R,443500,0,1.0,377425,410200,2026-12-07T12:29:16-05:00
+2160,61584,Aaron Cutler,Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp),v6_added_top300_default_R,R,R,10500,1000,0.913,11500,0,2026-12-07T12:29:16-05:00
+2161,61872,David Schnittger,Squire Patton Boggs,v6_added_top300_default_R,R,R,13650,0,1.0,13000,2150,2026-12-07T12:29:16-05:00
+2162,72234,Chris Brown,"Mindset Advocacy, LLC",v6_added_top300_default_R,R,R,196906,2500,0.987,199406,0,2026-12-07T12:29:16-05:00
+2163,47053,Michael Brody,Brody Group L.l.c. Public Affairs,v6_added_top300_default_R,R,M,94830,51130,0.65,145960,0,2026-12-07T12:29:16-05:00
+2164,64736,Jon Gans,"Polaris Government Relations, LLC",v6_added_top300_default_R,R,R,200950,1000,0.995,201950,500,2026-12-07T12:29:16-05:00
+2165,152938,Muhammad Rahim,Checkmate Government Relations,v6_added_top300_default_R,R,U,650,0,1.0,650,0,2026-12-07T12:29:16-05:00
+2166,115643,Charlie Schreiber,"Mindset Advocacy, LLC",v6_added_top300_default_R,R,R,21250,0,1.0,21250,0,2026-12-07T12:29:16-05:00
+2167,65427,Robb Walton,Bgr Government Affairs,v6_added_top300_default_R,R,R,88975,0,1.0,88975,500,2026-12-07T12:29:16-05:00
+2168,145343,Alexander Vogel,The Vogel Group,v6_added_top300_default_R,R,R,132501,0,1.0,73800,121199,2026-12-07T12:29:16-05:00
+2169,65356,Michael Higdon,A1.9 Strategies LLC,v6_added_top300_default_R,R,R,200100,0,1.0,196350,165000,2026-12-07T12:29:16-05:00
+2170,143666,Lawrence Spivey,"Alpine Group Partners, Llc.",v6_added_top300_default_R,R,R,196325,9800,0.952,204625,162725,2026-12-07T12:29:16-05:00
+2171,53436,Manus Cooney,Acg Advocacy,v6_added_top300_default_R,R,R,455330,33000,0.932,480576,157265,2026-12-07T12:29:16-05:00
+2172,67003,Mike Ahern,Sternhell Group,v6_added_top300_default_R,R,R,83950,0,1.0,69700,64475,2026-12-07T12:29:16-05:00
+2173,141889,Stacy Mcbride,Hb Strategies,v6_added_top300_default_R,R,R,74600,1000,0.987,75600,12000,2026-12-07T12:29:16-05:00
+2174,38069,James Richards,"Cornerstone Government Affairs, Inc.",v6_added_top300_default_R,R,R,1017044,3650,0.996,1020694,271290,2026-12-07T12:29:16-05:00
+2175,65759,Pete Landrum,Bgr Government Affairs,v6_added_top300_default_R,R,R,120200,4500,0.964,124700,0,2026-12-07T12:29:16-05:00
+2176,139665,Dan Greenwood,Bgr Government Affairs,v6_added_top300_default_R,R,R,95500,0,1.0,95500,8500,2026-12-07T12:29:16-05:00
+2177,27658,Bruce Mehlman,"Mehlman Consulting, Inc.",v6_added_top300_default_R,R,R,335275,0,1.0,335275,24410,2026-12-07T12:29:16-05:00
+2178,66844,Charles Thomas,Thorn Run Partners,v6_added_top300_default_R,R,R,55054,0,1.0,55050,27254,2026-12-07T12:29:16-05:00
+2179,4989,Allen Freemyer,Freemyer & Associates P.c.,v6_added_top300_default_R,R,R,35600,5500,0.866,40600,3750,2026-12-07T12:29:16-05:00
+2180,43332,Christopher Hatcher,"Williams And Jensen, PLLC",v6_added_top300_default_R,R,R,218250,3500,0.984,221250,123600,2026-12-07T12:29:16-05:00
+2181,53590,Susan Sweat,"Cornerstone Government Affairs, Inc.",v6_added_top300_default_R,R,R,217850,0,1.0,216758,95955,2026-12-07T12:29:16-05:00
+2182,67291,Cornell Teague,"Alpine Group Partners, Llc.",v6_added_top300_default_R,R,R,102225,6500,0.94,107725,50100,2026-12-07T12:29:16-05:00
+2183,69256,Justin Rzepka,Bgr Government Affairs,v6_added_top300_default_R,R,R,174950,2500,0.986,177450,61500,2026-12-07T12:29:16-05:00
+2184,27720,Justin Lilley,Telemedia Policy Corp.,v6_added_top300_default_R,R,R,57363,3000,0.95,43063,37300,2026-12-07T12:29:16-05:00
+2185,50817,William Lamond,Thorn Run Partners,v6_added_top300_default_R,R,R,183000,0,1.0,167750,121000,2026-12-07T12:29:16-05:00
+2186,59995,Martin Delgado,S-3 Group,v6_added_top300_default_R,R,R,219057,1500,0.993,220307,64839,2026-12-07T12:29:16-05:00
+2187,50936,Hunter Moorhead,"Crossroads Strategies, LLC",v6_added_top300_default_R,R,R,165725,1000,0.994,163725,137000,2026-12-07T12:29:16-05:00
+2188,86268,Evan Knisely,"Tides Group, LLC",v6_added_top300_default_R,R,R,66450,30700,0.684,97150,51350,2026-12-07T12:29:16-05:00
+2189,68761,David Vitter,"Mercury Public Affairs, LLC",v6_added_top300_default_R,R,R,13400,0,1.0,13400,4400,2026-12-07T12:29:16-05:00
+2190,72304,Nicolas Muzin,Stonington Global,v6_added_top300_default_R,R,R,19300,0,1.0,17800,16000,2026-12-07T12:29:16-05:00
+2191,5843,Tyson Redpath,"The Russell Group, Inc.",v6_added_top300_default_R,R,R,123721,15500,0.889,136721,104520,2026-12-07T12:29:16-05:00
+2192,7749,Raissa Downs,"Tarplin, Downs & Young, LLC",v6_added_top300_default_R,R,R,761671,0,1.0,746750,452721,2026-12-07T12:29:16-05:00
+2193,69605,Alexandra Campau,Cozen O'connor Public Strategies,v6_added_top300_default_R,R,U,1000,0,1.0,1000,0,2026-12-07T12:29:16-05:00
+2194,19552,David Carmen,Carmen Group Incorporated,v6_added_top300_default_R,R,R,183350,22800,0.889,135400,161050,2026-12-07T12:29:16-05:00
+2195,71355,Warren Payne,Mayer Brown LLP,v6_added_top300_default_R,R,R,326635,0,1.0,295900,288335,2026-12-07T12:29:16-05:00
+2196,67250,Whitaker Askew,"Avoq, LLC",v6_added_top300_default_R,R,R,379300,0,1.0,379300,0,2026-12-07T12:29:16-05:00
+2197,53314,William Mueller,"Mindset Advocacy, LLC",v6_added_top300_default_R,R,R,57400,0,1.0,57400,1000,2026-12-07T12:29:16-05:00
+2198,145382,Megan Marshall,Red+blue Strategies,v6_added_top300_default_R,R,R,200425,0,1.0,200425,37000,2026-12-07T12:29:16-05:00
+2199,67545,John Stone,Bgr Government Affairs,v6_added_top300_default_R,R,R,106575,0,1.0,106575,15000,2026-12-07T12:29:16-05:00
+2200,3241,Tj Petrizzo,"The Petrizzo Group, Inc.",v6_added_top300_default_R,R,R,868000,40800,0.955,908800,28325,2026-12-07T12:29:16-05:00
+2201,56479,Brent Brooks,"Adams And Reese, LLP",v6_added_top300_default_R,R,R,67350,28700,0.701,96050,0,2026-12-07T12:29:16-05:00
+2202,80339,Christian Lee,"Cornerstone Government Affairs, Inc.",v6_added_top300_default_R,R,R,21755,0,1.0,19750,20255,2026-12-07T12:29:16-05:00
+2203,62605,William Blalock,Fierce Government Relations,v6_added_top300_default_R,R,R,565300,0,1.0,558350,493050,2026-12-07T12:29:16-05:00
+2204,62662,Michael Chappell,Fierce Government Relations,v6_added_top300_default_R,R,R,536050,0,1.0,536050,312750,2026-12-07T12:29:16-05:00
+2205,143712,Jeffrey Markey,"Elevate Government Affairs, LLC",v6_added_top300_default_R,R,R,39400,10400,0.791,49800,9700,2026-12-07T12:29:16-05:00
+2206,139496,Martin Reiser,S-3 Group,v6_added_top300_default_R,R,R,117500,500,0.996,118000,33000,2026-12-07T12:29:16-05:00
+2207,142860,Katherine Cotton,Todd Strategy Group,v6_added_top300_default_R,R,R,5400,0,1.0,4500,4900,2026-12-07T12:29:16-05:00
+2208,65965,Greta Joynes,"Brownstein Hyatt Farber Schreck, LLP",v6_added_top300_default_R,R,R,79800,0,1.0,79800,5250,2026-12-07T12:29:16-05:00
+2209,109746,Nicholas Uehlecke,Todd Strategy Group,v6_added_top300_default_R,R,R,236248,0,1.0,236248,168550,2026-12-07T12:29:16-05:00
+2210,141688,Jeff Miller,Ballard Partners,v6_added_top300_default_R,R,R,13000,0,1.0,0,13000,2026-12-07T12:29:16-05:00
+2211,21465,Thomas Shipman,"Cornerstone Government Affairs, Inc.",v6_added_top300_default_R,R,R,222463,16750,0.93,239213,130638,2026-12-07T12:29:16-05:00
+2212,26545,Loren Monroe,Bgr Government Affairs,v6_added_top300_default_R,R,R,430674,5500,0.987,436174,120325,2026-12-07T12:29:16-05:00
+2213,149197,Lucas Wallwork,"Miller Strategies, LLC",v6_added_top300_default_R,R,R,35250,0,1.0,35250,0,2026-12-07T12:29:16-05:00
+2214,37627,Andrew Harker,"The Russell Group, Inc.",v6_added_top300_default_R,R,R,85800,2000,0.977,85800,86800,2026-12-07T12:29:16-05:00
+2215,63519,Jacob Triolo,"Capitol Tax Partners, LLP",v6_added_top300_default_R,R,R,269706,0,1.0,267181,221988,2026-12-07T12:29:16-05:00
+2216,139662,Jared Sawyer,Rich Feuer Anderson,v6_added_top300_default_R,R,R,119089,0,1.0,119089,54373,2026-12-07T12:29:16-05:00
+2217,43975,Daniel Murphy,Bgr Government Affairs,v6_added_top300_default_R,R,R,363383,2900,0.992,365783,159166,2026-12-07T12:29:16-05:00
+2218,65518,William Smith,"Cornerstone Government Affairs, Inc.",v6_added_top300_default_R,R,R,205502,2000,0.99,207502,0,2026-12-07T12:29:16-05:00
+2219,61179,Sage Eastman,"Mehlman Consulting, Inc.",v6_added_top300_default_R,R,R,336115,0,1.0,336115,82850,2026-12-07T12:29:16-05:00
+2220,56478,Christopher Goode,The Roosevelt Group,v6_added_top300_default_R,R,R,167350,75750,0.688,230200,216301,2026-12-07T12:29:16-05:00
+2221,138385,David Urban,Bgr Government Affairs,v6_added_top300_default_R,R,R,135071,7900,0.945,142971,0,2026-12-07T12:29:16-05:00
+2222,46815,Geoffrey Gray,Geoffrey P. Gray,v6_added_top300_default_R,R,R,56450,0,1.0,56450,0,2026-12-07T12:29:16-05:00
+2223,73874,John Dearborn,"Cassidy & Associates, Inc.",v6_added_top300_default_R,R,R,9000,500,0.947,9500,3500,2026-12-07T12:29:16-05:00
+2224,148875,Jason Thielman,"S2r, LLC",v6_added_top300_default_R,R,R,9000,0,1.0,9000,0,2026-12-07T12:29:16-05:00
+2225,66447,Thomas Keller,Keller Partners & Company,v6_added_top300_default_R,R,R,21855,1500,0.936,18005,11205,2026-12-07T12:29:16-05:00
+2226,54718,Barry Rhoads,"Cassidy & Associates, Inc.",v6_added_top300_default_R,R,R,386470,88313,0.814,463980,261275,2026-12-07T12:29:16-05:00
+2227,148281,Patrick Kilcur,Ballard Partners,v6_added_top300_default_R,R,R,2500,0,1.0,2500,1500,2026-12-07T12:29:16-05:00
+2228,27908,R Johnsen,"Jones Walker, LLP",v6_added_top300_default_R,R,R,76500,22650,0.772,94150,47100,2026-12-07T12:29:16-05:00
+2229,147448,Brent Merchant,"Merchant Mcintyre & Associates, LLC",v6_added_top300_default_R,R,R,15291,3250,0.825,17541,8020,2026-12-07T12:29:16-05:00
+2230,137777,Leah Dempsey,"Brownstein Hyatt Farber Schreck, LLP",v6_added_top300_default_R,R,R,24850,250,0.99,23850,5250,2026-12-07T12:29:16-05:00
+2231,38873,Thomas Stapleton,"Stapleton & Associates, LLC",v6_added_top300_default_R,R,R,238550,34300,0.874,268850,110750,2026-12-07T12:29:16-05:00
+2232,67852,Josh Holly,Holly Strategies Incorporated,v6_added_top300_default_R,R,R,390594,15250,0.962,403094,270928,2026-12-07T12:29:16-05:00
+2233,79730,Peter Freeman,Fs Vector LLC,v6_added_top300_default_R,R,R,54500,1000,0.982,23250,55500,2026-12-07T12:29:16-05:00
+2234,54495,Andrew Forbes,"Cassidy & Associates, Inc.",v6_added_top300_default_R,R,R,54975,1000,0.982,55225,21500,2026-12-07T12:29:16-05:00
+2235,56477,Steven Irizarry,"Roberti Global (f/k/a Roberti White, Llc)",v6_added_top300_default_R,R,R,342700,1000,0.997,341950,199700,2026-12-07T12:29:16-05:00
+2236,72029,Greg Lankler,Thorn Run Partners,v6_added_top300_default_R,R,M,49750,25550,0.661,74500,54850,2026-12-07T12:29:16-05:00
+2237,144898,Eric Bergren,Todd Strategy Group,v6_added_top300_default_R,R,R,26000,0,1.0,22500,26000,2026-12-07T12:29:16-05:00
+2238,68649,Ryan Bernstein,Mcguirewoods Consulting (a Subsidiary Of Mcguirewoods Llp),v6_added_top300_default_R,R,R,10202,0,1.0,9500,5202,2026-12-07T12:29:16-05:00
+2239,70096,Carolyn Coda,Invariant LLC,v6_added_top300_default_R,R,R,170700,0,1.0,170700,129600,2026-12-07T12:29:16-05:00
+2240,65208,Lester Munson,Bgr Government Affairs,v6_added_top300_default_R,R,R,117750,4750,0.961,122500,12000,2026-12-07T12:29:16-05:00
+2241,68539,David Stewart,Squire Patton Boggs,v6_added_top300_default_R,R,R,10875,1000,0.916,11375,1500,2026-12-07T12:29:16-05:00
+2242,48786,David Wilkins,Nelson Mullins Riley & Scarborough,v6_added_top300_default_R,R,R,156850,3000,0.981,158250,88220,2026-12-07T12:29:16-05:00
+2243,139590,Geoffrey Burr,"Brownstein Hyatt Farber Schreck, LLP",v6_added_top300_default_R,R,R,32000,0,1.0,29000,22750,2026-12-07T12:29:16-05:00
+2244,57921,Wesley Welch,Forbes-tate,v6_added_top300_default_R,R,R,112600,0,1.0,112600,4000,2026-12-07T12:29:16-05:00
+2245,69242,David Lesstrang,Squire Patton Boggs,v6_added_top300_default_R,R,R,6750,0,1.0,6750,5750,2026-12-07T12:29:16-05:00
+2246,148854,Martin Obst,"Mo Strategies, Inc.",v6_added_top300_default_R,R,R,397921,0,1.0,221204,366750,2026-12-07T12:29:16-05:00
+2247,148520,Frederick Vaughan,Checkmate Government Relations,v6_added_top300_default_R,R,R,6800,0,1.0,3549,6800,2026-12-07T12:29:16-05:00
+2248,139042,Chris Fish,Thorn Run Partners,v6_added_top300_default_R,R,R,19366,4000,0.829,16000,21366,2026-12-07T12:29:16-05:00
+2249,68586,Stephen Replogle,Capitol Consulting Group LLC (dc),v6_added_top300_default_R,R,R,119475,1000,0.992,85750,93575,2026-12-07T12:29:16-05:00
+2250,56105,Christopher Hodgson,"Cornerstone Government Affairs, Inc.",v6_added_top300_default_R,R,R,108650,0,1.0,108650,48050,2026-12-07T12:29:16-05:00
+2251,68758,Oswaldo Palomo,Chartwell Strategy Group LLC,v6_added_top300_default_R,R,R,822764,21900,0.974,799733,666890,2026-12-07T12:29:16-05:00
+2252,22078,Robert Talley,Mr. Robert Talley,v6_added_top300_default_R,R,R,37950,1750,0.956,39700,0,2026-12-07T12:29:16-05:00
+2253,66010,Andrew King,"Neale Creek, LLC",v6_added_top300_default_R,R,R,299750,8000,0.974,300250,217449,2026-12-07T12:29:16-05:00
+2254,102877,James Paluskiewicz,Alston & Bird LLP,v6_added_top300_default_R,R,R,38000,0,1.0,38000,3000,2026-12-07T12:29:16-05:00
+2255,57882,Donald Kent,"The Nickles Group, LLC",v6_added_top300_default_R,R,R,80220,0,1.0,61550,73220,2026-12-07T12:29:16-05:00
+2256,62229,Robert Lehman,Wilmer Cutler Pickering Hale And Dorr LLP,v6_added_top300_default_R,R,R,274415,0,1.0,274415,1000,2026-12-07T12:29:16-05:00
+2257,65205,Wally Burnett,"Crossroads Strategies, LLC",v6_added_top300_default_R,R,R,141900,250,0.998,142150,0,2026-12-07T12:29:16-05:00
+2258,62729,Brent Del Monte,Bgr Government Affairs,v6_added_top300_default_R,R,R,273650,1000,0.996,274650,14000,2026-12-07T12:29:16-05:00
+2259,48784,Matthew Hoekstra,"Williams And Jensen, PLLC",v6_added_top300_default_R,R,R,57527,0,1.0,48078,53077,2026-12-07T12:29:16-05:00
+2260,96147,Adam Buckalew,Alb Solutions,v6_added_top300_default_R,R,R,172500,0,1.0,155500,121025,2026-12-07T12:29:16-05:00
+2261,46175,Pete Kirkham,"Red Maple Consulting, LLC",v6_added_top300_default_R,R,R,122600,1000,0.992,122600,8000,2026-12-07T12:29:16-05:00
+2262,51079,Jeff Choudhry,"The Nickles Group, LLC",v6_added_top300_default_R,R,R,106146,0,1.0,105382,68852,2026-12-07T12:29:16-05:00
+2263,145578,Ja'ron Smith,"Cgcn Group, LLC",v6_added_top300_default_R,R,R,18054,0,1.0,18054,520,2026-12-07T12:29:16-05:00
+2264,58563,Todd Weiss,"Crossroads Strategies, LLC",v6_added_top300_default_R,R,R,42520,1000,0.977,38320,33920,2026-12-07T12:29:16-05:00
+2265,36434,Jordan Bernstein,"Cassidy & Associates, Inc.",v6_added_top300_default_R,R,R,228350,8750,0.963,228050,154750,2026-12-07T12:29:16-05:00
+2266,140065,Paul Sass,"Cassidy & Associates, Inc.",v6_added_top300_default_R,R,R,71150,1500,0.979,72150,54350,2026-12-07T12:29:16-05:00
+2267,12432,David Bockorny,"Bockorny Group, Inc.",v6_added_top300_default_R,R,R,681549,0,1.0,681549,403150,2026-12-07T12:29:16-05:00
+2268,143778,William Davis,"Capitol Tax Partners, LLP",v6_added_top300_default_R,R,R,61084,0,1.0,59134,48752,2026-12-07T12:29:16-05:00
+2269,53996,Omar Franco,"Becker & Poliakoff, P.a.",v6_added_top300_default_R,R,R,44150,7287,0.858,47250,21687,2026-12-07T12:29:16-05:00
+2270,46386,Jennifer Lukawski,Bgr Government Affairs,v6_added_top300_default_R,R,R,207933,1000,0.995,208933,19750,2026-12-07T12:29:16-05:00
+2271,62941,Michael Friedberg,Holland & Knight LLP,v6_added_top300_default_R,R,R,4000,500,0.889,2500,3000,2026-12-07T12:29:16-05:00
+2272,146689,David Planning,"Cornerstone Government Affairs, Inc.",v6_added_top300_default_R,R,R,29900,0,1.0,29900,19000,2026-12-07T12:29:16-05:00
+2273,62356,Matthew Mcginley,"Advanced Policy Consulting, LLC",v6_added_top300_default_R,R,R,293500,0,1.0,291000,152000,2026-12-07T12:29:16-05:00
+2274,81802,Bryce Harlow,"Avoq, LLC",v6_added_top300_default_R,R,R,56500,0,1.0,56500,0,2026-12-07T12:29:16-05:00
+2275,67682,Dimitrios Karakitsos,Holland & Knight LLP,v6_added_top300_default_R,R,R,41410,0,1.0,40160,32000,2026-12-07T12:29:16-05:00
+2276,38035,Daryl Owen,Owen Evans Ingols,v6_added_top300_default_R,R,R,66275,24050,0.734,90325,1000,2026-12-07T12:29:16-05:00
+2277,64951,Britton Clarke,"Bc Consulting, LLC",v6_added_top300_default_R,R,R,2000,0,1.0,2000,0,2026-12-07T12:29:16-05:00
+2278,124311,Christopher Corley,"Corley Consulting, LLC",v6_added_top300_default_R,R,R,231891,14500,0.941,246391,11500,2026-12-07T12:29:16-05:00
+2279,7527,Walker Roberts,Bgr Government Affairs,v6_added_top300_default_R,R,R,84308,9500,0.899,93808,1000,2026-12-07T12:29:16-05:00
+2280,142222,Patrick Ames,Bgr Government Affairs,v6_added_top300_default_R,R,R,101501,0,1.0,101501,0,2026-12-07T12:29:16-05:00
+2281,66830,Charles Sydnor,"Cassidy & Associates, Inc.",v6_added_top300_default_R,R,R,71000,1500,0.979,71750,21250,2026-12-07T12:29:16-05:00
+2282,149198,Caitlin Koury,Checkmate Government Relations,v6_added_top300_default_R,R,U,1500,0,1.0,1500,0,2026-12-07T12:29:16-05:00
+2283,46225,Michael Bell,Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp),v6_added_top300_default_R,R,U,750,0,1.0,750,0,2026-12-07T12:29:16-05:00
+2284,65466,Charles Brittingham,"Cassidy & Associates, Inc.",v6_added_top300_default_R,R,R,58750,4500,0.929,63250,26600,2026-12-07T12:29:16-05:00
+2285,101897,Stephen Cote,"Mehlman Consulting, Inc.",v6_added_top300_default_R,R,R,58750,0,1.0,58250,6250,2026-12-07T12:29:16-05:00
+2286,143320,Katie Schoettler,Foley & Lardner LLP,v6_added_top300_default_R,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2287,55171,Mitch Butler,Natural Resource Results LLC,v6_added_top300_default_R,R,R,35255,8150,0.812,23598,34845,2026-12-07T12:29:16-05:00
+2288,43712,Shawn Smeallie,Acg Advocacy,v6_added_top300_default_R,R,R,314283,54255,0.853,368538,29755,2026-12-07T12:29:16-05:00
+2289,71398,Susan Zook,"Mason Street Consulting, LLC",v6_added_top300_default_R,R,R,98974,500,0.995,96307,57669,2026-12-07T12:29:16-05:00
+2290,149096,Scott Wagner,Ballard Partners,v6_added_top300_default_R,R,U,1000,0,1.0,1000,0,2026-12-07T12:29:16-05:00
+2291,150135,John Barsa,"Continental Strategy, LLC",v6_added_top300_default_R,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2292,137746,Greg Walden,Alpine Advisors,v6_added_top300_default_R,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2293,62667,Thomas Hawks,Monument Advocacy,v6_added_top300_default_R,R,R,192250,0,1.0,192250,51600,2026-12-07T12:29:16-05:00
+2294,152173,Micah Ketchel,Ballard Partners,v6_added_top300_default_R,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2295,60077,Harry Glenn,Van Scoyoc Associates,v6_added_top300_default_R,R,R,442700,135150,0.766,576350,414400,2026-12-07T12:29:16-05:00
+2296,20062,Rachel Jones Hensler,"The Nickles Group, LLC",v6_added_top300_default_R,R,R,135200,0,1.0,129700,101990,2026-12-07T12:29:16-05:00
+2297,71540,Christopher Minakowski,J.a. Green And Company,v6_added_top300_default_R,R,R,10750,4900,0.687,15650,3500,2026-12-07T12:29:16-05:00
+2298,62548,William Piper,Fierce Government Relations,v6_added_top300_default_R,R,R,243900,0,1.0,240100,217000,2026-12-07T12:29:16-05:00
+2299,67762,Andrew Palmer,Rich Feuer Anderson,v6_added_top300_default_R,R,R,43750,0,1.0,42500,34810,2026-12-07T12:29:16-05:00
+2300,42972,Christopher Javens,"Capitol Tax Partners, LLP",v6_added_top300_default_R,R,R,197228,0,1.0,195728,134303,2026-12-07T12:29:16-05:00
+2301,139131,Martha Roby,Bradley Arant Boult Cummings LLP,v6_added_top300_default_R,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2302,11329,Elise Finley Pickering,"Mehlman Consulting, Inc.",v6_added_top300_default_R,R,R,263766,1250,0.995,263866,86605,2026-12-07T12:29:16-05:00
+2303,147952,Preston Hill,Michael Best Strategies LLC,v6_added_top300_default_R,R,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2304,59827,David Stewart,Bradley Arant Boult Cummings LLP,v6_added_top300_default_R,R,R,2800,0,1.0,1800,1300,2026-12-07T12:29:16-05:00
+2305,142961,Patrick Large,American Defense International,v6_added_top300_default_R,R,U,1000,0,1.0,1000,1000,2026-12-07T12:29:16-05:00
+2306,31020,Louie Perry,"Cornerstone Government Affairs, Inc.",v6_added_top300_default_R,R,M,49350,41300,0.544,90150,34800,2026-12-07T12:29:16-05:00
+2307,141074,Alison Graab,"Alpine Group Partners, Llc.",v6_added_top300_default_R,R,R,26800,0,1.0,26800,20800,2026-12-07T12:29:16-05:00
+2308,62643,Harriet Melvin,Thorn Run Partners,v6_added_top300_default_R,R,R,38100,0,1.0,34100,32100,2026-12-07T12:29:16-05:00
+2309,141863,Joseph Corrigan,Corrigan & Ussery LLC,v6_added_top300_default_R,R,R,44300,15500,0.741,54800,28050,2026-12-07T12:29:16-05:00
+2310,144619,Matthew Mowers,Valcour LLC,v6_added_top300_default_R,R,R,39241,0,1.0,24791,38991,2026-12-07T12:29:16-05:00
+2311,71413,Bruce Evans,Owen Evans Ingols,v6_added_top300_default_R,R,R,22250,0,1.0,21750,15500,2026-12-07T12:29:16-05:00
+2312,63716,John Kingston,Squire Patton Boggs,v6_added_top300_default_R,R,R,53152,500,0.991,37686,35500,2026-12-07T12:29:16-05:00
+2313,67723,Michael Haywood,"Alpine Group Partners, Llc.",v6_added_top300_default_R,R,R,2750,0,1.0,2750,2000,2026-12-07T12:29:16-05:00
+2314,3503,Haley Barbour,Bgr Government Affairs,v6_added_top300_default_R,R,R,642417,0,1.0,640417,100900,2026-12-07T12:29:16-05:00
+2315,64122,Chris Jones,Baker & Hostetler LLP,v6_added_top300_default_R,R,R,16400,0,1.0,16400,0,2026-12-07T12:29:16-05:00
+2316,59550,Eugene Moran,Capitol Integration,v6_added_top300_default_R,R,R,62050,14100,0.815,74850,10800,2026-12-07T12:29:16-05:00
+2317,45241,Paul Doerrer,The Doerrer Group LLC,v6_added_top300_default_R,R,R,83000,1000,0.988,83500,62250,2026-12-07T12:29:16-05:00
+2318,55359,Catherine Finley,Thorn Run Partners,v6_added_top300_default_R,R,R,117550,20600,0.851,136850,101850,2026-12-07T12:29:16-05:00
+2319,70425,Emily Felder,"Brownstein Hyatt Farber Schreck, LLP",v6_added_top300_default_R,R,R,27500,0,1.0,27500,3250,2026-12-07T12:29:16-05:00
+2320,68386,Steven Kupka,King & Spalding LLP,v6_added_top300_default_R,R,R,22422,0,1.0,16422,13000,2026-12-07T12:29:16-05:00
+2321,72808,Ryan Costello,Ryan Costello Strategies,v6_added_top300_default_R,R,R,79000,0,1.0,79000,0,2026-12-07T12:29:16-05:00
+2322,100796,Eric Snelgrove,Revere Federal Strategies,v6_added_top300_default_R,R,R,18600,4500,0.805,22100,20600,2026-12-07T12:29:16-05:00
+2323,57598,Conrad Lass,Ogr,v6_added_top300_default_R,R,R,393100,0,1.0,393100,0,2026-12-07T12:29:16-05:00
+2324,150036,Paul Calkins,"Continental Strategy, LLC",v6_added_top300_default_R,R,R,4250,0,1.0,4250,4246,2026-12-07T12:29:16-05:00
+2325,143869,Lucas Holland,"The Nickles Group, LLC",v6_added_top300_default_R,R,R,80900,0,1.0,80900,60950,2026-12-07T12:29:16-05:00
+2326,103387,Brett Baker,"The Nickles Group, LLC",v6_added_top300_default_R,R,R,86150,0,1.0,86150,69000,2026-12-07T12:29:16-05:00
+2327,48877,Adam Ingols,Owen Evans Ingols,v6_added_top300_default_R,R,R,17250,1500,0.92,18750,4000,2026-12-07T12:29:16-05:00
+2328,143814,Casey Higgins,Akin Gump Strauss Hauer & Feld,v6_added_top300_default_R,R,R,115550,0,1.0,110550,21450,2026-12-07T12:29:16-05:00
+2329,148927,Alberto Martinez,"Continental Strategy, LLC",v6_added_top300_default_R,R,R,11500,0,1.0,5000,10500,2026-12-07T12:29:16-05:00
+2330,56748,Alex Delpizzo,Thorn Run Partners,v6_added_top300_default_R,R,R,112956,22899,0.831,120805,113444,2026-12-07T12:29:16-05:00
+2331,41105,Drew Cantor,Tiber Creek Group,v6_added_top300_default_R,R,R,202400,1750,0.991,204150,43200,2026-12-07T12:29:16-05:00
+2332,146909,Jennifer Forrest,"Alpine Group Partners, Llc.",v6_added_top300_default_R,R,R,8000,500,0.941,8500,0,2026-12-07T12:29:16-05:00
+2333,90630,Alexis Oberg,Atlas Crossing LLC,v6_added_top300_default_R,R,R,7750,0,1.0,7500,7750,2026-12-07T12:29:16-05:00
+2334,116014,Christopher Eddowes,Atlas Crossing LLC,v6_added_top300_default_R,R,U,500,0,1.0,500,500,2026-12-07T12:29:16-05:00
+2335,68626,Brendan Kretzschmar,C2 Strategies,v6_added_top300_default_R,R,R,40450,14850,0.731,55050,18250,2026-12-07T12:29:16-05:00
+2336,100486,Ana Cruz,Ballard Partners,v6_added_other_default_U,U,D,0,18550,0.0,12560,16450,2026-12-07T12:29:16-05:00
+2337,102415,Stephanie Zauder,Ballard Partners,v6_added_other_default_U,U,D,0,3525,0.0,2525,1000,2026-12-07T12:29:16-05:00
+2338,107293,Gerald John O'hanlon,Ballard Partners,v6_added_other_default_U,U,D,0,13750,0.0,13750,3500,2026-12-07T12:29:16-05:00
+2339,115900,Stephen Passacantilli,Ballard Partners,v6_added_other_default_U,U,U,0,650,0.0,0,650,2026-12-07T12:29:16-05:00
+2340,139200,Jordan Elsbury,Ballard Partners,v6_added_other_default_U,U,R,7300,0,1.0,7300,3300,2026-12-07T12:29:16-05:00
+2341,139491,Matthew Bryza,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2342,139492,Adam Goodman,Ballard Partners,v6_added_other_default_U,U,R,7000,0,1.0,7000,0,2026-12-07T12:29:16-05:00
+2343,141805,Joe Buscaino,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2344,144066,Leonard Curry,Ballard Partners,v6_added_other_default_U,U,R,3300,0,1.0,3300,0,2026-12-07T12:29:16-05:00
+2345,144681,Dane Eagle,Ballard Partners,v6_added_other_default_U,U,R,11400,0,1.0,4800,7616,2026-12-07T12:29:16-05:00
+2346,144956,Jenny Busby,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2347,145094,Michael Larosa,Ballard Partners,v6_added_other_default_U,U,D,0,42550,0.0,24050,33750,2026-12-07T12:29:16-05:00
+2348,147361,Stephen Klopp,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2349,148105,Adrian Lukis,Ballard Partners,v6_added_other_default_U,U,R,22605,4300,0.84,12705,18241,2026-12-07T12:29:16-05:00
+2350,148727,Jasmine Zaki,Ballard Partners,v6_added_other_default_U,U,R,3000,1000,0.75,4000,500,2026-12-07T12:29:16-05:00
+2351,148775,Mat Forrest,Ballard Partners,v6_added_other_default_U,U,R,8601,250,0.972,2041,8851,2026-12-07T12:29:16-05:00
+2352,148820,Alison Anway,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2353,149209,William Russell,Ballard Partners,v6_added_other_default_U,U,R,4021,0,1.0,521,4020,2026-12-07T12:29:16-05:00
+2354,149364,Abby Vail,Ballard Partners,v6_added_other_default_U,U,R,5341,0,1.0,1041,4300,2026-12-07T12:29:16-05:00
+2355,149526,Bridget Nocco,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2356,150097,Brad Burleson,Ballard Partners,v6_added_other_default_U,U,R,8500,0,1.0,3000,7500,2026-12-07T12:29:16-05:00
+2357,150279,Monica Rodriguez,Ballard Partners,v6_added_other_default_U,U,R,3250,1000,0.765,1000,4250,2026-12-07T12:29:16-05:00
+2358,150461,Thomas Boodry,Ballard Partners,v6_added_other_default_U,U,R,2000,0,1.0,2000,2000,2026-12-07T12:29:16-05:00
+2359,151418,Aaron Sampson,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2360,151456,Lobbyist 151456,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2361,152177,Michael Rubino,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2362,152961,Grace Newcombe Colvin,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2363,153083,Tucker Knott,Ballard Partners,v6_added_other_default_U,U,R,4750,0,1.0,4000,4750,2026-12-07T12:29:16-05:00
+2364,153908,Richard Haselwood,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2365,155100,Amaryllis Fox Kennedy,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2366,155282,Jimmy Sapp,Ballard Partners,v6_added_other_default_U,U,U,0,0,,0,0,2026-12-07T12:29:16-05:00
+2367,67706,Robert Wexler,Ballard Partners,v6_added_other_default_U,U,D,0,2250,0.0,750,1500,2026-12-07T12:29:16-05:00
+2368,69955,Pamela Bondi,Ballard Partners,v6_added_other_default_U,U,R,5100,0,1.0,4100,1000,2026-12-07T12:29:16-05:00
+2369,79403,Jan Gorrie,Ballard Partners,v6_added_other_default_U,U,R,10250,750,0.932,2500,11000,2026-12-07T12:29:16-05:00
+2370,79405,Jose Diaz,Ballard Partners,v6_added_other_default_U,U,R,7900,1500,0.84,7500,6900,2026-12-07T12:29:16-05:00
+2371,95983,Eugene O'flaherty,Ballard Partners,v6_added_other_default_U,U,D,0,9500,0.0,6500,8500,2026-12-07T12:29:16-05:00

@@ -1,0 +1,162 @@
+{
+ "method": [
+  "Lobbyists: a lobbyist's own FECA giving — LD-203 reports 2009–2026 where the lobbyist is the contributor (lines a lobbyist files for a PAC count for that PAC, not the person), plus FEC itemized individual contributions 2010–2026 whose employer is a map firm and whose name matches a lobbyist on that firm's LD-2 roster. For each year the larger of the two sources is used per party, since the same check is often on both. Recipients are classified by the party a committee files with the FEC (or its linked candidate's party); LD-203 lines use the payee and honoree names (the rule already used for the scored lobbyists). Each contribution counts up to $7,000, the map's scored-money cap. Lean: under $2,000 of partisan giving gives no lean; an R share of 67% or more is Republican, 33% or less Democrat, otherwise Mixed — the same thresholds as the originally scored lobbyists. The 224 lobbyists who had been set to Republican only because they were on the top-300 list, and 36 other added lobbyists left at Unknown, were re-derived this way; the originally scored lobbyists keep their scored lean.",
+  "Firms (Group by firm and firm nodes): every lobbyist on any of the firm's LD-2 reports 2009–2026, not just those drawn on the map; each one's own giving counts only for the years they were on the firm's reports. Added to that: the firm PAC (registrant LD-203 reports, PAC lines on lobbyists' LD-203s, and FEC committee-to-candidate gifts of committees whose FEC connected organisation or name is the firm; the largest source per party is used) and employees (FEC itemized gifts by people whose employer is the firm and who are not on its lobbying roster). The firm's R share is the average of its dollar share and its giver share (each partisan giver, including the PAC, counts once with its own R share), so neither a few large donors nor a crowd of small ones decides alone. A firm needs at least $25,000 of partisan giving from at least 5 givers; otherwise it is Unknown. 67% or more is Republican, 33% or less Democrat, anything between is Mixed.",
+  "Committees and super PACs: the party the committee files with the FEC (party committees, candidate committees, leadership PACs via their candidate) is used as is. Otherwise: committee-to-candidate contributions 2010–2026 by the candidate's party; independent expenditures 2010–2026 (Schedule E and 24/48-hour reports) by the candidate's party, with opposition in a general election counted for the other party and opposition in a primary left out (an intra-party fight is not evidence for either party); and 2023–26 transfers to party-filed committees. ActBlue and WinRed rows are skipped because the recipient committee reports the same earmarked money.",
+  "Nonprofits, 527s, clients and bundlers: IRS Form 8872 spending 2023–26 (to FEC committees, members, or recipients whose filed name is a party organisation such as a state Republican or Democratic party); 990 Schedule C transfers to political organisations; gifts to super PACs whose own evidence above is Republican or Democrat; the FEC record of a same-name committee; the client's or bundler's connected PAC (FEC connected organisation equal to the organisation's name); and Form 3L bundling by member party. Organisations need at least $5,000 of partisan evidence; with less, or none, they stay Unknown. No entity is labelled by its name alone.",
+  "Not assessed: members (their party), bills (sponsor party), federal agencies, congressional committees, foreign principals, travel sponsors and caucuses (the map holds only a capped sample of caucus members). Entities with no evidence stay Unknown and sit in the middle band."
+ ],
+ "table": [
+  [
+   "Covington & Burling LLP",
+   "Democrat",
+   "$1.75M",
+   "$5.33M",
+   "25%",
+   "9%",
+   "191 (13 / 62 / 7)",
+   "872"
+  ],
+  [
+   "Ballard Partners",
+   "Republican",
+   "$760K",
+   "$251K",
+   "75%",
+   "66%",
+   "55 (26 / 9 / 0)",
+   "75"
+  ],
+  [
+   "Checkmate Government Relations",
+   "Republican",
+   "$38K",
+   "$5K",
+   "89%",
+   "90%",
+   "14 (3 / 1 / 0)",
+   "10"
+  ],
+  [
+   "Miller Strategies, LLC",
+   "Republican",
+   "$2.10M",
+   "$63K",
+   "97%",
+   "87%",
+   "14 (11 / 0 / 0)",
+   "23"
+  ],
+  [
+   "Continental Strategy, LLC",
+   "Republican",
+   "$125K",
+   "$0K",
+   "100%",
+   "100%",
+   "26 (7 / 0 / 0)",
+   "13"
+  ],
+  [
+   "BGR Government Affairs, LLC",
+   "Republican",
+   "$6.47M",
+   "$1.64M",
+   "80%",
+   "72%",
+   "93 (51 / 21 / 0)",
+   "93"
+  ],
+  [
+   "Mercury Public Affairs, LLC",
+   "Mixed",
+   "$706K",
+   "$608K",
+   "54%",
+   "39%",
+   "90 (22 / 18 / 0)",
+   "134"
+  ],
+  [
+   "Brownstein Hyatt Farber Schreck, LLP",
+   "Mixed",
+   "$6.72M",
+   "$7.38M",
+   "48%",
+   "30%",
+   "201 (53 / 59 / 4)",
+   "443"
+  ],
+  [
+   "Akin, Gump, Strauss, Hauer & Feld, LLP",
+   "Democrat",
+   "$6.22M",
+   "$10.37M",
+   "38%",
+   "18%",
+   "231 (47 / 73 / 3)",
+   "650"
+  ],
+  [
+   "Holland & Knight",
+   "Democrat",
+   "$4.27M",
+   "$5.97M",
+   "42%",
+   "22%",
+   "212 (30 / 39 / 5)",
+   "948"
+  ],
+  [
+   "Squire Patton Boggs, LLP",
+   "Democrat",
+   "$2.07M",
+   "$3.56M",
+   "37%",
+   "26%",
+   "286 (33 / 60 / 8)",
+   "473"
+  ],
+  [
+   "CLF (super PAC)",
+   "Republican",
+   "$827.11M",
+   "$6.73M",
+   "99%",
+   "—",
+   "—",
+   "—"
+  ],
+  [
+   "Democratic Governors Association (527)",
+   "Democrat",
+   "$130K",
+   "$91.53M",
+   "0%",
+   "—",
+   "—",
+   "—"
+  ],
+  [
+   "Republican Governors Association (527)",
+   "Republican",
+   "$77.86M",
+   "$144K",
+   "100%",
+   "—",
+   "—",
+   "—"
+  ],
+  [
+   "Congressional Leadership Fund (nonprofit node, grantee)",
+   "Republican",
+   "$827.11M",
+   "$6.73M",
+   "99%",
+   "—",
+   "—",
+   "—"
+  ]
+ ],
+ "changes": "Compared with v10: 279 of 466 firms changed lean in Group by firm (D->M 6, D->R 1, D->U 3, M->D 15, M->R 2, M->U 8, R->D 19, R->M 39, R->U 37, U->D 67, U->M 37, U->R 45); of the 224 top-300 lobbyists that had defaulted to Republican, 17 changed (R->M 3, R->U 14); organisation leans changed for 6 B, 37 C, 2038 K, 38 N, 11 S nodes (kinds: C committee, S super PAC, N nonprofit or 527, K client, B bundler). U is Unknown, M Mixed."
+}
