@@ -1,0 +1,25 @@
+2009 267
+2010 268
+2011 241
+2012 272
+2013 250
+2014 247
+2015 266
+2016 297
+2017 269
+2018 264
+2019 261
+2020 329
+2021 377
+2022 310
+2023 301
+2024 300
+2025 469
+2026 244
+text 0 5232
+text 200 5232
+text 400 5232
+retry https://www.federalregister.gov/documents/full_text/text/2010/12/07/2010-30819.txt HTTP Error 429: Too Many Requests
+retry https://www.federalregister.gov/documents/full_text/text/2010/12/07/2010-30819.txt HTTP Error 429: Too Many Requests
+retry https://www.federalregister.gov/documents/full_text/text/2010/12/07/2010-30819.txt HTTP Error 429: Too Many Requests
+retry https://www.federalregister.gov/documents/full_text/text/2010/12/07/2010-30819.txt HTTP Error 429: Too Many Requests

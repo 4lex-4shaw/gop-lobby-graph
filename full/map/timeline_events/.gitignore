@@ -1,0 +1,12 @@
+# kept on the box only (large or rebuildable); see README.md
+zvenv/
+raw/billstatus_*/
+raw/*.jsonl
+raw/tweets/*.csv
+browser_test/node_modules/
+browser_test/bundle.js
+browser_test/page.tsx
+out/
+out_v11test/
+v13work_rehearsal/
+__pycache__/

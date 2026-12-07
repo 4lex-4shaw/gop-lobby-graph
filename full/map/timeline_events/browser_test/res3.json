@@ -1,0 +1,424 @@
+{
+ "console_errors": [],
+ "pageerrors": [],
+ "load_s": 0.81,
+ "default_window": [
+  "custom",
+  "2024-10",
+  "2026-12"
+ ],
+ "button_present": 1,
+ "before_click_tables": [],
+ "before_click_controls": 0,
+ "click_s": 0.53,
+ "sel_summary": [
+  [
+   "Ballard Partners",
+   "$191,095,000",
+   "11",
+   "4",
+   "4",
+   "4",
+   "$2,880,000",
+   "4",
+   "1",
+   "11"
+  ],
+  [
+   "Binance Holdings Ltd.",
+   "$3,250,000",
+   "10",
+   "10",
+   "0",
+   "10",
+   "$2,071,667",
+   "0",
+   "2",
+   "0"
+  ]
+ ],
+ "sel_rows_n": 38,
+ "sel_rows_sample": [
+  [
+   "2025-01-23",
+   "Binance Holdings Ltd.",
+   "Executive action · Executive Order",
+   "EO 14178: Strengthening American Leadership in Digital Financial Technology source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Trump action promoting digital assets/crypto (reserve, 401(k) access, ending \"regulation by enforcement\")",
+   "Low",
+   "$102,500"
+  ],
+  [
+   "2025-03-06",
+   "Binance Holdings Ltd.",
+   "Executive action · Executive Order",
+   "EO 14233: Establishment of the Strategic Bitcoin Reserve and United States Digital Asset Stockpile source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Trump action promoting digital assets/crypto (reserve, 401(k) access, ending \"regulation by enforcement\")",
+   "Low",
+   "$307,500"
+  ],
+  [
+   "2025-03-13",
+   "Ballard Partners",
+   "Executive action · financing",
+   "EXIM board votes to proceed with $4.7B Mozambique LNG loan for TotalEnergies project source",
+   "Favorable",
+   "Via client Totalenergies Ep Mozambique Area 1: curated match (MRB-11)",
+   "Medium",
+   "$192,500"
+  ],
+  [
+   "2025-03-27",
+   "Binance Holdings Ltd.",
+   "Executive action · agency decision",
+   "SEC closes Crypto.com investigation with no action (3 days after Trump Media–Crypto.com ETF partner… source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Trump action promoting digital assets/crypto (reserve, 401(k) access, ending \"regulation by enforcement\")",
+   "Low",
+   "$307,500"
+  ],
+  [
+   "2025-04-07",
+   "Ballard Partners",
+   "Executive action · agency rule",
+   "CMS finalizes 2026 Medicare Advantage rates: 5.06% average payment increase source",
+   "Favorable",
+   "Via client United Healthcare Services, Inc.: curated match (MRB-11)",
+   "Medium",
+   "$387,500"
+  ],
+  [
+   "2025-07-04",
+   "Ballard Partners",
+   "Legislation · Law",
+   "Became law (P.L. 119-21): H.R. 1, One Big Beautiful Bill Act source",
+   "Neutral or undetermined",
+   "Via client Rai Services Company (fka- Raisc): the client's LD-2 reports named the bill before it passed",
+   "High",
+   "$566,667"
+  ],
+  [
+   "2025-07-17",
+   "Binance Holdings Ltd.",
+   "Legislation · Passed House",
+   "Passed House: H.R. 3633, Digital Asset Market Clarity Act source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Crypto market-structure bill (passed House)",
+   "Low",
+   "$717,500"
+  ],
+  [
+   "2025-07-18",
+   "Binance Holdings Ltd.",
+   "Legislation · Law",
+   "Became law (P.L. 119-27): S. 1582, GENIUS Act source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Federal framework legalizing payment stablecoins",
+   "Low",
+   "$717,500"
+  ],
+  [
+   "2025-08-07",
+   "Binance Holdings Ltd.",
+   "Executive action · Executive Order",
+   "EO 14330: Democratizing Access to Alternative Assets for 401(k) Investors source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Opens 401(k) plans to private equity/crypto/alternative assets",
+   "Low",
+   "$820,000"
+  ],
+  [
+   "2025-08-07",
+   "Binance Holdings Ltd.",
+   "Executive action · Executive Order",
+   "EO 14331: Guaranteeing Fair Banking for All Americans source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Bars \"politicized debanking\": new constraints on banks; favorable to crypto and firearms firms that said they were debanked",
+   "Low",
+   "$820,000"
+  ],
+  [
+   "2025-10-21",
+   "Binance Holdings Ltd.",
+   "Executive action · pardon",
+   "Trump grants full and unconditional pardon to Binance founder Changpeng Zhao (announced Oct 23) source",
+   "Favorable",
+   "Curated match (MRB-11): Full pardon of Binance founder Changpeng Zhao",
+   "Medium",
+   "$1,025,000"
+  ],
+  [
+   "2025-10-31",
+   "Ballard Partners",
+   "Executive action · agency rule",
+   "CMS CY2026 Physician Fee Schedule final rule pays skin substitutes as incident-to supplies at ~$127… source",
+   "Unfavorable",
+   "Via client Tiger Biosciences: curated match (MRB-11)",
+   "Medium",
+   "$439,167"
+  ]
+ ],
+ "sel_pay_sample": [
+  [
+   "2024 Q4",
+   "Ballard Partners",
+   "Payment",
+   "LD-2 income from 155 clients",
+   "",
+   "Quarter total; largest: Safe Port Terminals, LLC $210,000; Southern Glazer's Wine And Spirits, LLC $130,000; Rai Services Company (fka- Raisc) $120,000",
+   "",
+   "$4,835,000"
+  ],
+  [
+   "2025 Q1",
+   "Ballard Partners",
+   "Payment",
+   "LD-2 income from 339 clients",
+   "",
+   "Quarter total; largest: Balkan Energy Dmcc $427,500; Korea Zinc Company, Ltd. $300,000; NEW ERA FUND $300,000",
+   "",
+   "$22,030,000"
+  ],
+  [
+   "2025 Q1",
+   "Binance Holdings Ltd.",
+   "Payment",
+   "Paid 2 recipients (LD-2 lobbying)",
+   "",
+   "Quarter total; largest: Checkmate Government Relations $225,000; Baker & Hostetler LLP $82,500",
+   "",
+   "$307,500"
+  ],
+  [
+   "2025 Q2",
+   "Ballard Partners",
+   "Payment",
+   "LD-2 income from 339 clients",
+   "",
+   "Quarter total; largest: Balkan Energy Dmcc $427,500; Korea Zinc Company, Ltd. $300,000; NEW ERA FUND $300,000",
+   "",
+   "$22,030,000"
+  ]
+ ],
+ "highlighted": 21,
+ "window_opts": [
+  "all",
+  "obama",
+  "trump1",
+  "biden",
+  "trump2",
+  "c10",
+  "c12",
+  "c14",
+  "c16",
+  "c18",
+  "c20",
+  "c22",
+  "c24",
+  "c26",
+  "y09",
+  "y10",
+  "y11",
+  "y12",
+  "y13",
+  "y14",
+  "y15",
+  "y16",
+  "y17",
+  "y18",
+  "y19",
+  "y20",
+  "y21",
+  "y22",
+  "y23",
+  "y24",
+  "y25",
+  "y26",
+  "custom"
+ ],
+ "win_rows_n": 11,
+ "win_dates_minmax": [
+  "2025-01-23",
+  "2025-04-11"
+ ],
+ "win_out_of_range": [],
+ "win_summary": [
+  [
+   "Ballard Partners",
+   "$44,060,000",
+   "4",
+   "2",
+   "0",
+   "2",
+   "$580,000",
+   "0",
+   "0",
+   "4"
+  ],
+  [
+   "Binance Holdings Ltd.",
+   "$615,000",
+   "3",
+   "3",
+   "0",
+   "3",
+   "$307,500",
+   "0",
+   "0",
+   "0"
+  ]
+ ],
+ "exec_only_types": [
+  "Executive action",
+  "Payment"
+ ],
+ "fav_dirs": [
+  "Favorable"
+ ],
+ "long_summary": [
+  [
+   "Binance Holdings Ltd.",
+   "$3,250,000",
+   "13",
+   "13",
+   "0",
+   "10",
+   "$2,071,667",
+   "0",
+   "2",
+   "0"
+  ],
+  [
+   "Ballard Partners",
+   "$328,650,000",
+   "28",
+   "3",
+   "3",
+   "3",
+   "$1,740,000",
+   "3",
+   "8",
+   "28"
+  ]
+ ],
+ "long_rows_n": 89,
+ "lag3_summary": [
+  [
+   "Binance Holdings Ltd.",
+   "$3,250,000",
+   "13",
+   "13",
+   "0",
+   "10",
+   "$1,866,667",
+   "0",
+   "2",
+   "0"
+  ],
+  [
+   "Ballard Partners",
+   "$328,650,000",
+   "28",
+   "3",
+   "3",
+   "3",
+   "$580,000",
+   "3",
+   "8",
+   "28"
+  ]
+ ],
+ "auto_summary_n": 25,
+ "auto_summary_head": [
+  [
+   "Coinbase, Inc.",
+   "$114,694,995",
+   "14",
+   "10",
+   "0",
+   "10",
+   "$31,971,665",
+   "0",
+   "3",
+   "0"
+  ],
+  [
+   "Meta Platforms, Inc.",
+   "$18,550,000",
+   "29",
+   "21",
+   "6",
+   "21",
+   "$7,075,000",
+   "6",
+   "3",
+   "0"
+  ],
+  [
+   "Miller Strategies, LLC",
+   "$172,610,000",
+   "48",
+   "3",
+   "4",
+   "3",
+   "$690,000",
+   "4",
+   "41",
+   "48"
+  ],
+  [
+   "Invariant LLC",
+   "$296,900,000",
+   "52",
+   "4",
+   "3",
+   "4",
+   "$643,333",
+   "3",
+   "34",
+   "52"
+  ],
+  [
+   "Ballard Partners",
+   "$328,650,000",
+   "28",
+   "3",
+   "3",
+   "3",
+   "$580,000",
+   "3",
+   "8",
+   "28"
+  ],
+  [
+   "General Motors",
+   "$1,902,649",
+   "22",
+   "4",
+   "1",
+   "3",
+   "$569,157",
+   "0",
+   "3",
+   "0"
+  ]
+ ],
+ "auto_rows_n": 250,
+ "intro": [
+  "A separate view that lines up the selected entities' lobbying payments and donations (dated money ties from the map) with high-relevance policy events: bills that passed or became law, executive orders and other presidential actions, and Trump posts. It uses the map's selection and time window. Noth",
+  "No entities are selected, so this covers the 25 largest visible entities that have policy links or dated money. Window 2017-01 to 2026-12; 981 events. A payment counts as \"before\" an event when it falls in the same month or the 3 months before it. This is a sequence of public records, not evidence t"
+ ],
+ "links_sample": [
+  "https://x.com/realDonaldTrump/status/816260343391514624",
+  "https://x.com/realDonaldTrump/status/821415698278875137",
+  "https://www.federalregister.gov/d/2017-02762",
+  "https://www.federalregister.gov/d/2017-02656",
+  "https://www.congress.gov/bill/115th-congress/house-joint-resolution/40",
+  "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/34"
+ ],
+ "after_hide_tables": [],
+ "csp": [],
+ "errs": []
+}

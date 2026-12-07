@@ -1,0 +1,991 @@
+{
+ "console_errors": [],
+ "pageerrors": [],
+ "load_s": 0.91,
+ "default_window": [
+  "custom",
+  "2024-10",
+  "2026-12"
+ ],
+ "button_present": 1,
+ "before_click_tables": [],
+ "before_click_controls": 0,
+ "click_s": 0.52,
+ "sel_summary": [
+  [
+   "Ballard Partners",
+   "$191,095,000",
+   "11",
+   "4",
+   "4",
+   "4",
+   "$2,880,000",
+   "4",
+   "1",
+   "11"
+  ],
+  [
+   "Binance Holdings Ltd.",
+   "$3,250,000",
+   "10",
+   "10",
+   "0",
+   "10",
+   "$2,071,667",
+   "0",
+   "2",
+   "0"
+  ]
+ ],
+ "sel_rows_n": 38,
+ "sel_rows_sample": [
+  [
+   "2025-01-23",
+   "Binance Holdings Ltd.",
+   "Executive action · Executive Order",
+   "EO 14178: Strengthening American Leadership in Digital Financial Technology source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Trump action promoting digital assets/crypto (reserve, 401(k) access, ending \"regulation by enforcement\")",
+   "Low",
+   "$102,500"
+  ],
+  [
+   "2025-03-06",
+   "Binance Holdings Ltd.",
+   "Executive action · Executive Order",
+   "EO 14233: Establishment of the Strategic Bitcoin Reserve and United States Digital Asset Stockpile source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Trump action promoting digital assets/crypto (reserve, 401(k) access, ending \"regulation by enforcement\")",
+   "Low",
+   "$307,500"
+  ],
+  [
+   "2025-03-13",
+   "Ballard Partners",
+   "Executive action · financing",
+   "EXIM board votes to proceed with $4.7B Mozambique LNG loan for TotalEnergies project source",
+   "Favorable",
+   "Via client Totalenergies Ep Mozambique Area 1: curated match (MRB-11)",
+   "Medium",
+   "$192,500"
+  ],
+  [
+   "2025-03-27",
+   "Binance Holdings Ltd.",
+   "Executive action · agency decision",
+   "SEC closes Crypto.com investigation with no action (3 days after Trump Media–Crypto.com ETF partner… source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Trump action promoting digital assets/crypto (reserve, 401(k) access, ending \"regulation by enforcement\")",
+   "Low",
+   "$307,500"
+  ],
+  [
+   "2025-04-07",
+   "Ballard Partners",
+   "Executive action · agency rule",
+   "CMS finalizes 2026 Medicare Advantage rates: 5.06% average payment increase source",
+   "Favorable",
+   "Via client United Healthcare Services, Inc.: curated match (MRB-11)",
+   "Medium",
+   "$387,500"
+  ],
+  [
+   "2025-07-04",
+   "Ballard Partners",
+   "Legislation · Law",
+   "Became law (P.L. 119-21): H.R. 1, One Big Beautiful Bill Act source",
+   "Neutral or undetermined",
+   "Via client Rai Services Company (fka- Raisc): the client's LD-2 reports named the bill before it passed",
+   "High",
+   "$566,667"
+  ],
+  [
+   "2025-07-17",
+   "Binance Holdings Ltd.",
+   "Legislation · Passed House",
+   "Passed House: H.R. 3633, Digital Asset Market Clarity Act source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Crypto market-structure bill (passed House)",
+   "Low",
+   "$717,500"
+  ],
+  [
+   "2025-07-18",
+   "Binance Holdings Ltd.",
+   "Legislation · Law",
+   "Became law (P.L. 119-27): S. 1582, GENIUS Act source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Federal framework legalizing payment stablecoins",
+   "Low",
+   "$717,500"
+  ],
+  [
+   "2025-08-07",
+   "Binance Holdings Ltd.",
+   "Executive action · Executive Order",
+   "EO 14330: Democratizing Access to Alternative Assets for 401(k) Investors source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Opens 401(k) plans to private equity/crypto/alternative assets",
+   "Low",
+   "$820,000"
+  ],
+  [
+   "2025-08-07",
+   "Binance Holdings Ltd.",
+   "Executive action · Executive Order",
+   "EO 14331: Guaranteeing Fair Banking for All Americans source",
+   "Favorable",
+   "Industry (financial services, one of this entity's main LD-2 issue codes): Bars \"politicized debanking\": new constraints on banks; favorable to crypto and firearms firms that said they were debanked",
+   "Low",
+   "$820,000"
+  ],
+  [
+   "2025-10-21",
+   "Binance Holdings Ltd.",
+   "Executive action · pardon",
+   "Trump grants full and unconditional pardon to Binance founder Changpeng Zhao (announced Oct 23) source",
+   "Favorable",
+   "Curated match (MRB-11): Full pardon of Binance founder Changpeng Zhao",
+   "Medium",
+   "$1,025,000"
+  ],
+  [
+   "2025-10-31",
+   "Ballard Partners",
+   "Executive action · agency rule",
+   "CMS CY2026 Physician Fee Schedule final rule pays skin substitutes as incident-to supplies at ~$127… source",
+   "Unfavorable",
+   "Via client Tiger Biosciences: curated match (MRB-11)",
+   "Medium",
+   "$439,167"
+  ]
+ ],
+ "sel_pay_sample": [
+  [
+   "2024 Q4",
+   "Ballard Partners",
+   "Payment",
+   "LD-2 income from 155 clients",
+   "",
+   "Quarter total; largest: Safe Port Terminals, LLC $210,000; Southern Glazer's Wine And Spirits, LLC $130,000; Rai Services Company (fka- Raisc) $120,000",
+   "",
+   "$4,835,000"
+  ],
+  [
+   "2025 Q1",
+   "Ballard Partners",
+   "Payment",
+   "LD-2 income from 339 clients",
+   "",
+   "Quarter total; largest: Balkan Energy Dmcc $427,500; Korea Zinc Company, Ltd. $300,000; NEW ERA FUND $300,000",
+   "",
+   "$22,030,000"
+  ],
+  [
+   "2025 Q1",
+   "Binance Holdings Ltd.",
+   "Payment",
+   "Paid 2 recipients (LD-2 lobbying)",
+   "",
+   "Quarter total; largest: Checkmate Government Relations $225,000; Baker & Hostetler LLP $82,500",
+   "",
+   "$307,500"
+  ],
+  [
+   "2025 Q2",
+   "Ballard Partners",
+   "Payment",
+   "LD-2 income from 339 clients",
+   "",
+   "Quarter total; largest: Balkan Energy Dmcc $427,500; Korea Zinc Company, Ltd. $300,000; NEW ERA FUND $300,000",
+   "",
+   "$22,030,000"
+  ]
+ ],
+ "highlighted": 21,
+ "window_opts": [
+  "all",
+  "obama",
+  "trump1",
+  "biden",
+  "trump2",
+  "c10",
+  "c12",
+  "c14",
+  "c16",
+  "c18",
+  "c20",
+  "c22",
+  "c24",
+  "c26",
+  "y09",
+  "y10",
+  "y11",
+  "y12",
+  "y13",
+  "y14",
+  "y15",
+  "y16",
+  "y17",
+  "y18",
+  "y19",
+  "y20",
+  "y21",
+  "y22",
+  "y23",
+  "y24",
+  "y25",
+  "y26",
+  "custom"
+ ],
+ "win_rows_n": 11,
+ "win_dates_minmax": [
+  "2025-01-23",
+  "2025-04-11"
+ ],
+ "win_out_of_range": [],
+ "win_summary": [
+  [
+   "Ballard Partners",
+   "$44,060,000",
+   "4",
+   "2",
+   "0",
+   "2",
+   "$580,000",
+   "0",
+   "0",
+   "4"
+  ],
+  [
+   "Binance Holdings Ltd.",
+   "$615,000",
+   "3",
+   "3",
+   "0",
+   "3",
+   "$307,500",
+   "0",
+   "0",
+   "0"
+  ]
+ ],
+ "exec_only_types": [
+  "Executive action",
+  "Payment"
+ ],
+ "fav_dirs": [
+  "Favorable"
+ ],
+ "long_summary": [
+  [
+   "Binance Holdings Ltd.",
+   "$3,250,000",
+   "16",
+   "14",
+   "2",
+   "10",
+   "$2,071,667",
+   "0",
+   "2",
+   "0"
+  ],
+  [
+   "Ballard Partners",
+   "$328,650,000",
+   "23",
+   "3",
+   "3",
+   "3",
+   "$1,740,000",
+   "3",
+   "8",
+   "23"
+  ]
+ ],
+ "long_rows_n": 87,
+ "lag3_summary": [
+  [
+   "Binance Holdings Ltd.",
+   "$3,250,000",
+   "16",
+   "14",
+   "2",
+   "10",
+   "$1,866,667",
+   "0",
+   "2",
+   "0"
+  ],
+  [
+   "Ballard Partners",
+   "$328,650,000",
+   "23",
+   "3",
+   "3",
+   "3",
+   "$580,000",
+   "3",
+   "8",
+   "23"
+  ]
+ ],
+ "auto_summary_n": 25,
+ "auto_summary_head": [
+  [
+   "Coinbase, Inc.",
+   "$115,694,995",
+   "17",
+   "11",
+   "2",
+   "10",
+   "$32,971,665",
+   "0",
+   "3",
+   "0"
+  ],
+  [
+   "Meta Platforms, Inc.",
+   "$43,360,000",
+   "29",
+   "21",
+   "6",
+   "21",
+   "$30,075,000",
+   "6",
+   "3",
+   "0"
+  ],
+  [
+   "Miller Strategies, LLC",
+   "$172,610,000",
+   "70",
+   "3",
+   "4",
+   "3",
+   "$690,000",
+   "4",
+   "41",
+   "70"
+  ],
+  [
+   "Invariant LLC",
+   "$358,000,000",
+   "60",
+   "4",
+   "3",
+   "4",
+   "$643,333",
+   "3",
+   "38",
+   "60"
+  ],
+  [
+   "Ballard Partners",
+   "$328,650,000",
+   "23",
+   "3",
+   "3",
+   "3",
+   "$580,000",
+   "3",
+   "8",
+   "23"
+  ],
+  [
+   "S-3 Group",
+   "$149,774,000",
+   "95",
+   "9",
+   "2",
+   "9",
+   "$510,833",
+   "2",
+   "61",
+   "95"
+  ]
+ ],
+ "auto_rows_n": 250,
+ "intro": [
+  "A separate view that lines up the selected entities' lobbying payments and donations (dated money ties from the map) with high-relevance policy events: bills that passed or became law, executive orders and other presidential actions, and Trump posts. It uses the map's selection and time window. Noth",
+  "No entities are selected, so this covers the 25 largest visible entities that have policy links or dated money. Window all time; 1,425 events. A payment counts as \"before\" an event when it falls in the same month or the 3 months before it. This is a sequence of public records, not evidence that a pa"
+ ],
+ "links_sample": [
+  "https://www.congress.gov/bill/111th-congress/senate-bill/181",
+  "https://www.congress.gov/bill/111th-congress/house-bill/2",
+  "https://www.congress.gov/bill/111th-congress/house-bill/2",
+  "https://www.congress.gov/bill/111th-congress/house-bill/2",
+  "https://www.congress.gov/bill/111th-congress/house-bill/2",
+  "https://www.congress.gov/bill/111th-congress/house-bill/2"
+ ],
+ "cases": {
+  "Binance": {
+   "summary": [
+    [
+     "Binance Holdings Ltd.",
+     "$3,250,000",
+     "16",
+     "14",
+     "2",
+     "10",
+     "$2,071,667",
+     "0",
+     "2",
+     "0"
+    ]
+   ],
+   "fav_named_paid": [
+    [
+     "2025-10-21",
+     "Binance Holdings Ltd.",
+     "Executive action · pardon",
+     "Trump grants full and unconditional pardon to Binance founder Changpeng Zhao (announced Oct 23) source",
+     "Favorable",
+     "Curated match (MRB-11): Full pardon of Binance founder Changpeng Zhao",
+     "Medium",
+     "$1,025,000"
+    ]
+   ]
+  },
+  "Coinbase": {
+   "summary": [
+    [
+     "Coinbase, Inc.",
+     "$115,694,995",
+     "17",
+     "11",
+     "2",
+     "10",
+     "$85,227,495",
+     "0",
+     "3",
+     "0"
+    ]
+   ],
+   "fav_named_paid": []
+  },
+  "Harley-Davidson": {
+   "summary": [
+    [
+     "HARLEY-DAVIDSON FINANCIAL SERVICES, INC.",
+     "$1,710,000",
+     "16",
+     "13",
+     "3",
+     "13",
+     "$578,333",
+     "3",
+     "5",
+     "0"
+    ]
+   ],
+   "fav_named_paid": []
+  },
+  "Nippon Steel": {
+   "summary": [
+    [
+     "Nippon Steel Corporation",
+     "$7,650,000",
+     "46",
+     "43",
+     "2",
+     "17",
+     "$6,360,000",
+     "2",
+     "0",
+     "0"
+    ]
+   ],
+   "fav_named_paid": [
+    [
+     "2025-05-23",
+     "Nippon Steel Corporation",
+     "Trump post · Truth Social",
+     "I am proud to announce that, after much consideration and negotiation, US Steel will REMAIN in America, and keep its He… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text: announces U.S. Steel will stay in America (the Nippon Steel partnership)",
+     "Medium",
+     "$3,985,000"
+    ],
+    [
+     "2025-06-13",
+     "Nippon Steel Corporation",
+     "Executive action · Other",
+     "Other: Regarding the Proposed Acquisition of United States Steel Corporation by Nippon Steel Corpor… source",
+     "Favorable",
+     "Names the entity: Trump order permits the acquisition under a national security agreement",
+     "Medium",
+     "$3,950,000"
+    ]
+   ]
+  },
+  "Pfizer": {
+   "summary": [
+    [
+     "Pfizer Inc",
+     "$49,716,833",
+     "72",
+     "45",
+     "5",
+     "45",
+     "$37,516,833",
+     "5",
+     "21",
+     "0"
+    ]
+   ],
+   "fav_named_paid": [
+    [
+     "2020-12-12",
+     "Pfizer Inc",
+     "Trump post · X/Twitter",
+     "\"FDA APPROVES PFIZER VACCINE FOR EMERGENCY USE!!!\" source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$4,335,833"
+    ],
+    [
+     "2025-09-30",
+     "Pfizer Inc",
+     "Executive action · pricing deal / tariff exemption",
+     "White House announces first MFN drug-pricing deal with Pfizer, TrumpRx; Pfizer gets 3-year Section… source",
+     "Favorable",
+     "Curated match (MRB-11): MFN deal gives Pfizer a 3-year Section 232 tariff grace period",
+     "Medium",
+     "$3,712,500"
+    ]
+   ]
+  },
+  "Meta Platforms": {
+   "summary": [
+    [
+     "Meta Platforms, Inc.",
+     "$43,360,000",
+     "29",
+     "21",
+     "6",
+     "21",
+     "$36,252,500",
+     "6",
+     "3",
+     "0"
+    ]
+   ],
+   "fav_named_paid": []
+  },
+  "Micron": {
+   "summary": [
+    [
+     "MICRON",
+     "$1,265,000",
+     "72",
+     "71",
+     "1",
+     "38",
+     "$850,000",
+     "1",
+     "3",
+     "0"
+    ]
+   ],
+   "fav_named_paid": [
+    [
+     "2026-05-13",
+     "MICRON",
+     "Trump post · Truth Social",
+     "CNBC incorrectly reported that the Great Jensen Huang, of Nvidia, was not invited to the incredible gathering of the Wo… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text: names the company among CEOs on the China trade trip",
+     "Medium",
+     "$263,333"
+    ],
+    [
+     "2026-07-01",
+     "MICRON",
+     "Trump post · Truth Social",
+     "BIG NEWS! Micron, a truly GREAT American Company, and one of the “HOTTEST” anywhere in the World, has announced a HISTO… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$230,000"
+    ],
+    [
+     "2026-07-02",
+     "MICRON",
+     "Trump post · Truth Social",
+     "How about this? Micron, a GREAT American Company, announced that they are putting in 250 Million Dollars into the Trump… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$230,000"
+    ],
+    [
+     "2026-07-10",
+     "MICRON",
+     "Trump post · Truth Social",
+     "BIGGER INVESTMENTS JUST KEEP COMING! The Trump Effect is REAL! Micron is accelerating its U.S. spending to a MASSIVE 25… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$230,000"
+    ],
+    [
+     "2026-07-10",
+     "MICRON",
+     "Trump post · Truth Social",
+     "Micron Accelerates U.S. Investments, Pours First Concrete at New York Fab: https:// investors.micron.com/news-rele ases… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$230,000"
+    ],
+    [
+     "2026-07-10",
+     "MICRON",
+     "Trump post · Truth Social",
+     "“Last week, I shared with President Trump that, because of his leadership and policies, Micron would announce today tha… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$230,000"
+    ],
+    [
+     "2026-08-27",
+     "MICRON",
+     "Trump post · Truth Social",
+     "GREAT NEWS! Micron, one of the “HOTTEST” Companies in the World, just announced a MASSIVE 10 BILLION DOLLAR Investment… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$213,333"
+    ]
+   ]
+  },
+  "Ripple Labs": {
+   "summary": [
+    [
+     "Ripple Labs Inc.",
+     "$12,309,345",
+     "37",
+     "35",
+     "2",
+     "30",
+     "$8,913,512",
+     "0",
+     "5",
+     "0"
+    ]
+   ],
+   "fav_named_paid": [
+    [
+     "2025-08-07",
+     "Ripple Labs Inc.",
+     "Executive action · agency decision",
+     "SEC and Ripple jointly dismiss appeals, ending SEC enforcement case source",
+     "Favorable",
+     "Curated match (MRB-11): SEC enforcement case against Ripple ends",
+     "Medium",
+     "$6,405,178"
+    ]
+   ]
+  },
+  "TikTok": {
+   "summary": [
+    [
+     "Tiktok Inc.",
+     "$9,560,000",
+     "39",
+     "33",
+     "6",
+     "22",
+     "$6,631,669",
+     "5",
+     "2",
+     "0"
+    ]
+   ],
+   "fav_named_paid": [
+    [
+     "2025-01-20",
+     "Tiktok Inc.",
+     "Executive action · Executive Order",
+     "Application of Protecting Americans From Foreign Adversary Controlled Applications Act to TikTok (E… source",
+     "Favorable",
+     "Curated match (MRB-11): Pauses enforcement of the TikTok ban for 75 days",
+     "Medium",
+     "$1,766,667"
+    ],
+    [
+     "2025-04-04",
+     "Tiktok Inc.",
+     "Executive action · Executive Order",
+     "Extending the TikTok Enforcement Delay (EO 14258) source",
+     "Favorable",
+     "Curated match (MRB-11): Extends the pause on TikTok ban enforcement",
+     "Medium",
+     "$1,834,167"
+    ],
+    [
+     "2025-06-19",
+     "Tiktok Inc.",
+     "Executive action · Executive Order",
+     "Further Extending the TikTok Enforcement Delay (EO 14310) source",
+     "Favorable",
+     "Curated match (MRB-11): Extends the pause on TikTok ban enforcement",
+     "Medium",
+     "$1,879,167"
+    ],
+    [
+     "2025-09-16",
+     "Tiktok Inc.",
+     "Executive action · Executive Order",
+     "Further Extending the TikTok Enforcement Delay (EO 14350) source",
+     "Favorable",
+     "Curated match (MRB-11): Extends the pause on TikTok ban enforcement",
+     "Medium",
+     "$1,946,667"
+    ],
+    [
+     "2025-09-25",
+     "Tiktok Inc.",
+     "Executive action · executive order",
+     "EO 14352 Saving TikTok While Protecting National Security (approves divestiture framework, 120-day… source",
+     "Favorable",
+     "Curated match (MRB-11): Approves the divestiture framework that lets TikTok keep operating",
+     "Medium",
+     "$1,946,667"
+    ]
+   ]
+  },
+  "Boeing": {
+   "summary": [
+    [
+     "BOEING COMPANY",
+     "$10,220,000",
+     "63",
+     "30",
+     "2",
+     "30",
+     "$8,640,000",
+     "2",
+     "42",
+     "0"
+    ]
+   ],
+   "fav_named_paid": [
+    [
+     "2025-07-15",
+     "BOEING COMPANY",
+     "Trump post · Truth Social",
+     "This morning I finalized an important Deal with the Republic of Indonesia after speaking with their Highly Respected Pr… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$261,667"
+    ],
+    [
+     "2025-07-22",
+     "BOEING COMPANY",
+     "Trump post · Truth Social",
+     "It is my Great Honor to announce our Trade Agreement with the Republic of Indonesia, as represented by their Highly Res… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$261,667"
+    ],
+    [
+     "2025-09-19",
+     "BOEING COMPANY",
+     "Trump post · Truth Social",
+     "I am pleased to host President Recep Tayyip ErdoÄan, of Turkey, at the White House on September 25th. We are working o… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$246,667"
+    ],
+    [
+     "2025-09-22",
+     "BOEING COMPANY",
+     "Trump post · Truth Social",
+     "Earlier this month I spoke with the Highly Respected President of Uzbekistan, Shavkat Mirziyoyev. Today I want to congr… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$246,667"
+    ],
+    [
+     "2026-03-06",
+     "BOEING COMPANY",
+     "Trump post · Truth Social",
+     "We just concluded a very good meeting with the largest U.S. Defense Manufacturing Companies where we discussed Producti… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text: defense makers agree to quadruple production",
+     "Medium",
+     "$204,167"
+    ],
+    [
+     "2026-05-13",
+     "BOEING COMPANY",
+     "Trump post · Truth Social",
+     "CNBC incorrectly reported that the Great Jensen Huang, of Nvidia, was not invited to the incredible gathering of the Wo… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text: names the company among CEOs on the China trade trip",
+     "Medium",
+     "$195,833"
+    ],
+    [
+     "2026-09-24",
+     "BOEING COMPANY",
+     "Trump post · Truth Social",
+     "BIG DAY FOR BOEING AND AMERICAN MANUFACTURING! Today, Türkiye and Bangladesh announced purchases totaling 111 Boeing Ai… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$179,167"
+    ],
+    [
+     "2026-10-01",
+     "BOEING COMPANY",
+     "Trump post · Truth Social",
+     "Congratulations to the GREAT Boeing Company for producing a plane, the 737 Max, that was able to withstand G Forces and… source",
+     "Favorable",
+     "Names the entity: direction hand-assessed from the post text",
+     "Medium",
+     "$175,000"
+    ]
+   ]
+  },
+  "Kalshi": {
+   "summary": [
+    [
+     "KALSHI",
+     "$2,240,000",
+     "16",
+     "14",
+     "2",
+     "10",
+     "$1,216,667",
+     "0",
+     "2",
+     "0"
+    ]
+   ],
+   "fav_named_paid": [
+    [
+     "2026-01-29",
+     "KALSHI",
+     "Executive action · agency",
+     "CFTC withdraws the 2024 event-contracts rule proposal and sports event-contracts staff advisory source",
+     "Favorable",
+     "Curated match (MRB-11): CFTC withdraws the 2024 event-contracts rule proposal",
+     "Medium",
+     "$513,333"
+    ]
+   ]
+  },
+  "Cleveland-Cliffs": {
+   "summary": [
+    [
+     "CLEVELAND-CLIFFS INC.",
+     "$828,388",
+     "45",
+     "43",
+     "0",
+     "17",
+     "$558,388",
+     "0",
+     "0",
+     "0"
+    ]
+   ],
+   "fav_named_paid": [
+    [
+     "2026-04-02",
+     "CLEVELAND-CLIFFS INC.",
+     "Executive action · Proclamation",
+     "Strengthening Actions Taken To Adjust Imports of Aluminum, Steel, and Copper Into the United States source",
+     "Favorable",
+     "Curated match (MRB-11): Higher metals tariffs protect domestic steelmakers",
+     "Medium",
+     "$396,291"
+    ],
+    [
+     "2026-06-01",
+     "CLEVELAND-CLIFFS INC.",
+     "Executive action · Proclamation",
+     "Further Adjusting the Tariff Regimes for Imports of Aluminum, Steel, and Copper Into the United Sta… source",
+     "Favorable",
+     "Curated match (MRB-11): Higher metals tariffs protect domestic steelmakers",
+     "Medium",
+     "$438,226"
+    ]
+   ]
+  }
+ },
+ "last_case_links": [
+  [
+   "2009-06-29",
+   [
+    "https://www.federalregister.gov/d/E9-15907"
+   ]
+  ],
+  [
+   "2009-08-31",
+   [
+    "https://www.federalregister.gov/d/E9-21335"
+   ]
+  ],
+  [
+   "2009-12-23",
+   [
+    "https://www.federalregister.gov/d/E9-31096"
+   ]
+  ],
+  [
+   "2010-06-12",
+   [
+    "https://www.federalregister.gov/d/2010-14728"
+   ]
+  ],
+  [
+   "2010-06-29",
+   [
+    "https://www.federalregister.gov/d/2010-16588"
+   ]
+  ],
+  [
+   "2010-11-01",
+   [
+    "https://www.federalregister.gov/d/2010-28116"
+   ]
+  ],
+  [
+   "2011-05-23",
+   [
+    "https://www.federalregister.gov/d/2011-13171"
+   ]
+  ],
+  [
+   "2011-10-31",
+   [
+    "https://www.federalregister.gov/d/2011-28727"
+   ]
+  ],
+  [
+   "2011-12-29",
+   [
+    "https://www.federalregister.gov/d/2012-00020"
+   ]
+  ],
+  [
+   "2012-03-06",
+   [
+    "https://www.federalregister.gov/d/2012-5912"
+   ]
+  ]
+ ],
+ "after_hide_tables": [],
+ "csp": [],
+ "errs": []
+}
