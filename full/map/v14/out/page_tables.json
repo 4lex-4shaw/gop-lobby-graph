@@ -1,0 +1,1773 @@
+{
+ "rows": [
+  {
+   "key": "MGX",
+   "node": 20020,
+   "name": "MGX (Abu Dhabi)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 2000000000.0,
+   "vehicles": [
+    "USD1"
+   ],
+   "ties": {
+    "DEAL": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "ALT5",
+   "node": 20018,
+   "name": "ALT5 Sigma Corp (now AI Financial Corp)",
+   "kind": "Y",
+   "buy": 1456717130.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 2,
+    "BUY": 1,
+    "DEAL": 1,
+    "G13": 4
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "WLFPUB",
+   "node": 20021,
+   "name": "WLFI public token-sale buyers (unattributed)",
+   "kind": "Y",
+   "buy": 550000000.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "BUY": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "ARYAM",
+   "node": 20017,
+   "name": "Aryam Investment 1 (Sheikh Tahnoon-backed)",
+   "kind": "Y",
+   "buy": 500000000.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "BUY": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "AQUA",
+   "node": 20016,
+   "name": "Aqua 1 Foundation",
+   "kind": "Y",
+   "buy": 100000000.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "BUY": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "SUN",
+   "node": 20013,
+   "name": "Justin Sun (Blue Anthem Ltd)",
+   "kind": "Y",
+   "buy": 45000000.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP",
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 1,
+    "BUY": 1,
+    "HOLD": 1
+   },
+   "conf": [
+    "filed",
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {
+    "KELLEY DRYE & WARREN LLP": 280000.0,
+    "DIGITAL SOVEREIGNTY ALLIANCE": 90000.0,
+    "TRON DAO": 0.0
+   },
+   "ld2_income": 370000.0,
+   "ld2_map_firms": [
+    "KELLEY DRYE & WARREN LLP"
+   ],
+   "v12_donor": {}
+  },
+  {
+   "key": "DWF",
+   "node": 20014,
+   "name": "DWF Labs",
+   "kind": "Y",
+   "buy": 25000000.0,
+   "deal": 0.0,
+   "vehicles": [
+    "USD1",
+    "WLF"
+   ],
+   "ties": {
+    "BUY": 1,
+    "DEAL": 1
+   },
+   "conf": [
+    "filed",
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "HUT8",
+   "node": 20019,
+   "name": "Hut 8 Corp",
+   "kind": "Y",
+   "buy": 25000000.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "BUY": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "W3P",
+   "node": 20015,
+   "name": "Web3Port",
+   "kind": "Y",
+   "buy": 10000000.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "BUY": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "FRGT",
+   "node": 20022,
+   "name": "Freight Technologies, Inc. (Fr8Tech)",
+   "kind": "Y",
+   "buy": 2000000.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "BUY": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "TRUMPD",
+   "node": 18433,
+   "name": "Donald J. Trump",
+   "kind": "D",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "CIC",
+    "DTMD",
+    "DTSC",
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 4
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {
+    "LIB": 53000000.0
+   }
+  },
+  {
+   "key": "FFF",
+   "node": 20026,
+   "name": "Fight Fight Fight LLC (Bill Zanker)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "ROLE": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "AMG",
+   "node": 20027,
+   "name": "AMG (Chase Herro and Zachary Folkman)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "WCD",
+   "node": 20028,
+   "name": "WC Digital Fi LLC (Witkoff family)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 2
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "WITKOFF",
+   "node": 18481,
+   "name": "Steven Witkoff",
+   "kind": "D",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [],
+   "ties": {
+    "ROLE": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {
+    "TRN25": 0
+   }
+  },
+  {
+   "key": "ZW",
+   "node": 20029,
+   "name": "Zach Witkoff",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 2
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "ERIC",
+   "node": 20030,
+   "name": "Eric Trump",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 2
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "DJTJR",
+   "node": 20031,
+   "name": "Donald Trump Jr.",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 2
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "MMA",
+   "node": 20037,
+   "name": "Mixed Martial Arts Group (MMA.INC)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 1,
+    "DEAL": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "BARRON",
+   "node": 20032,
+   "name": "Barron Trump",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "OGLE",
+   "node": 20043,
+   "name": "Ogle (Glue founder, WLF adviser)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP",
+    "WLF"
+   ],
+   "ties": {
+    "ROLE": 1,
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "BINANCE",
+   "node": 2692,
+   "name": "Binance Holdings Ltd.",
+   "kind": "K",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "USD1"
+   ],
+   "ties": {
+    "DEAL": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [
+    "Baker & Hostetler LLP",
+    "Checkmate Government Relations"
+   ],
+   "maga4": [
+    "Checkmate Government Relations"
+   ],
+   "maga4_income": 2850000.0,
+   "maga4_clients": [
+    "BINANCE HOLDINGS LTD."
+   ],
+   "ld2_registrants": {
+    "CHECKMATE GOVERNMENT RELATIONS": 2850000.0,
+    "BAKER & HOSTETLER LLP": 400000.0
+   },
+   "ld2_income": 3250000.0,
+   "ld2_map_firms": [
+    "BAKER & HOSTETLER LLP",
+    "CHECKMATE GOVERNMENT RELATIONS"
+   ],
+   "v12_donor": {}
+  },
+  {
+   "key": "BULLISH",
+   "node": 7049,
+   "name": "BULLISH GLOBAL",
+   "kind": "K",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "USD1"
+   ],
+   "ties": {
+    "DEAL": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [
+    "Dentons Us LLP"
+   ],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {
+    "DENTONS US LLP": 290000.0,
+    "DELTA STRATEGY GROUP": 105000.0
+   },
+   "ld2_income": 395000.0,
+   "ld2_map_firms": [
+    "DELTA STRATEGY GROUP",
+    "DENTONS US LLP"
+   ],
+   "v12_donor": {}
+  },
+  {
+   "key": "BITGO",
+   "node": 20036,
+   "name": "BitGo",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "USD1"
+   ],
+   "ties": {
+    "DEAL": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {
+    "SQUIRE PATTON BOGGS": 140000.0
+   },
+   "ld2_income": 140000.0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "PAK",
+   "node": 2751,
+   "name": "The Islamic Republic of Pakistan",
+   "kind": "F",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "USD1",
+    "WLF"
+   ],
+   "ties": {
+    "DEAL": 2
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [
+    "Conscience Point Consulting, Inc. (FARA)",
+    "Javelin Advisors LLC (FARA)",
+    "Seiden Law LLP (FARA)",
+    "Squire Patton Boggs, LLP (FARA)"
+   ],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "EUDA",
+   "node": 20038,
+   "name": "EUDA Health Holdings",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "USD1"
+   ],
+   "ties": {
+    "DEAL": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "MFI",
+   "node": 20039,
+   "name": "mF International",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "USD1"
+   ],
+   "ties": {
+    "DEAL": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "EXO",
+   "node": 20033,
+   "name": "ExodusPoint Capital",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [],
+   "ties": {
+    "G13": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "JANE",
+   "node": 3880,
+   "name": "JANE STREET GROUP, LLC",
+   "kind": "K",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [],
+   "ties": {
+    "G13": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [
+    "Hogan Lovells Cadwalader Us LLP (fka Hogan Lovells Us Llp)",
+    "Porterfield, Fettig & Sears, LLC"
+   ],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {
+    "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)": 260000.0,
+    "PORTERFIELD, FETTIG & SEARS, LLC": 90000.0
+   },
+   "ld2_income": 350000.0,
+   "ld2_map_firms": [
+    "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
+    "PORTERFIELD, FETTIG & SEARS, LLC"
+   ],
+   "v12_donor": {}
+  },
+  {
+   "key": "SOUL",
+   "node": 20034,
+   "name": "Soul Ventures Holdings Ltd",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [],
+   "ties": {
+    "G13": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "CRCM",
+   "node": 20035,
+   "name": "CRCM LP",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [],
+   "ties": {
+    "G13": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "GDC",
+   "node": 20023,
+   "name": "GD Culture Group",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "PLAN": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "ATXG",
+   "node": 20024,
+   "name": "Addentax Group",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "PLAN": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "NEWSMAX",
+   "node": 4978,
+   "name": "NEWSMAX MEDIA, INC.",
+   "kind": "K",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "PLAN": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [
+    "Bockorny Group, Inc.",
+    "Thegroup Dc, LLC"
+   ],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {
+    "BOCKORNY GROUP, INC.": 180000.0,
+    "THEGROUP DC, LLC": 100000.0
+   },
+   "ld2_income": 280000.0,
+   "ld2_map_firms": [
+    "BOCKORNY GROUP, INC.",
+    "THEGROUP DC, LLC"
+   ],
+   "v12_donor": {}
+  },
+  {
+   "key": "CANARY",
+   "node": 20025,
+   "name": "Canary Capital (Canary TRUMP Coin ETF)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "PLAN": 1
+   },
+   "conf": [
+    "filed"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "KELSIER",
+   "node": 20053,
+   "name": "Kelsier Ventures (Hayden Davis)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "MELANIA"
+   ],
+   "ties": {
+    "ALLEG": 1
+   },
+   "conf": [
+    "alleged"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "METEORA",
+   "node": 20054,
+   "name": "Meteora (Benjamin Chow)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "MELANIA"
+   ],
+   "ties": {
+    "ALLEG": 1
+   },
+   "conf": [
+    "alleged"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "MEMECORE",
+   "node": 20040,
+   "name": "MemeCore",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB03",
+   "node": 20055,
+   "name": "$TRUMP leaderboard #3 'CASE' (wallet 8UC7\u2026fz8G, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB04",
+   "node": 20056,
+   "name": "$TRUMP leaderboard #4 'GAnt' (wallet 86XL\u2026fCMq, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB05",
+   "node": 20057,
+   "name": "$TRUMP leaderboard #5 'REKT' (wallet BwsW\u2026aWMy, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB06",
+   "node": 20058,
+   "name": "$TRUMP leaderboard #6 'Woo' (wallet Bwoe\u2026DgQn, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB07",
+   "node": 20059,
+   "name": "$TRUMP leaderboard #7 'SKY' (wallet 7M63\u2026CbFg, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB08",
+   "node": 20060,
+   "name": "$TRUMP leaderboard #8 'Toni' (wallet 9f6e\u2026Csq2, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB09",
+   "node": 20061,
+   "name": "$TRUMP leaderboard #9 'ivo' (wallet KMhc\u2026A3JB, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB10",
+   "node": 20062,
+   "name": "$TRUMP leaderboard #10 'Niu' (wallet 3tM5\u2026igEK, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB11",
+   "node": 20063,
+   "name": "$TRUMP leaderboard #11 'NACH' (wallet 8aKc\u2026HrxC, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "EV",
+   "node": 20044,
+   "name": "EV (@HardSnipe), self-identified",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "HYPER",
+   "node": 20041,
+   "name": "Hyperithm (Sangrok Oh)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB14",
+   "node": 20064,
+   "name": "$TRUMP leaderboard #14 'VISN' (wallet 54zf\u2026Q2sA, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB15",
+   "node": 20065,
+   "name": "$TRUMP leaderboard #15 'wu.' (wallet FZp4\u2026Qk1c, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB16",
+   "node": 20066,
+   "name": "$TRUMP leaderboard #16 'JIGL' (wallet 55zA\u2026BjaG, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB17",
+   "node": 20067,
+   "name": "$TRUMP leaderboard #17 'MTGA' (wallet QAKX\u20264338, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "XIA",
+   "node": 20042,
+   "name": "Sheldon Xia (BitMart founder)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB19",
+   "node": 20068,
+   "name": "$TRUMP leaderboard #19 'PW21' (wallet DDus\u2026ZyAq, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB20",
+   "node": 20069,
+   "name": "$TRUMP leaderboard #20 'MEOW' (wallet 2muG\u2026sJTh, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB21",
+   "node": 20070,
+   "name": "$TRUMP leaderboard #21 'coda' (wallet 5KCF\u2026teBv, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB23",
+   "node": 20071,
+   "name": "$TRUMP leaderboard #23 'Top' (wallet 7X6V\u2026cShS, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB24",
+   "node": 20072,
+   "name": "$TRUMP leaderboard #24 'GHP' (wallet DyzM\u2026SXLJ, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB25",
+   "node": 20073,
+   "name": "$TRUMP leaderboard #25 'noah' (wallet 7jyF\u2026UeZW, unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "ODOM",
+   "node": 20045,
+   "name": "ODOM memecoin project wallet (Lamar Odom)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "WARWICK",
+   "node": 20046,
+   "name": "Kain Warwick (Infinex, Synthetix)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "KRONOS",
+   "node": 20047,
+   "name": "Kronos Research",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "DERIU",
+   "node": 20048,
+   "name": "Vincent Deriu",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "MORTEN",
+   "node": 20049,
+   "name": "Morten Christensen (AirdropAlert)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "ZIEL",
+   "node": 20050,
+   "name": "ZielonoMi",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "PINTO",
+   "node": 20051,
+   "name": "Nicholas Pinto",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "press"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  },
+  {
+   "key": "LB26",
+   "node": 20052,
+   "name": "$TRUMP dinner qualifiers ranked 26\u2013220 (unattributed)",
+   "kind": "Y",
+   "buy": 0.0,
+   "deal": 0.0,
+   "vehicles": [
+    "TRUMP"
+   ],
+   "ties": {
+    "HOLD": 1
+   },
+   "conf": [
+    "onchain"
+   ],
+   "map_firms": [],
+   "maga4": [],
+   "maga4_income": 0,
+   "maga4_clients": [],
+   "ld2_registrants": {},
+   "ld2_income": 0,
+   "ld2_map_firms": [],
+   "v12_donor": {}
+  }
+ ],
+ "n": 68,
+ "n_lobby": 7,
+ "lobby_usd": 45000000.0,
+ "n_m4": 1,
+ "m4_usd": 0.0,
+ "n_v12": 2
+}

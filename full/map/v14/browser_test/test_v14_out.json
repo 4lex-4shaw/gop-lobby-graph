@@ -1,0 +1,347 @@
+{
+ "console_errors": [],
+ "pageerrors": [],
+ "load_s": 0.68,
+ "default_circles_lines": [
+  31,
+  3767,
+  0
+ ],
+ "default_T_Y_titles": [
+  13,
+  5
+ ],
+ "details": {
+  "World Liberty Financial": {
+   "props": [
+    "Type: Trump-family crypto venture · DeFi platform and WLFI governance token (DT Marks DEFI 38.25% of WLF Holdco; 75% of net protocol revenue)",
+    "Party lean: Republican (by control)",
+    "Money received on the map (all time, excl. pledges): $2,666,717,000",
+    "Lean (by control): Republican by control — DT Marks DEFI LLC (Trump 69% via DTTM Operations, Trump family members 30%) owns 38.25% of WLF Holdco LLC (75% at end-2024, about 40% from June 2025) and is ",
+    "Money in (by confidence): filed or official $2,031,717,130; press-reported $635,000,000. Justin Sun's $45M is inside the public-round total and is not added twice. Amounts in different rows are not al",
+    "Control evidence: DT Marks DEFI LLC (Trump 69% via DTTM Operations, Trump family members 30%) owns 38.25% of WLF Holdco LLC (75% at end-2024, about 40% from June 2025) and is entitled to 75% of net pr",
+    "IDs: SEC CIK 2043140 (World Liberty Financial, Inc.); Form D filed 2024-10-30"
+   ],
+   "counts": [
+    32,
+    3781,
+    0
+   ],
+   "T_Y": [
+    13,
+    9
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "Disclosure",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "$TRUMP memecoin": {
+   "props": [
+    "Type: Trump-linked crypto venture · $TRUMP Solana memecoin (80% held by CIC Digital and Fight Fight Fight LLC, 3-year unlock)",
+    "Party lean: Republican (by control)",
+    "Money received on the map (all time, excl. pledges): $2,000,000",
+    "Lean (by control): Republican by control — CIC Digital LLC (Trump Organization affiliate, 100% DJT Revocable Trust) and Fight Fight Fight LLC together own 80% of the 1B supply, unlocking over 3 years;",
+    "Money in (by confidence): filed or official $2,000,000 Amounts in different rows are not all additive (see each tie).",
+    "Control evidence: CIC Digital LLC (Trump Organization affiliate, 100% DJT Revocable Trust) and Fight Fight Fight LLC together own 80% of the 1B supply, unlocking over 3 years; 200M were released at la",
+    "IDs: Solana mint 6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN; TRON TXZQuyCasxN42bjAcYpP2xwYVMCF6gHBnv"
+   ],
+   "counts": [
+    32,
+    3769,
+    0
+   ],
+   "T_Y": [
+    13,
+    5
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "Disclosure",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "$MELANIA memecoin": {
+   "props": [
+    "Type: Trump-family crypto venture · $MELANIA Solana memecoin (site and marks owned by MKT World LLC)",
+    "Party lean: Republican (by control)",
+    "Money received on the map (all time, excl. pledges): $0",
+    "Lean (by control): Republican by control — melaniameme.com and the Melania Meme marks are the property of MKT World, LLC, which receives a transaction fee on each coin sold through the linked exchange",
+    "Control evidence: melaniameme.com and the Melania Meme marks are the property of MKT World, LLC, which receives a transaction fee on each coin sold through the linked exchange (site terms, last modifi",
+    "IDs: Solana mint FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P",
+    "Disclosure: No filing names MELANIA revenue; MKT World's 2025 \"NFTs and other collectibles\" license income ($6,011,259) is not attributed to MELANIA here."
+   ],
+   "counts": [
+    32,
+    3767,
+    0
+   ],
+   "T_Y": [
+    14,
+    5
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "Disclosure",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "Justin Sun (Blue Anthem": {
+   "props": [
+    "Type: Investor · individual (Tron founder; via Blue Anthem Ltd and Black Anthem Ltd, BVI)",
+    "Party lean: Unknown (no lean evidence)",
+    "Put into Trump crypto ventures (tokens, equity or deals; filed and press): $45,000,000",
+    "Trump crypto ventures: Owner, founder or officer of a crypto venture: Justin Sun (Blue Anthem Ltd) → World Liberty Financial (WLF Holdco LLC / World Liberty Financial, Inc.); no amount; 2024-11-25; fi",
+    "Trump crypto ventures (cont.): Bought tokens or invested in a Trump crypto venture: Justin Sun (Blue Anthem Ltd) → World Liberty Financial (WLF Holdco LLC / World Liberty Financial, Inc.); $45,000,000",
+    "Trump crypto ventures (cont.): Top $TRUMP holder (dinner leaderboard): Justin Sun (Blue Anthem Ltd) → $TRUMP memecoin (Official Trump Meme); no amount; 2025-05-12; on-chain attributed. Leaderboard #1 "
+   ],
+   "counts": [
+    32,
+    3768,
+    0
+   ],
+   "T_Y": [
+    13,
+    5
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "ALT5 Sigma": {
+   "props": [
+    "Type: Investor · Nasdaq WLFI treasury company (ALTS, later AIFC)",
+    "Party lean: Unknown (no lean evidence)",
+    "Put into Trump crypto ventures (tokens, equity or deals; filed and press): $1,456,717,000",
+    "Trump crypto ventures: Bought tokens or invested in a Trump crypto venture: ALT5 Sigma Corp (now AI Financial Corp) → World Liberty Financial (WLF Holdco LLC / World Liberty Financial, Inc.); $1,456,7",
+    "Trump crypto ventures (cont.): Token sale or deal partner: World Liberty Financial (WLF Holdco LLC / World Liberty Financial, Inc.) → ALT5 Sigma Corp (now AI Financial Corp); $750,000,000; 2025-08-12;"
+   ],
+   "counts": [
+    32,
+    3777,
+    0
+   ],
+   "T_Y": [
+    13,
+    8
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "MGX (Abu Dhabi)": {
+   "props": [
+    "Type: Partner · Abu Dhabi state-backed AI investment fund",
+    "Party lean: Unknown (no lean evidence)",
+    "Put into Trump crypto ventures (tokens, equity or deals; filed and press): $2,000,000,000",
+    "Trump crypto ventures: Token sale or deal partner: MGX (Abu Dhabi) → USD1 stablecoin (Stablecoin Holdco LLC / SC Financial Technologies, WLF); $2,000,000,000; 2025-05-01; press-reported. MGX's $2B inv"
+   ],
+   "counts": [
+    32,
+    3769,
+    0
+   ],
+   "T_Y": [
+    13,
+    6
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "Kelsier Ventures": {
+   "props": [
+    "Type: Alleged · $MELANIA launch operator (alleged in a civil suit)",
+    "Party lean: Unknown (no lean evidence)",
+    "Put into Trump crypto ventures (tokens, equity or deals; filed and press): $0",
+    "Trump crypto ventures: Alleged in litigation (not proven): Kelsier Ventures (Hayden Davis) → $MELANIA memecoin (Melania Meme); no amount; 2025-01-19; allegation (not proven). Alleged in the second ame"
+   ],
+   "counts": [
+    32,
+    3767,
+    0
+   ],
+   "T_Y": [
+    13,
+    6
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "Binance Holdings": {
+   "props": [
+    "Client score: 0.0 (rank 0)",
+    "Party lean: Unknown",
+    "LD-2 spend 2023–26: $0",
+    "Bills lobbied: 0",
+    "Members sponsoring lobbied bills: 0",
+    "Super PAC giving: $0",
+    "OIRA meetings: 0"
+   ],
+   "counts": [
+    32,
+    3771,
+    0
+   ],
+   "T_Y": [
+    13,
+    5
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "Donald J. Trump": {
+   "props": [
+    "Type: Donor to Trump vehicles · individual",
+    "Party lean: Unknown (no lean evidence)",
+    "Given to Trump vehicles (excl. pledges): $53,000,000",
+    "Gifts to Trump vehicles: Donald J. Trump Presidential Library Foundation, Inc.: gave $53,000,000, 2025; state charity filing (Florida FDACS unredacted 2025 Form 990, copy published by Public Citizen);",
+    "Trump crypto ventures: Owner, founder or officer of a crypto venture: Donald J. Trump → DT Marks DEFI LLC; no amount; 2024-09; filed or official. Owns DT Marks DEFI via DTTM Operations LLC (69%); Trum",
+    "Trump crypto ventures (cont.): Owner, founder or officer of a crypto venture: Donald J. Trump → DT Marks SC LLC; no amount; 2025; filed or official. Owns DT Marks SC via DTTM Operations LLC (69%); Tru",
+    "Trump crypto ventures (cont.): Owner, founder or officer of a crypto venture: Donald J. Trump → CIC Digital LLC; no amount; 2022-03; filed or official. CIC Digital LLC is 100% owned by the Donald J. T"
+   ],
+   "counts": [
+    32,
+    3769,
+    0
+   ],
+   "T_Y": [
+    13,
+    5
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "DT Marks DEFI": {
+   "props": [
+    "Type: Trump-controlled · holds the Trump stake in World Liberty Financial",
+    "Party lean: Republican (by control)",
+    "Money received on the map (all time, excl. pledges): $301,875,000",
+    "Lean (by control): Republican by control — Owned 1% DT Marks Defi Member Corp, 69% DTTM Operations LLC (Trump), 30% Trump family members (OGE 278e, calendar 2025, line 124). Promoter on the WLF Form D",
+    "Money in (by confidence): filed or official $301,875,000 Amounts in different rows are not all additive (see each tie).",
+    "Control evidence: Owned 1% DT Marks Defi Member Corp, 69% DTTM Operations LLC (Trump), 30% Trump family members (OGE 278e, calendar 2025, line 124). Promoter on the WLF Form D (Jupiter, FL).",
+    "IDs: OGE 278e line 124 (F/K/A DT Tower II LLC)"
+   ],
+   "counts": [
+    32,
+    3768,
+    0
+   ],
+   "T_Y": [
+    13,
+    5
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "Disclosure",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  },
+  "CIC Digital": {
+   "props": [
+    "Type: Trump-controlled · licenses Trump name for NFTs and the $TRUMP memecoin",
+    "Party lean: Republican (by control)",
+    "Money received on the map (all time, excl. pledges): $635,068,000",
+    "Lean (by control): Republican by control — Owned 100% by the Donald J. Trump Revocable Trust; Trump was manager until 2025-01-09 (OGE 278e calendar 2025, part 1 and line 21).",
+    "Money in (by confidence): filed or official $635,068,835 Amounts in different rows are not all additive (see each tie).",
+    "Control evidence: Owned 100% by the Donald J. Trump Revocable Trust; Trump was manager until 2025-01-09 (OGE 278e calendar 2025, part 1 and line 21).",
+    "IDs: OGE 278e line 21"
+   ],
+   "counts": [
+    32,
+    3768,
+    0
+   ],
+   "T_Y": [
+    13,
+    5
+   ],
+   "has_crypto_text": [
+    "Money in",
+    "Control",
+    "Disclosure",
+    "WLFI",
+    "USD1",
+    "OGE",
+    "alleg"
+   ]
+  }
+ },
+ "all_time_circles_lines": [
+  41,
+  6670,
+  0
+ ],
+ "all_time_T_Y": [
+  17,
+  13
+ ],
+ "preset_button": 1,
+ "preset_crypto_circles_lines": [
+  7,
+  50,
+  0
+ ],
+ "preset_crypto_T_Y": [
+  8,
+  13
+ ],
+ "legend_has_family": true,
+ "crypto_section": [
+  72,
+  "Trump crypto venturesAdded 2026-12-08. Gold diamonds in the Republican bubble; investors, partners and holders are Y nodes. Use the Trump crypto button to show only these ties; set confidence to + Medium to see press-reported and on-chain ties.World Liberty Financial (WLFI token and USD1 stablecoin), the $TRUMP memecoin and the $MELANIA memecoin are drawn as Trump vehicles together with the Trump-owned companies that hold the family's stakes. Amounts are what buyers paid, what deals were worth, or what Trump entities reported receiving on the OGE 278e. They are not additive across rows: Justin Sun's $45M is inside the $550M of public-round sales, and the 278e proceeds come out of investors' payments. The $635M shown for $TRUMP is CIC Digital's 2025 royalty line, which covers Trump NFTs and meme coins together.World Liberty Financial (WLF Holdco LLC / World Liberty Financial, Inc.)Trump-family ventureDT Marks DEFI 38.25% of WLF Holdco; 75% of net protocol revenue; 22.5B WLFI$2.03B$635.00M$301.88M20USD1 stablecoin (Stablecoin Holdco LLC / SC Financial Technologies, WLF)Trump-family ventureDT Marks SC 38.25% of Stablecoin Holdco—$2.00B$196.88M10$TRUMP memecoin (Official Trump Meme)Trump-linkedCIC Digital and Fight Fight Fight own 80% of supply (3-year unlock)$2.00M—$635.07M40$MELANIA memecoin (Melania Meme)Trump-family ventureMKT World owns the site and marks and takes a fee per coin sold———3DT Marks DEFI LLCTrump-controlledDTTM Operations (Trump) 69%, Trump family 30%———2DT Mar"
+ ],
+ "toc_crypto": 1,
+ "csp": [],
+ "errs": []
+}

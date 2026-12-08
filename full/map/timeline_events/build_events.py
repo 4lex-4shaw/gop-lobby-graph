@@ -224,6 +224,25 @@ for r in csv.DictReader(open(ex)):
                 cf='medium' if a else 'low'
             if T=='P': why='post names the client; direction hand-assessed from the post text'+(': '+note if note else '')
             LINKS.append((i,e,'m',dv,cf,'MRB-11 curated: event concerns this client; '+why))
+# ---------- v14: hand-curated Trump-crypto events ('#' in quoted hashtags becomes U+FF03, since pack.py turns '#' into 'No.') (only when CRYPTO_EVENTS is set; links may point at any node kind, incl. T and Y)
+CE=os.environ.get('CRYPTO_EVENTS'); CN=os.environ.get('CRYPTO_NODES')
+if CE and CN:
+    CNODE=json.load(open(CN))['NODE']
+    byurl={}
+    for k,e in enumerate(EV): byurl.setdefault(e['url'],k)
+    for r in csv.DictReader(open(CE)):
+        T=r['type']
+        e=byurl.get(r['url'])
+        if e is None:
+            codes,hits=(rules.tag(r['title'],r['date']) if T!='P' else ({},[]))
+            e=add_ev(('post:' if T=='P' else 'cur:')+r['url'],date=r['date'],t=T,sub=r['subtype'],title=(r['title'][:220]+('…' if len(r['title'])>220 else '')).replace('#','\uff03'),url=r['url'],
+                     src='v14 Trump-crypto curated events '+os.path.basename(CE),codes={c:v[0] for c,v in codes.items()},rule='|'.join(hits))
+            byurl[r['url']]=e
+        for lk in r['links'].split(';'):
+            key,dv=lk.split('=')
+            i=int(key[1:]) if key.startswith('#') else CNODE[key]
+            LINKS.append((i,e,'m',dv,r['confidence'],'v14 Trump-crypto curated: '+r['note']))
+    skipped['crypto_events']=sum(1 for _ in open(CE))-1
 with open(f'{OUT}/posts_unreviewed.tsv','w') as f:
     for r in sorted(UNREV): f.write('\t'.join(r)+'\n')
 # dedupe links (keep strongest reason)

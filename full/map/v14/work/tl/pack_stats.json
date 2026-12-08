@@ -1,0 +1,35 @@
+{
+ "min_bill_lines": 4,
+ "profmin": 0.0,
+ "title_limits": {
+  "L": 100,
+  "E": 120,
+  "P": 150
+ },
+ "broad_n": 300,
+ "broad_min": 8,
+ "built": "2026-12-08T08:24",
+ "events": 2080,
+ "links": 25500,
+ "bill_links": 24607,
+ "entities": 4204,
+ "profiles": 11966,
+ "raw_bytes": 355519,
+ "gz_bytes": 128382,
+ "b64_bytes": 171176,
+ "section_gz": [
+  40,
+  296,
+  1863,
+  3464,
+  63752,
+  38529,
+  3249,
+  16761
+ ],
+ "events_by_type": {
+  "E": 371,
+  "L": 1623,
+  "P": 86
+ }
+}
