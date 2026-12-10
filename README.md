@@ -2,6 +2,8 @@
 
 Public map: https://4lex-4shaw.github.io/gop-lobby-graph/
 
+That address serves the map after two steps. Merge the site workflow onto `main`. Then, in the repository settings, open Pages, Build and deployment, and set Source to GitHub Actions. The workflow `.github/workflows/pages.yml` publishes the site. Until those steps are done, GitHub returns a 404 for that address.
+
 The page is the v14 influence map (`full/map/v14/page_v11.canvas.tsx`). It draws lobbyists, members of Congress, clients, committees, and the money, lobbying, foreign-agent, outside-spending, and social ties already packed in that file. Search, filters, the time window, and the rankings below the map all read those records. The map opens on October 2024 through December 2026. Choose All time in the time window to include the earlier years.
 
 ## Site
