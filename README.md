@@ -2,7 +2,7 @@
 
 Public map: https://4lex-4shaw.github.io/gop-lobby-graph/
 
-That address serves the map after two steps. Merge the site workflow onto `main`. Then, in the repository settings, open Pages, Build and deployment, and set Source to GitHub Actions. The workflow `.github/workflows/pages.yml` publishes the site. Until those steps are done, GitHub returns a 404 for that address.
+GitHub Pages serves that address. The workflow `.github/workflows/pages.yml` publishes the site on each push to `main`. The Pages source is GitHub Actions (Settings, Pages, Build and deployment, Source).
 
 The page is the v14 influence map (`full/map/v14/page_v11.canvas.tsx`). It draws lobbyists, members of Congress, clients, committees, and the money, lobbying, foreign-agent, outside-spending, and social ties already packed in that file. Search, filters, the time window, and the rankings below the map all read those records. The map opens on October 2024 through December 2026. Choose All time in the time window to include the earlier years.
 
@@ -22,7 +22,7 @@ npm run build
 
 Open `site/dist/index.html` through a local web server. The page script is loaded from the same directory.
 
-Pages has to be turned on once, in the repository settings: Settings, Pages, Build and deployment, Source, GitHub Actions. After that, the workflow above publishes the site.
+Pages source is GitHub Actions (Settings, Pages, Build and deployment, Source). The workflow above publishes the site.
 
 ## Pilot files (November 2026 feasibility sample)
 
